@@ -1,2013 +1,2646 @@
 {
-  "updated_at": "2026-12-22T03:43:52+00:00",
-  "count": 955,
+  "updated_at": "2026-12-23T03:03:19+00:00",
+  "count": 322,
   "failed": [
     "292340.KS",
     "292730.KS",
     "301400.KS",
+    "AA",
+    "AAPL",
+    "ABBV",
+    "ABNB",
+    "ABT",
+    "ACGL",
+    "ACN",
+    "ADBE",
+    "ADP",
+    "AEE",
+    "AEO",
+    "AEP",
+    "AFRM",
+    "AGG",
+    "AIG",
+    "AJG",
+    "ALB",
+    "ALGN",
+    "ALL",
+    "ALLY",
+    "ALNY",
+    "AMAT",
+    "AMD",
+    "AME",
+    "AMGN",
+    "AMH",
+    "AMT",
+    "AMZN",
+    "ANET",
+    "ANF",
+    "AON",
+    "APA",
+    "APD",
+    "APO",
+    "ARCB",
+    "ARGT",
+    "ARKF",
+    "ARKG",
+    "ARKK",
+    "ARKQ",
+    "ARKW",
+    "ARKX",
+    "ARWR",
+    "ASHR",
+    "ASML",
+    "ATO",
+    "ATR",
     "AVB",
+    "AVGO",
+    "AVY",
+    "AWK",
+    "AXP",
+    "AZN",
+    "BA",
+    "BABA",
+    "BAC",
+    "BAH",
+    "BAX",
+    "BBD",
+    "BBVA",
+    "BBY",
+    "BDX",
+    "BEAM",
+    "BEN",
+    "BIDU",
+    "BIIB",
+    "BILI",
+    "BIO",
+    "BIV",
+    "BKNG",
+    "BKR",
+    "BLK",
+    "BLNK",
+    "BLV",
+    "BMO",
+    "BMRN",
+    "BMY",
+    "BND",
+    "BNDX",
+    "BNS",
+    "BNTX",
+    "BRK-B",
+    "BRO",
+    "BRX",
+    "BSV",
+    "BSX",
+    "BTBT",
+    "BTI",
+    "BUD",
+    "BWXT",
+    "BX",
+    "BXP",
+    "C",
+    "CACI",
+    "CAG",
+    "CAH",
+    "CARR",
+    "CAT",
+    "CAVA",
+    "CB",
+    "CBOE",
+    "CCI",
+    "CE",
+    "CF",
+    "CFG",
+    "CG",
+    "CHD",
+    "CHPT",
+    "CHRD",
+    "CHRW",
+    "CHTR",
+    "CHWY",
+    "CI",
+    "CL",
+    "CLF",
+    "CLSK",
+    "CLX",
+    "CM",
+    "CMCSA",
+    "CME",
+    "CMG",
+    "CMI",
+    "CMS",
+    "CNC",
+    "CNI",
+    "CNP",
+    "COF",
+    "COIN",
+    "COP",
+    "COR",
+    "CORN",
+    "COST",
+    "CP",
+    "CPB",
+    "CPER",
+    "CPRI",
+    "CPT",
+    "CRI",
+    "CRM",
+    "CROX",
+    "CRSP",
+    "CRWD",
+    "CSCO",
+    "CSX",
+    "CTRE",
+    "CVNA",
+    "CVS",
+    "CVX",
+    "D",
+    "DASH",
+    "DB",
+    "DBA",
+    "DBC",
+    "DD",
+    "DDOG",
+    "DE",
+    "DECK",
+    "DEI",
+    "DEO",
+    "DG",
+    "DGRO",
+    "DGX",
+    "DHR",
+    "DIA",
+    "DIS",
+    "DIVO",
+    "DLR",
+    "DLTR",
+    "DOC",
+    "DOCU",
+    "DOV",
+    "DOW",
+    "DPZ",
+    "DRI",
+    "DTE",
+    "DUK",
+    "DUOL",
+    "DVN",
+    "DVY",
+    "DXCM",
     "EA",
+    "EBAY",
+    "ECL",
+    "ED",
+    "EDIT",
+    "EEM",
+    "EFA",
+    "EFX",
+    "EIDO",
+    "EIX",
+    "EL",
+    "ELS",
+    "ELV",
+    "EMB",
+    "EMR",
+    "ENB",
+    "ENZL",
+    "EOG",
+    "EPD",
+    "EPHE",
+    "EQIX",
     "EQR",
+    "ES",
+    "ESS",
+    "ET",
+    "ETN",
+    "ETR",
+    "ETSY",
+    "EVGO",
+    "EVR",
+    "EVRG",
+    "EW",
+    "EWA",
+    "EWC",
+    "EWG",
+    "EWH",
+    "EWJ",
+    "EWP",
+    "EWQ",
+    "EWS",
+    "EWT",
+    "EWU",
+    "EWW",
+    "EWY",
+    "EWZ",
+    "EXC",
+    "EXR",
+    "EZA",
+    "F",
+    "FANG",
+    "FAST",
+    "FCX",
+    "FDS",
+    "FDX",
+    "FEZ",
+    "FIS",
+    "FISV",
+    "FITB",
+    "FMC",
+    "FOX",
+    "FOXA",
+    "FTNT",
+    "FTV",
+    "FXI",
+    "GD",
+    "GE",
+    "GILD",
+    "GIS",
+    "GLD",
+    "GM",
+    "GOLD",
+    "GOOG",
+    "GOOGL",
+    "GS",
+    "GSK",
+    "HAL",
+    "HBAN",
+    "HCA",
+    "HD",
+    "HDV",
+    "HEI",
+    "HIG",
+    "HII",
+    "HIVE",
+    "HIW",
+    "HLI",
+    "HMC",
+    "HON",
+    "HOOD",
+    "HPP",
+    "HRTX",
+    "HSIC",
+    "HSY",
+    "HUBG",
+    "HUM",
+    "HUT",
+    "HYG",
+    "IAU",
+    "IBM",
+    "ICE",
+    "IDA",
+    "IDXX",
+    "IEF",
+    "IEMG",
+    "IJH",
+    "IJR",
+    "ILMN",
+    "INCY",
+    "INDA",
+    "ING",
+    "INTC",
+    "INTU",
+    "INVH",
+    "IP",
+    "IQV",
+    "IR",
+    "ISRG",
+    "ITOT",
+    "ITUB",
+    "ITW",
+    "IVV",
+    "IVZ",
+    "IWB",
+    "IWM",
+    "IWV",
+    "JBHT",
+    "JCI",
+    "JD",
+    "JEPI",
+    "JEPQ",
+    "JNJ",
+    "JNK",
+    "JPM",
+    "KDP",
+    "KEX",
+    "KEY",
+    "KEYS",
+    "KHC",
+    "KKR",
+    "KLAC",
+    "KMI",
+    "KNX",
+    "KO",
+    "KRC",
+    "KSS",
+    "KTOS",
+    "KWEB",
+    "LAZ",
+    "LCID",
+    "LDOS",
+    "LH",
+    "LI",
+    "LII",
+    "LIN",
+    "LLY",
+    "LMT",
+    "LNT",
+    "LOW",
+    "LQD",
+    "LRCX",
+    "LSTR",
+    "LTC",
+    "LULU",
     "LXP",
+    "LYB",
+    "LYFT",
+    "M",
+    "MA",
+    "MAA",
+    "MARA",
+    "MATX",
+    "MCD",
+    "MCHI",
+    "MCK",
+    "MCO",
+    "MDB",
+    "MDLZ",
+    "MDT",
+    "MDY",
+    "MET",
+    "META",
+    "MKC",
+    "MMM",
+    "MO",
+    "MOAT",
+    "MOH",
+    "MOS",
+    "MPC",
+    "MPLX",
+    "MRK",
+    "MRNA",
+    "MS",
+    "MSCI",
+    "MSFT",
+    "MSTR",
+    "MTB",
+    "MTDR",
+    "MU",
+    "MUB",
+    "MUFG",
+    "NBIX",
+    "NDAQ",
+    "NEE",
+    "NEM",
+    "NET",
+    "NFLX",
+    "NHI",
+    "NI",
+    "NIO",
+    "NKE",
+    "NMR",
+    "NOBL",
+    "NOC",
+    "NOG",
+    "NOW",
+    "NRG",
+    "NSC",
+    "NTES",
+    "NTLA",
+    "NTRA",
+    "NTRS",
+    "NUE",
+    "NVAX",
+    "NVDA",
+    "NVS",
     "NWE",
+    "O",
+    "ODFL",
+    "OHI",
+    "ORCL",
+    "OTIS",
+    "OXY",
+    "PALL",
+    "PANW",
+    "PARA",
+    "PAYX",
+    "PBR",
+    "PCAR",
+    "PCG",
+    "PDD",
+    "PDM",
+    "PEG",
+    "PEP",
+    "PFE",
+    "PG",
+    "PGR",
+    "PH",
+    "PINS",
+    "PKG",
+    "PLD",
+    "PM",
+    "PNC",
+    "PNW",
+    "PODD",
+    "POR",
+    "PPG",
+    "PPLT",
+    "PRU",
+    "PSA",
+    "PSN",
+    "PSX",
+    "PYPL",
+    "QCOM",
+    "QQQ",
+    "QQQM",
+    "QSR",
+    "QYLD",
+    "R",
+    "RBLX",
+    "REG",
+    "REGN",
+    "RF",
+    "RGA",
+    "RIOT",
+    "RIVN",
+    "RKLB",
+    "RL",
+    "RMD",
+    "RNR",
+    "ROK",
     "ROKU",
+    "ROP",
+    "ROST",
+    "RPRX",
+    "RRC",
+    "RTX",
+    "RY",
+    "RYLD",
+    "SAIA",
+    "SAIC",
+    "SAM",
+    "SAN",
+    "SANA",
+    "SBRA",
+    "SBUX",
+    "SCHA",
+    "SCHB",
+    "SCHD",
+    "SCHG",
+    "SCHO",
+    "SCHV",
+    "SCHW",
+    "SCHX",
+    "SCHZ",
+    "SDY",
+    "SHAK",
+    "SHOP",
+    "SHW",
+    "SHY",
+    "SJM",
+    "SLB",
+    "SLG",
+    "SLV",
+    "SMFG",
+    "SMH",
+    "SNAP",
+    "SNOW",
+    "SNY",
+    "SO",
+    "SOFI",
+    "SON",
+    "SONY",
+    "SOXL",
+    "SOXX",
+    "SOYB",
+    "SPG",
+    "SPGI",
+    "SPOT",
+    "SPXL",
+    "SPY",
+    "SPYD",
+    "SQQQ",
+    "SRE",
+    "STE",
+    "STLA",
+    "STLD",
+    "STT",
+    "STZ",
+    "SUI",
+    "SYF",
+    "SYK",
+    "T",
+    "TAP",
+    "TD",
+    "TDG",
+    "TDOC",
+    "TEAM",
     "TECH",
-    "WBD"
+    "TEVA",
+    "TFC",
+    "TGT",
+    "THD",
+    "TIP",
+    "TJX",
+    "TLT",
+    "TM",
+    "TMF",
+    "TMO",
+    "TMUS",
+    "TPL",
+    "TPR",
+    "TQQQ",
+    "TROW",
+    "TRP",
+    "TRU",
+    "TRV",
+    "TSLA",
+    "TSM",
+    "TT",
+    "TTD",
+    "TTWO",
+    "TUR",
+    "TXN",
+    "TXRH",
+    "TXT",
+    "U",
+    "UBER",
+    "UBS",
+    "UDR",
+    "UHS",
+    "UL",
+    "ULTA",
+    "UNG",
+    "UNH",
+    "UNP",
+    "UPRO",
+    "UPS",
+    "UPST",
+    "URBN",
+    "USB",
+    "USO",
+    "V",
+    "VALE",
+    "VAW",
+    "VBK",
+    "VBR",
+    "VCR",
+    "VDC",
+    "VDE",
+    "VEA",
+    "VFH",
+    "VGK",
+    "VGT",
+    "VHT",
+    "VIS",
+    "VLO",
+    "VNO",
+    "VNQ",
+    "VOO",
+    "VOX",
+    "VPU",
+    "VRTX",
+    "VTEB",
+    "VTI",
+    "VTR",
+    "VTV",
+    "VUG",
+    "VWO",
+    "VXUS",
+    "VZ",
+    "WAB",
+    "WAL",
+    "WAT",
+    "WBD",
+    "WBX",
+    "WDAY",
+    "WEAT",
+    "WEC",
+    "WELL",
+    "WEN",
+    "WERN",
+    "WFC",
+    "WMB",
+    "WMT",
+    "WOOD",
+    "WTFC",
+    "WTRG",
+    "WTW",
+    "XEL",
+    "XLB",
+    "XLC",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLRE",
+    "XLU",
+    "XLV",
+    "XLY",
+    "XOM",
+    "XPEV",
+    "XPO",
+    "XYL",
+    "XYLD",
+    "YUM",
+    "ZBH",
+    "ZION",
+    "ZM",
+    "ZS",
+    "ZTS"
   ],
   "prices": {
     "000080.KS": {
-      "price": 15870.0,
-      "volatility_30d": 0.2484,
+      "price": 16000.0,
+      "volatility_30d": 0.2416,
       "beta": 1.0,
-      "volume": 96694,
+      "volume": 95122,
       "dividend_yield": 0.0
     },
     "000150.KS": {
-      "price": 668000.0,
-      "volatility_30d": 1.1738,
+      "price": 659000.0,
+      "volatility_30d": 1.1531,
       "beta": 1.0,
-      "volume": 134440,
+      "volume": 132391,
       "dividend_yield": 0.012
     },
     "000210.KS": {
-      "price": 46450.0,
-      "volatility_30d": 0.8565,
+      "price": 46650.0,
+      "volatility_30d": 0.85,
       "beta": 1.0,
-      "volume": 104616,
+      "volume": 106027,
       "dividend_yield": 0.0
     },
     "000270.KS": {
-      "price": 107500.0,
-      "volatility_30d": 0.48,
+      "price": 108400.0,
+      "volatility_30d": 0.4739,
       "beta": 1.0,
-      "volume": 939066,
+      "volume": 942360,
       "dividend_yield": 0.0708
     },
     "000660.KS": {
-      "price": 1190000.0,
-      "volatility_30d": 0.8092,
+      "price": 1184000.0,
+      "volatility_30d": 0.7972,
       "beta": 1.0,
-      "volume": 3530307,
+      "volume": 3470382,
       "dividend_yield": 0.0192
     },
     "000720.KS": {
-      "price": 84600.0,
-      "volatility_30d": 0.6832,
+      "price": 89700.0,
+      "volatility_30d": 0.7082,
       "beta": 1.0,
-      "volume": 376564,
+      "volume": 388886,
       "dividend_yield": 0.0106
     },
     "000810.KS": {
-      "price": 584000.0,
-      "volatility_30d": 0.5608,
+      "price": 595000.0,
+      "volatility_30d": 0.5392,
       "beta": 1.0,
-      "volume": 127025,
+      "volume": 121923,
       "dividend_yield": 0.0376
     },
     "001040.KS": {
-      "price": 119100.0,
-      "volatility_30d": 0.5116,
+      "price": 120700.0,
+      "volatility_30d": 0.511,
       "beta": 1.0,
-      "volume": 106076,
+      "volume": 103568,
       "dividend_yield": 0.0269
     },
     "001120.KS": {
-      "price": 32150.0,
-      "volatility_30d": 0.3666,
+      "price": 33200.0,
+      "volatility_30d": 0.3699,
       "beta": 1.0,
-      "volume": 119560,
+      "volume": 120364,
       "dividend_yield": 0.0613
     },
     "001230.KS": {
-      "price": 2010.0,
-      "volatility_30d": 0.575,
+      "price": 2165.0,
+      "volatility_30d": 0.6008,
       "beta": 1.0,
-      "volume": 465377,
+      "volume": 506572,
       "dividend_yield": 0.0
     },
     "001440.KS": {
-      "price": 20750.0,
-      "volatility_30d": 0.8408,
+      "price": 20900.0,
+      "volatility_30d": 0.8375,
       "beta": 1.0,
-      "volume": 2156244,
+      "volume": 2141954,
       "dividend_yield": 0.0
     },
     "001740.KS": {
-      "price": 5820.0,
-      "volatility_30d": 0.542,
+      "price": 5960.0,
+      "volatility_30d": 0.5321,
       "beta": 1.0,
-      "volume": 904810,
+      "volume": 904490,
       "dividend_yield": 0.0478
     },
     "002790.KS": {
-      "price": 27300.0,
-      "volatility_30d": 0.3009,
+      "price": 27900.0,
+      "volatility_30d": 0.3042,
       "beta": 1.0,
-      "volume": 106163,
+      "volume": 106791,
       "dividend_yield": 0.0139
     },
     "002990.KS": {
-      "price": 9840.0,
-      "volatility_30d": 1.0237,
+      "price": 9990.0,
+      "volatility_30d": 1.0196,
       "beta": 1.0,
-      "volume": 1862369,
+      "volume": 1816533,
       "dividend_yield": 0.0191
     },
     "003090.KS": {
-      "price": 17400.0,
-      "volatility_30d": 0.4671,
+      "price": 17620.0,
+      "volatility_30d": 0.4591,
       "beta": 1.0,
-      "volume": 55056,
+      "volume": 54858,
       "dividend_yield": 0.012
     },
     "003490.KS": {
-      "price": 29500.0,
-      "volatility_30d": 0.4533,
+      "price": 29350.0,
+      "volatility_30d": 0.4484,
       "beta": 1.0,
-      "volume": 2230956,
+      "volume": 2149309,
       "dividend_yield": 0.0245
     },
     "003550.KS": {
-      "price": 104400.0,
-      "volatility_30d": 0.5254,
+      "price": 106000.0,
+      "volatility_30d": 0.5251,
       "beta": 1.0,
-      "volume": 273111,
+      "volume": 275690,
       "dividend_yield": 0.0313
     },
     "003620.KS": {
-      "price": 2080.0,
-      "volatility_30d": 0.4669,
+      "price": 2145.0,
+      "volatility_30d": 0.4701,
       "beta": 1.0,
-      "volume": 440842,
+      "volume": 441207,
       "dividend_yield": 0.0
     },
     "003670.KS": {
-      "price": 173400.0,
-      "volatility_30d": 0.6864,
+      "price": 172100.0,
+      "volatility_30d": 0.6707,
       "beta": 1.0,
-      "volume": 265540,
+      "volume": 262772,
       "dividend_yield": 0.13
     },
     "004020.KS": {
-      "price": 30850.0,
-      "volatility_30d": 0.535,
+      "price": 31300.0,
+      "volatility_30d": 0.5385,
       "beta": 1.0,
-      "volume": 405674,
+      "volume": 413427,
       "dividend_yield": 0.017
     },
     "004170.KS": {
-      "price": 279500.0,
-      "volatility_30d": 0.627,
+      "price": 293000.0,
+      "volatility_30d": 0.6366,
       "beta": 1.0,
-      "volume": 74306,
+      "volume": 75012,
       "dividend_yield": 0.0432
     },
     "004370.KS": {
-      "price": 343500.0,
-      "volatility_30d": 0.2882,
+      "price": 347000.0,
+      "volatility_30d": 0.2864,
       "beta": 1.0,
-      "volume": 18597,
+      "volume": 18487,
       "dividend_yield": 0.0174
     },
     "004990.KS": {
       "price": 26750.0,
-      "volatility_30d": 0.6259,
+      "volatility_30d": 0.6311,
       "beta": 1.0,
-      "volume": 385168,
+      "volume": 391678,
       "dividend_yield": 0.0476
     },
     "005380.KS": {
-      "price": 313500.0,
-      "volatility_30d": 0.6682,
+      "price": 310500.0,
+      "volatility_30d": 0.6699,
       "beta": 1.0,
-      "volume": 547611,
+      "volume": 569865,
       "dividend_yield": 0.0376
     },
     "005440.KS": {
-      "price": 11450.0,
-      "volatility_30d": 0.5288,
+      "price": 12280.0,
+      "volatility_30d": 0.5533,
       "beta": 1.0,
-      "volume": 253680,
+      "volume": 254370,
       "dividend_yield": 0.0259
     },
     "005490.KS": {
-      "price": 274000.0,
-      "volatility_30d": 0.4321,
+      "price": 277500.0,
+      "volatility_30d": 0.4302,
       "beta": 1.0,
-      "volume": 211187,
+      "volume": 211623,
       "dividend_yield": 0.0293
     },
     "005830.KS": {
-      "price": 169000.0,
-      "volatility_30d": 0.4861,
+      "price": 174100.0,
+      "volatility_30d": 0.4894,
       "beta": 1.0,
-      "volume": 229973,
+      "volume": 225493,
       "dividend_yield": 0.0483
     },
     "005850.KS": {
-      "price": 52400.0,
-      "volatility_30d": 0.8321,
+      "price": 51600.0,
+      "volatility_30d": 0.8362,
       "beta": 1.0,
-      "volume": 148731,
+      "volume": 151093,
       "dividend_yield": 0.0529
     },
     "005930.KS": {
-      "price": 180600.0,
-      "volatility_30d": 0.6315,
+      "price": 180500.0,
+      "volatility_30d": 0.6257,
       "beta": 1.0,
-      "volume": 17144158,
+      "volume": 17102413,
       "dividend_yield": 0.1058
     },
     "005935.KS": {
-      "price": 156100.0,
-      "volatility_30d": 0.7228,
+      "price": 153400.0,
+      "volatility_30d": 0.7175,
       "beta": 1.0,
-      "volume": 4091209,
+      "volume": 4166728,
       "dividend_yield": 0.1251
     },
     "006040.KS": {
-      "price": 37950.0,
-      "volatility_30d": 0.5371,
+      "price": 39750.0,
+      "volatility_30d": 0.4815,
       "beta": 1.0,
-      "volume": 54935,
+      "volume": 54981,
       "dividend_yield": 0.034
     },
     "006360.KS": {
-      "price": 31050.0,
-      "volatility_30d": 0.6685,
+      "price": 31400.0,
+      "volatility_30d": 0.6549,
       "beta": 1.0,
-      "volume": 1010686,
+      "volume": 960289,
       "dividend_yield": 0.0172
     },
     "006400.KS": {
-      "price": 440500.0,
-      "volatility_30d": 0.7526,
+      "price": 430500.0,
+      "volatility_30d": 0.7399,
       "beta": 1.0,
-      "volume": 525364,
+      "volume": 520267,
       "dividend_yield": 0.0
     },
     "006490.KS": {
-      "price": 2620.0,
-      "volatility_30d": 0.7657,
+      "price": 2485.0,
+      "volatility_30d": 0.7816,
       "beta": 1.0,
-      "volume": 21006,
+      "volume": 21621,
       "dividend_yield": 0.0
     },
     "006650.KS": {
-      "price": 90900.0,
-      "volatility_30d": 0.5987,
+      "price": 90000.0,
+      "volatility_30d": 0.598,
       "beta": 1.0,
-      "volume": 29126,
+      "volume": 28315,
       "dividend_yield": 0.0142
     },
     "006800.KS": {
-      "price": 25575.0,
-      "volatility_30d": 0.8261,
+      "price": 25350.0,
+      "volatility_30d": 0.8274,
       "beta": 1.0,
-      "volume": 1577338,
+      "volume": 1570342,
       "dividend_yield": 0.0129
     },
     "006890.KS": {
       "price": 4550.0,
-      "volatility_30d": 0.3401,
+      "volatility_30d": 0.3392,
       "beta": 1.0,
-      "volume": 17340,
+      "volume": 17066,
       "dividend_yield": 0.0397
     },
     "007070.KS": {
-      "price": 20600.0,
-      "volatility_30d": 0.4221,
+      "price": 21100.0,
+      "volatility_30d": 0.427,
       "beta": 1.0,
-      "volume": 102813,
+      "volume": 102702,
       "dividend_yield": 0.0287
     },
     "007310.KS": {
-      "price": 308500.0,
-      "volatility_30d": 0.2852,
+      "price": 315500.0,
+      "volatility_30d": 0.291,
       "beta": 1.0,
-      "volume": 4645,
+      "volume": 4549,
       "dividend_yield": 0.0295
     },
     "008060.KS": {
-      "price": 12780.0,
-      "volatility_30d": 0.5448,
+      "price": 12980.0,
+      "volatility_30d": 0.4725,
       "beta": 1.0,
-      "volume": 55431,
+      "volume": 54646,
       "dividend_yield": 0.0893
     },
     "008730.KS": {
-      "price": 9210.0,
-      "volatility_30d": 0.6337,
+      "price": 9270.0,
+      "volatility_30d": 0.6344,
       "beta": 1.0,
-      "volume": 74972,
+      "volume": 74382,
       "dividend_yield": 0.0269
     },
     "008770.KS": {
-      "price": 35650.0,
-      "volatility_30d": 0.4383,
+      "price": 35900.0,
+      "volatility_30d": 0.4386,
       "beta": 1.0,
-      "volume": 176869,
+      "volume": 176156,
       "dividend_yield": 0.0
     },
     "008930.KS": {
-      "price": 57500.0,
-      "volatility_30d": 0.6671,
+      "price": 56400.0,
+      "volatility_30d": 0.6692,
       "beta": 1.0,
-      "volume": 189007,
+      "volume": 176625,
       "dividend_yield": 0.52
     },
     "009240.KS": {
-      "price": 35750.0,
-      "volatility_30d": 0.8134,
+      "price": 37100.0,
+      "volatility_30d": 0.8158,
       "beta": 1.0,
-      "volume": 45818,
+      "volume": 46004,
       "dividend_yield": 0.2124
     },
     "009540.KS": {
-      "price": 269000.0,
-      "volatility_30d": 0.4558,
+      "price": 270000.0,
+      "volatility_30d": 0.4472,
       "beta": 1.0,
-      "volume": 172776,
+      "volume": 167532,
       "dividend_yield": 0.0627
     },
     "009830.KS": {
-      "price": 22450.0,
-      "volatility_30d": 0.6348,
+      "price": 22200.0,
+      "volatility_30d": 0.6285,
       "beta": 1.0,
-      "volume": 2433323,
+      "volume": 2277370,
       "dividend_yield": 0.0
     },
     "010060.KS": {
-      "price": 182600.0,
-      "volatility_30d": 0.8118,
+      "price": 179400.0,
+      "volatility_30d": 0.7984,
       "beta": 1.0,
-      "volume": 196680,
+      "volume": 186424,
       "dividend_yield": 0.53
     },
     "010120.KS": {
-      "price": 154700.0,
-      "volatility_30d": 0.8541,
+      "price": 154500.0,
+      "volatility_30d": 0.8554,
       "beta": 1.0,
-      "volume": 689694,
+      "volume": 670438,
       "dividend_yield": 0.41
     },
     "010130.KS": {
-      "price": 993000.0,
-      "volatility_30d": 0.5779,
+      "price": 1043000.0,
+      "volatility_30d": 0.5832,
       "beta": 1.0,
-      "volume": 18074,
+      "volume": 18361,
       "dividend_yield": 0.0362
     },
     "010140.KS": {
-      "price": 16160.0,
-      "volatility_30d": 0.5372,
+      "price": 16070.0,
+      "volatility_30d": 0.5364,
       "beta": 1.0,
-      "volume": 3413070,
+      "volume": 3403485,
       "dividend_yield": 0.0
     },
     "010780.KS": {
-      "price": 12870.0,
-      "volatility_30d": 0.5735,
+      "price": 13040.0,
+      "volatility_30d": 0.5724,
       "beta": 1.0,
-      "volume": 53422,
+      "volume": 52830,
       "dividend_yield": 0.0389
     },
     "011070.KS": {
-      "price": 337500.0,
-      "volatility_30d": 0.894,
+      "price": 339000.0,
+      "volatility_30d": 0.884,
       "beta": 1.0,
-      "volume": 165769,
+      "volume": 166768,
       "dividend_yield": 0.6
     },
     "011150.KS": {
-      "price": 1778.0,
-      "volatility_30d": 0.1787,
+      "price": 1771.0,
+      "volatility_30d": 0.1755,
       "beta": 1.0,
-      "volume": 29564,
+      "volume": 29045,
       "dividend_yield": 0.0
     },
     "011170.KS": {
-      "price": 55600.0,
-      "volatility_30d": 0.5926,
+      "price": 56000.0,
+      "volatility_30d": 0.6027,
       "beta": 1.0,
-      "volume": 95077,
+      "volume": 95949,
       "dividend_yield": 0.018
     },
     "011200.KS": {
-      "price": 23450.0,
-      "volatility_30d": 0.4017,
+      "price": 23800.0,
+      "volatility_30d": 0.397,
       "beta": 1.0,
-      "volume": 1215354,
+      "volume": 1174775,
       "dividend_yield": 0.031
     },
     "011780.KS": {
-      "price": 102600.0,
-      "volatility_30d": 0.3773,
+      "price": 103100.0,
+      "volatility_30d": 0.3732,
       "beta": 1.0,
-      "volume": 63054,
+      "volume": 61779,
       "dividend_yield": 0.0164
     },
     "011790.KS": {
-      "price": 66600.0,
-      "volatility_30d": 0.7551,
+      "price": 65900.0,
+      "volatility_30d": 0.7357,
       "beta": 1.0,
-      "volume": 146296,
+      "volume": 145255,
       "dividend_yield": 0.0
     },
     "011930.KS": {
-      "price": 10880.0,
-      "volatility_30d": 0.733,
+      "price": 10750.0,
+      "volatility_30d": 0.7126,
       "beta": 1.0,
-      "volume": 156821,
+      "volume": 156288,
       "dividend_yield": 0.0
     },
     "012330.KS": {
-      "price": 450000.0,
-      "volatility_30d": 0.733,
+      "price": 445500.0,
+      "volatility_30d": 0.7354,
       "beta": 1.0,
-      "volume": 334617,
+      "volume": 340082,
       "dividend_yield": 0.017
     },
     "012450.KS": {
-      "price": 724000.0,
-      "volatility_30d": 0.6322,
+      "price": 741000.0,
+      "volatility_30d": 0.6352,
       "beta": 1.0,
-      "volume": 147284,
+      "volume": 140745,
       "dividend_yield": 0.0107
     },
     "012630.KS": {
-      "price": 21850.0,
-      "volatility_30d": 0.6993,
+      "price": 22900.0,
+      "volatility_30d": 0.6893,
       "beta": 1.0,
-      "volume": 63913,
+      "volume": 64160,
       "dividend_yield": 0.0208
     },
     "012750.KS": {
-      "price": 98600.0,
-      "volatility_30d": 0.2417,
+      "price": 99000.0,
+      "volatility_30d": 0.2404,
       "beta": 1.0,
-      "volume": 102537,
+      "volume": 100951,
       "dividend_yield": 0.0314
     },
     "013570.KS": {
-      "price": 4100.0,
-      "volatility_30d": 0.218,
+      "price": 4105.0,
+      "volatility_30d": 0.2123,
       "beta": 1.0,
-      "volume": 45745,
+      "volume": 45817,
       "dividend_yield": 0.0417
     },
     "014280.KS": {
-      "price": 4155.0,
-      "volatility_30d": 0.327,
+      "price": 4175.0,
+      "volatility_30d": 0.3274,
       "beta": 1.0,
-      "volume": 59813,
+      "volume": 60083,
       "dividend_yield": 0.0292
     },
     "014790.KS": {
-      "price": 2445.0,
-      "volatility_30d": 0.356,
+      "price": 2485.0,
+      "volatility_30d": 0.3617,
       "beta": 1.0,
-      "volume": 62826,
+      "volume": 63577,
       "dividend_yield": 0.0
     },
     "014820.KS": {
-      "price": 21650.0,
-      "volatility_30d": 0.3765,
+      "price": 21800.0,
+      "volatility_30d": 0.3696,
       "beta": 1.0,
-      "volume": 21419,
+      "volume": 21373,
       "dividend_yield": 0.0276
     },
     "015230.KS": {
-      "price": 5760.0,
-      "volatility_30d": 0.4132,
+      "price": 5990.0,
+      "volatility_30d": 0.4094,
       "beta": 1.0,
-      "volume": 46663,
+      "volume": 46707,
       "dividend_yield": 0.0322
     },
     "015760.KS": {
-      "price": 26350.0,
-      "volatility_30d": 0.5302,
+      "price": 26750.0,
+      "volatility_30d": 0.5362,
       "beta": 1.0,
-      "volume": 1803376,
+      "volume": 1797983,
       "dividend_yield": 0.0564
     },
     "016380.KS": {
-      "price": 4345.0,
-      "volatility_30d": 0.364,
+      "price": 4385.0,
+      "volatility_30d": 0.3659,
       "beta": 1.0,
-      "volume": 334303,
+      "volume": 336678,
       "dividend_yield": 0.0473
     },
     "017390.KS": {
-      "price": 59300.0,
-      "volatility_30d": 0.2748,
+      "price": 60200.0,
+      "volatility_30d": 0.2777,
       "beta": 1.0,
-      "volume": 6175,
+      "volume": 6070,
       "dividend_yield": 0.0481
     },
     "017670.KS": {
-      "price": 72350.0,
-      "volatility_30d": 0.5405,
+      "price": 72600.0,
+      "volatility_30d": 0.5367,
       "beta": 1.0,
-      "volume": 1131016,
+      "volume": 1113961,
       "dividend_yield": 0.0462
     },
     "017800.KS": {
-      "price": 68200.0,
-      "volatility_30d": 0.423,
+      "price": 68700.0,
+      "volatility_30d": 0.4232,
       "beta": 1.0,
-      "volume": 171984,
+      "volume": 172391,
       "dividend_yield": 0.2198
     },
     "017900.KS": {
-      "price": 6940.0,
-      "volatility_30d": 0.8112,
+      "price": 6670.0,
+      "volatility_30d": 0.785,
       "beta": 1.0,
-      "volume": 929920,
+      "volume": 898448,
       "dividend_yield": 0.74
     },
     "018880.KS": {
-      "price": 3680.0,
-      "volatility_30d": 0.5152,
+      "price": 3860.0,
+      "volatility_30d": 0.5212,
       "beta": 1.0,
-      "volume": 4123578,
+      "volume": 4330879,
       "dividend_yield": 0.0
     },
     "020150.KS": {
-      "price": 44150.0,
-      "volatility_30d": 0.8826,
+      "price": 44800.0,
+      "volatility_30d": 0.8452,
       "beta": 1.0,
-      "volume": 264425,
+      "volume": 261761,
       "dividend_yield": 0.0
     },
     "020560.KS": {
       "price": 8550.0,
-      "volatility_30d": 0.5114,
+      "volatility_30d": 0.3824,
       "beta": 1.0,
-      "volume": 178357,
+      "volume": 150103,
       "dividend_yield": 0.0
     },
     "021240.KS": {
-      "price": 95300.0,
-      "volatility_30d": 0.4158,
+      "price": 95700.0,
+      "volatility_30d": 0.4122,
       "beta": 1.0,
-      "volume": 147484,
+      "volume": 143519,
       "dividend_yield": 0.0415
     },
     "023350.KS": {
-      "price": 3385.0,
-      "volatility_30d": 0.2574,
+      "price": 3420.0,
+      "volatility_30d": 0.2579,
       "beta": 1.0,
-      "volume": 9599,
+      "volume": 9266,
       "dividend_yield": 0.0439
     },
     "023530.KS": {
-      "price": 72900.0,
-      "volatility_30d": 0.5158,
+      "price": 75800.0,
+      "volatility_30d": 0.5257,
       "beta": 1.0,
-      "volume": 101779,
+      "volume": 101284,
       "dividend_yield": 0.0577
     },
     "023590.KS": {
       "price": 40400.0,
-      "volatility_30d": 0.6061,
+      "volatility_30d": 0.6236,
       "beta": 1.0,
-      "volume": 67523,
+      "volume": 70133,
       "dividend_yield": 0.0506
     },
     "024110.KS": {
-      "price": 18150.0,
-      "volatility_30d": 0.3322,
+      "price": 18480.0,
+      "volatility_30d": 0.3355,
       "beta": 1.0,
-      "volume": 989943,
+      "volume": 984848,
       "dividend_yield": 0.0722
     },
     "024720.KS": {
-      "price": 10140.0,
-      "volatility_30d": 0.3393,
+      "price": 10370.0,
+      "volatility_30d": 0.3362,
       "beta": 1.0,
-      "volume": 50770,
+      "volume": 50886,
       "dividend_yield": 0.0213
     },
     "025540.KS": {
-      "price": 60300.0,
-      "volatility_30d": 0.7467,
+      "price": 60600.0,
+      "volatility_30d": 0.7443,
       "beta": 1.0,
-      "volume": 31480,
+      "volume": 32025,
       "dividend_yield": 0.0662
     },
     "026960.KS": {
-      "price": 24900.0,
-      "volatility_30d": 0.2063,
+      "price": 25300.0,
+      "volatility_30d": 0.2104,
       "beta": 1.0,
-      "volume": 67066,
+      "volume": 76282,
       "dividend_yield": 0.0451
     },
     "028050.KS": {
-      "price": 72600.0,
-      "volatility_30d": 0.5634,
+      "price": 71500.0,
+      "volatility_30d": 0.5601,
       "beta": 1.0,
-      "volume": 2091630,
+      "volume": 2026134,
       "dividend_yield": 0.0122
     },
     "028260.KS": {
-      "price": 314000.0,
-      "volatility_30d": 0.6505,
+      "price": 319000.0,
+      "volatility_30d": 0.6512,
       "beta": 1.0,
-      "volume": 275914,
+      "volume": 275345,
       "dividend_yield": 0.99
     },
     "028300.KQ": {
-      "price": 28550.0,
-      "volatility_30d": 0.5127,
+      "price": 28250.0,
+      "volatility_30d": 0.5147,
       "beta": 1.0,
-      "volume": 486777,
+      "volume": 473908,
       "dividend_yield": 0.0
     },
     "028670.KS": {
-      "price": 5170.0,
-      "volatility_30d": 0.4441,
+      "price": 5310.0,
+      "volatility_30d": 0.4448,
       "beta": 1.0,
-      "volume": 1935219,
+      "volume": 1881630,
       "dividend_yield": 0.0303
     },
     "029530.KS": {
-      "price": 46000.0,
-      "volatility_30d": 0.2499,
+      "price": 47000.0,
+      "volatility_30d": 0.2496,
       "beta": 1.0,
-      "volume": 12412,
+      "volume": 12640,
       "dividend_yield": 0.0224
     },
     "029780.KS": {
-      "price": 43850.0,
-      "volatility_30d": 0.2734,
+      "price": 44350.0,
+      "volatility_30d": 0.2753,
       "beta": 1.0,
-      "volume": 109131,
+      "volume": 109381,
       "dividend_yield": 0.0684
     },
     "030200.KS": {
-      "price": 46750.0,
-      "volatility_30d": 0.2997,
+      "price": 47300.0,
+      "volatility_30d": 0.3021,
       "beta": 1.0,
-      "volume": 501945,
+      "volume": 499116,
       "dividend_yield": 0.0518
     },
     "032640.KS": {
-      "price": 14600.0,
-      "volatility_30d": 0.3458,
+      "price": 14810.0,
+      "volatility_30d": 0.3402,
       "beta": 1.0,
-      "volume": 1132099,
+      "volume": 1108693,
       "dividend_yield": 0.0463
     },
     "033240.KS": {
-      "price": 24950.0,
-      "volatility_30d": 1.2544,
+      "price": 22700.0,
+      "volatility_30d": 1.268,
       "beta": 1.0,
-      "volume": 255203,
+      "volume": 270355,
       "dividend_yield": 0.0
     },
     "033270.KS": {
-      "price": 17270.0,
-      "volatility_30d": 0.2497,
+      "price": 17250.0,
+      "volatility_30d": 0.2505,
       "beta": 1.0,
-      "volume": 24654,
+      "volume": 24225,
       "dividend_yield": 0.0361
     },
     "033780.KS": {
-      "price": 159300.0,
-      "volatility_30d": 0.2028,
+      "price": 160300.0,
+      "volatility_30d": 0.2012,
       "beta": 1.0,
-      "volume": 321546,
+      "volume": 319147,
       "dividend_yield": 0.0407
     },
     "034020.KS": {
-      "price": 52000.0,
-      "volatility_30d": 0.7364,
+      "price": 55900.0,
+      "volatility_30d": 0.766,
       "beta": 1.0,
-      "volume": 2332577,
+      "volume": 2389197,
       "dividend_yield": 0.0
     },
     "034220.KS": {
-      "price": 6970.0,
-      "volatility_30d": 0.4787,
+      "price": 6940.0,
+      "volatility_30d": 0.4795,
       "beta": 1.0,
-      "volume": 1988696,
+      "volume": 1944831,
       "dividend_yield": 0.0
     },
     "034730.KS": {
-      "price": 525000.0,
-      "volatility_30d": 0.7843,
+      "price": 535000.0,
+      "volatility_30d": 0.7813,
       "beta": 1.0,
-      "volume": 168136,
+      "volume": 167959,
       "dividend_yield": 0.0146
     },
     "035420.KS": {
-      "price": 156600.0,
-      "volatility_30d": 0.4553,
+      "price": 157000.0,
+      "volatility_30d": 0.4552,
       "beta": 1.0,
-      "volume": 796472,
+      "volume": 770758,
       "dividend_yield": 0.0178
     },
     "035600.KQ": {
-      "price": 10150.0,
-      "volatility_30d": 0.312,
+      "price": 10140.0,
+      "volatility_30d": 0.3106,
       "beta": 1.0,
-      "volume": 116425,
+      "volume": 117417,
       "dividend_yield": 0.0763
     },
     "035720.KS": {
-      "price": 30750.0,
-      "volatility_30d": 0.464,
+      "price": 30550.0,
+      "volatility_30d": 0.4625,
       "beta": 1.0,
-      "volume": 1438157,
+      "volume": 1414345,
       "dividend_yield": 0.25
     },
     "036460.KS": {
-      "price": 36850.0,
-      "volatility_30d": 0.3401,
+      "price": 37300.0,
+      "volatility_30d": 0.3389,
       "beta": 1.0,
-      "volume": 171503,
+      "volume": 176003,
       "dividend_yield": 0.0322
     },
     "036570.KS": {
-      "price": 180200.0,
-      "volatility_30d": 0.5313,
+      "price": 183600.0,
+      "volatility_30d": 0.534,
       "beta": 1.0,
-      "volume": 86698,
+      "volume": 83810,
       "dividend_yield": 0.65
     },
     "036930.KQ": {
-      "price": 146600.0,
-      "volatility_30d": 1.0978,
+      "price": 139800.0,
+      "volatility_30d": 0.9858,
       "beta": 1.0,
-      "volume": 1382406,
+      "volume": 1337620,
       "dividend_yield": 0.0
     },
     "037270.KS": {
-      "price": 3180.0,
-      "volatility_30d": 0.7654,
+      "price": 3215.0,
+      "volatility_30d": 0.7653,
       "beta": 1.0,
-      "volume": 1703437,
+      "volume": 1708172,
       "dividend_yield": 0.96
     },
     "039030.KQ": {
-      "price": 302500.0,
-      "volatility_30d": 0.8912,
+      "price": 293500.0,
+      "volatility_30d": 0.8562,
       "beta": 1.0,
-      "volume": 100881,
+      "volume": 99254,
       "dividend_yield": 0.4
     },
     "039200.KQ": {
-      "price": 30550.0,
-      "volatility_30d": 0.7893,
+      "price": 29500.0,
+      "volatility_30d": 0.7816,
       "beta": 1.0,
-      "volume": 194595,
+      "volume": 195916,
       "dividend_yield": 0.0
     },
     "039490.KS": {
       "price": 249500.0,
-      "volatility_30d": 0.6805,
+      "volatility_30d": 0.6778,
       "beta": 1.0,
-      "volume": 144903,
+      "volume": 145436,
       "dividend_yield": 0.0774
     },
     "041510.KQ": {
       "price": 91000.0,
-      "volatility_30d": 0.6909,
+      "volatility_30d": 0.689,
       "beta": 1.0,
-      "volume": 217191,
+      "volume": 217478,
       "dividend_yield": 0.0182
     },
     "042660.KS": {
-      "price": 52200.0,
-      "volatility_30d": 0.5951,
+      "price": 52500.0,
+      "volatility_30d": 0.5954,
       "beta": 1.0,
-      "volume": 870907,
+      "volume": 866407,
       "dividend_yield": 0.0
     },
     "042700.KS": {
-      "price": 171100.0,
-      "volatility_30d": 0.7918,
+      "price": 167900.0,
+      "volatility_30d": 0.7812,
       "beta": 1.0,
-      "volume": 648321,
+      "volume": 635096,
       "dividend_yield": 0.47
     },
     "043150.KQ": {
-      "price": 17710.0,
-      "volatility_30d": 0.314,
+      "price": 17640.0,
+      "volatility_30d": 0.3068,
       "beta": 1.0,
-      "volume": 22737,
+      "volume": 20658,
       "dividend_yield": 0.0
     },
     "047040.KS": {
-      "price": 11380.0,
-      "volatility_30d": 0.725,
+      "price": 11720.0,
+      "volatility_30d": 0.7266,
       "beta": 1.0,
-      "volume": 3050839,
+      "volume": 3005756,
       "dividend_yield": 0.0
     },
     "047810.KS": {
-      "price": 107000.0,
-      "volatility_30d": 0.5904,
+      "price": 108900.0,
+      "volatility_30d": 0.5447,
       "beta": 1.0,
-      "volume": 245825,
+      "volume": 246166,
       "dividend_yield": 0.51
     },
     "048410.KQ": {
-      "price": 6360.0,
-      "volatility_30d": 0.7763,
+      "price": 6610.0,
+      "volatility_30d": 0.78,
       "beta": 1.0,
-      "volume": 1110527,
+      "volume": 1114498,
       "dividend_yield": 0.0
     },
     "051600.KS": {
-      "price": 36550.0,
-      "volatility_30d": 0.3247,
+      "price": 37300.0,
+      "volatility_30d": 0.3267,
       "beta": 1.0,
-      "volume": 116434,
+      "volume": 112971,
       "dividend_yield": 0.046
     },
     "051900.KS": {
-      "price": 232000.0,
-      "volatility_30d": 0.3808,
+      "price": 236500.0,
+      "volatility_30d": 0.3774,
       "beta": 1.0,
-      "volume": 46883,
+      "volume": 46290,
       "dividend_yield": 0.0102
     },
     "051910.KS": {
-      "price": 267000.0,
-      "volatility_30d": 0.6779,
+      "price": 264500.0,
+      "volatility_30d": 0.6739,
       "beta": 1.0,
-      "volume": 199756,
+      "volume": 197534,
       "dividend_yield": 0.75
     },
     "052690.KS": {
-      "price": 76300.0,
-      "volatility_30d": 0.7408,
+      "price": 83900.0,
+      "volatility_30d": 0.7934,
       "beta": 1.0,
-      "volume": 169544,
+      "volume": 180708,
       "dividend_yield": 0.0172
     },
     "053610.KQ": {
-      "price": 71400.0,
-      "volatility_30d": 0.9598,
+      "price": 71000.0,
+      "volatility_30d": 0.9021,
       "beta": 1.0,
-      "volume": 39715,
+      "volume": 39646,
       "dividend_yield": 0.56
     },
     "053800.KQ": {
-      "price": 342500.0,
-      "volatility_30d": 1.5177,
+      "price": 354000.0,
+      "volatility_30d": 1.512,
       "beta": 1.0,
-      "volume": 892194,
+      "volume": 885798,
       "dividend_yield": 0.57
     },
     "055550.KS": {
-      "price": 83900.0,
-      "volatility_30d": 0.451,
+      "price": 85800.0,
+      "volatility_30d": 0.4558,
       "beta": 1.0,
-      "volume": 991334,
+      "volume": 972053,
       "dividend_yield": 0.0383
     },
     "058430.KS": {
-      "price": 3875.0,
-      "volatility_30d": 0.5064,
+      "price": 3925.0,
+      "volatility_30d": 0.5046,
       "beta": 1.0,
-      "volume": 106111,
+      "volume": 106269,
       "dividend_yield": 0.0282
     },
     "058470.KQ": {
-      "price": 53400.0,
-      "volatility_30d": 0.8853,
+      "price": 52000.0,
+      "volatility_30d": 0.8684,
       "beta": 1.0,
-      "volume": 581891,
+      "volume": 572219,
       "dividend_yield": 0.0152
     },
     "064350.KS": {
-      "price": 71800.0,
-      "volatility_30d": 0.6893,
+      "price": 72300.0,
+      "volatility_30d": 0.6874,
       "beta": 1.0,
-      "volume": 414890,
+      "volume": 420442,
       "dividend_yield": 0.88
     },
     "064550.KQ": {
-      "price": 7680.0,
-      "volatility_30d": 0.959,
+      "price": 7470.0,
+      "volatility_30d": 0.9353,
       "beta": 1.0,
-      "volume": 392665,
+      "volume": 378936,
       "dividend_yield": 0.0
     },
     "064760.KQ": {
-      "price": 179500.0,
-      "volatility_30d": 0.8687,
+      "price": 173300.0,
+      "volatility_30d": 0.7867,
       "beta": 1.0,
-      "volume": 56826,
+      "volume": 54585,
       "dividend_yield": 0.0
     },
     "064960.KS": {
-      "price": 26200.0,
-      "volatility_30d": 0.491,
+      "price": 26550.0,
+      "volatility_30d": 0.4905,
       "beta": 1.0,
-      "volume": 72425,
+      "volume": 70416,
       "dividend_yield": 0.0308
     },
     "066570.KS": {
-      "price": 168000.0,
-      "volatility_30d": 0.7947,
+      "price": 167100.0,
+      "volatility_30d": 0.7956,
       "beta": 1.0,
-      "volume": 716683,
+      "volume": 716901,
       "dividend_yield": 0.9
     },
     "067310.KQ": {
-      "price": 23750.0,
-      "volatility_30d": 1.0238,
+      "price": 23050.0,
+      "volatility_30d": 0.9743,
       "beta": 1.0,
-      "volume": 1261246,
+      "volume": 1240166,
       "dividend_yield": 0.0
     },
     "068270.KS": {
-      "price": 212000.0,
-      "volatility_30d": 0.363,
+      "price": 213500.0,
+      "volatility_30d": 0.3632,
       "beta": 1.0,
-      "volume": 491128,
+      "volume": 479497,
       "dividend_yield": 0.34
     },
     "068760.KQ": {
-      "price": 40800.0,
-      "volatility_30d": 0.4091,
+      "price": 41200.0,
+      "volatility_30d": 0.3907,
       "beta": 1.0,
-      "volume": 77648,
+      "volume": 73618,
       "dividend_yield": 0.49
     },
     "069260.KS": {
-      "price": 11120.0,
-      "volatility_30d": 0.5952,
+      "price": 11340.0,
+      "volatility_30d": 0.5987,
       "beta": 1.0,
-      "volume": 180090,
+      "volume": 180160,
       "dividend_yield": 0.0962
     },
     "069500.KS": {
-      "price": 80690.0,
-      "volatility_30d": 0.5518,
+      "price": 80815.0,
+      "volatility_30d": 0.547,
       "beta": 1.0,
-      "volume": 20558872,
+      "volume": 20340894,
       "dividend_yield": 0.0
     },
     "069620.KS": {
-      "price": 98100.0,
-      "volatility_30d": 0.4678,
+      "price": 99400.0,
+      "volatility_30d": 0.4701,
       "beta": 1.0,
-      "volume": 29450,
+      "volume": 29766,
       "dividend_yield": 0.63
     },
     "069960.KS": {
-      "price": 79800.0,
-      "volatility_30d": 0.53,
+      "price": 81500.0,
+      "volatility_30d": 0.5353,
       "beta": 1.0,
-      "volume": 105429,
+      "volume": 105636,
       "dividend_yield": 0.0267
     },
     "071050.KS": {
-      "price": 144800.0,
-      "volatility_30d": 0.655,
+      "price": 147200.0,
+      "volatility_30d": 0.657,
       "beta": 1.0,
-      "volume": 247583,
+      "volume": 244591,
       "dividend_yield": 0.0642
     },
     "071840.KS": {
-      "price": 5260.0,
-      "volatility_30d": 0.2167,
+      "price": 5250.0,
+      "volatility_30d": 0.217,
       "beta": 1.0,
-      "volume": 10619,
+      "volume": 10626,
       "dividend_yield": 0.0573
     },
     "072710.KS": {
-      "price": 99100.0,
-      "volatility_30d": 0.435,
+      "price": 99700.0,
+      "volatility_30d": 0.4505,
       "beta": 1.0,
-      "volume": 4866,
+      "volume": 5320,
       "dividend_yield": 0.0331
     },
     "078520.KS": {
-      "price": 8270.0,
-      "volatility_30d": 0.4234,
+      "price": 8340.0,
+      "volatility_30d": 0.4185,
       "beta": 1.0,
-      "volume": 51925,
+      "volume": 52283,
       "dividend_yield": 0.0465
     },
     "078930.KS": {
-      "price": 69600.0,
-      "volatility_30d": 0.676,
+      "price": 71350.0,
+      "volatility_30d": 0.6789,
       "beta": 1.0,
-      "volume": 417847,
+      "volume": 414975,
       "dividend_yield": 0.041
     },
     "079430.KS": {
-      "price": 4915.0,
-      "volatility_30d": 0.2217,
+      "price": 4950.0,
+      "volatility_30d": 0.2212,
       "beta": 1.0,
-      "volume": 12058,
+      "volume": 12045,
       "dividend_yield": 0.0263
     },
     "079550.KS": {
-      "price": 441500.0,
-      "volatility_30d": 0.7386,
+      "price": 437500.0,
+      "volatility_30d": 0.6791,
       "beta": 1.0,
-      "volume": 132266,
+      "volume": 129843,
       "dividend_yield": 0.74
     },
     "079960.KQ": {
-      "price": 13830.0,
-      "volatility_30d": 0.4433,
+      "price": 13720.0,
+      "volatility_30d": 0.442,
       "beta": 1.0,
-      "volume": 32157,
+      "volume": 32090,
       "dividend_yield": 0.0
     },
     "081000.KS": {
-      "price": 8420.0,
-      "volatility_30d": 0.3679,
+      "price": 8500.0,
+      "volatility_30d": 0.3627,
       "beta": 1.0,
-      "volume": 14096,
+      "volume": 13925,
       "dividend_yield": 0.0354
     },
     "081660.KS": {
-      "price": 29950.0,
-      "volatility_30d": 0.541,
+      "price": 31950.0,
+      "volatility_30d": 0.5758,
       "beta": 1.0,
-      "volume": 156106,
+      "volume": 157040,
       "dividend_yield": 0.0661
     },
     "086280.KS": {
-      "price": 227500.0,
-      "volatility_30d": 0.4706,
+      "price": 228500.0,
+      "volatility_30d": 0.4709,
       "beta": 1.0,
-      "volume": 130834,
+      "volume": 129997,
       "dividend_yield": 0.0272
     },
     "086450.KQ": {
-      "price": 25150.0,
-      "volatility_30d": 0.5992,
+      "price": 25550.0,
+      "volatility_30d": 0.5943,
       "beta": 1.0,
-      "volume": 568469,
+      "volume": 569576,
       "dividend_yield": 0.0
     },
     "086520.KQ": {
-      "price": 71500.0,
-      "volatility_30d": 0.7961,
+      "price": 70000.0,
+      "volatility_30d": 0.7438,
       "beta": 1.0,
-      "volume": 666213,
+      "volume": 640989,
       "dividend_yield": 0.0
     },
     "086790.KS": {
-      "price": 111300.0,
-      "volatility_30d": 0.4619,
+      "price": 112800.0,
+      "volatility_30d": 0.4623,
       "beta": 1.0,
-      "volume": 864332,
+      "volume": 857343,
       "dividend_yield": 0.0454
     },
     "086900.KQ": {
-      "price": 80500.0,
-      "volatility_30d": 0.4922,
+      "price": 80400.0,
+      "volatility_30d": 0.4848,
       "beta": 1.0,
-      "volume": 19117,
+      "volume": 17757,
       "dividend_yield": 0.0158
     },
     "088260.KS": {
-      "price": 2620.0,
-      "volatility_30d": 0.3574,
+      "price": 2635.0,
+      "volatility_30d": 0.357,
       "beta": 1.0,
-      "volume": 189516,
+      "volume": 191455,
       "dividend_yield": 0.1338
     },
     "088980.KS": {
-      "price": 9580.0,
-      "volatility_30d": 0.1268,
+      "price": 9670.0,
+      "volatility_30d": 0.1295,
       "beta": 1.0,
-      "volume": 745006,
+      "volume": 756912,
       "dividend_yield": 0.0
     },
     "089860.KS": {
-      "price": 58300.0,
-      "volatility_30d": 0.0535,
+      "price": 58500.0,
+      "volatility_30d": 0.054,
       "beta": 1.0,
-      "volume": 116399,
+      "volume": 114181,
       "dividend_yield": 0.0206
     },
     "092230.KS": {
-      "price": 93000.0,
-      "volatility_30d": 0.3492,
+      "price": 92700.0,
+      "volatility_30d": 0.3506,
       "beta": 1.0,
-      "volume": 3131,
+      "volume": 3251,
       "dividend_yield": 0.0697
     },
     "093370.KS": {
-      "price": 9130.0,
-      "volatility_30d": 0.8997,
+      "price": 8500.0,
+      "volatility_30d": 0.8076,
       "beta": 1.0,
-      "volume": 1577135,
+      "volume": 1561103,
       "dividend_yield": 0.0
     },
     "095340.KQ": {
-      "price": 119400.0,
-      "volatility_30d": 0.9993,
+      "price": 110700.0,
+      "volatility_30d": 0.9745,
       "beta": 1.0,
-      "volume": 164764,
+      "volume": 165109,
       "dividend_yield": 0.0
     },
     "095660.KQ": {
-      "price": 16330.0,
-      "volatility_30d": 0.4538,
+      "price": 16180.0,
+      "volatility_30d": 0.4488,
       "beta": 1.0,
-      "volume": 57336,
+      "volume": 56102,
       "dividend_yield": 0.0
     },
     "095700.KQ": {
-      "price": 2050.0,
-      "volatility_30d": 0.5621,
+      "price": 1992.0,
+      "volatility_30d": 0.5564,
       "beta": 1.0,
-      "volume": 107201,
+      "volume": 106367,
       "dividend_yield": 0.0
     },
     "095720.KS": {
-      "price": 1237.0,
-      "volatility_30d": 0.2248,
+      "price": 1233.0,
+      "volatility_30d": 0.2254,
       "beta": 1.0,
-      "volume": 17653,
+      "volume": 17108,
       "dividend_yield": 0.1397
     },
     "096530.KQ": {
-      "price": 26600.0,
-      "volatility_30d": 0.4518,
+      "price": 26550.0,
+      "volatility_30d": 0.4527,
       "beta": 1.0,
-      "volume": 267975,
+      "volume": 261560,
       "dividend_yield": 0.0512
     },
     "096760.KS": {
-      "price": 3935.0,
-      "volatility_30d": 0.2586,
+      "price": 3970.0,
+      "volatility_30d": 0.2572,
       "beta": 1.0,
-      "volume": 56802,
+      "volume": 55079,
       "dividend_yield": 0.0565
     },
     "096770.KS": {
-      "price": 92300.0,
-      "volatility_30d": 0.3916,
+      "price": 92500.0,
+      "volatility_30d": 0.3899,
       "beta": 1.0,
-      "volume": 439389,
+      "volume": 435897,
       "dividend_yield": 0.0
     },
     "097230.KS": {
-      "price": 12110.0,
-      "volatility_30d": 0.553,
+      "price": 12450.0,
+      "volatility_30d": 0.5556,
       "beta": 1.0,
-      "volume": 219121,
+      "volume": 219898,
       "dividend_yield": 0.0
     },
     "097520.KS": {
-      "price": 17870.0,
-      "volatility_30d": 0.5376,
+      "price": 17640.0,
+      "volatility_30d": 0.5418,
       "beta": 1.0,
-      "volume": 54594,
+      "volume": 54734,
       "dividend_yield": 0.0288
     },
     "097950.KS": {
-      "price": 183600.0,
-      "volatility_30d": 0.2789,
+      "price": 185900.0,
+      "volatility_30d": 0.2785,
       "beta": 1.0,
-      "volume": 46711,
+      "volume": 46109,
       "dividend_yield": 0.033
     },
     "102110.KS": {
-      "price": 80450.0,
-      "volatility_30d": 0.555,
+      "price": 80625.0,
+      "volatility_30d": 0.5504,
       "beta": 1.0,
-      "volume": 7541859,
+      "volume": 7372330,
       "dividend_yield": 0.0
     },
     "102260.KS": {
-      "price": 3460.0,
-      "volatility_30d": 0.3089,
+      "price": 3515.0,
+      "volatility_30d": 0.3056,
       "beta": 1.0,
-      "volume": 86175,
+      "volume": 83767,
       "dividend_yield": 0.0433
     },
     "103140.KS": {
-      "price": 54500.0,
-      "volatility_30d": 0.5248,
+      "price": 54800.0,
+      "volatility_30d": 0.5245,
       "beta": 1.0,
-      "volume": 69202,
+      "volume": 68856,
       "dividend_yield": 0.0326
     },
     "105560.KS": {
-      "price": 141400.0,
-      "volatility_30d": 0.4551,
+      "price": 142500.0,
+      "volatility_30d": 0.4557,
       "beta": 1.0,
-      "volume": 921615,
+      "volume": 905523,
       "dividend_yield": 0.0374
     },
     "105840.KS": {
-      "price": 9650.0,
-      "volatility_30d": 0.7329,
+      "price": 10080.0,
+      "volatility_30d": 0.7331,
       "beta": 1.0,
-      "volume": 121924,
+      "volume": 131061,
       "dividend_yield": 0.0329
     },
     "108670.KS": {
-      "price": 23450.0,
-      "volatility_30d": 0.3587,
+      "price": 23900.0,
+      "volatility_30d": 0.3614,
       "beta": 1.0,
-      "volume": 15655,
+      "volume": 15421,
       "dividend_yield": 0.0
     },
     "108860.KQ": {
-      "price": 8940.0,
-      "volatility_30d": 0.8016,
+      "price": 8620.0,
+      "volatility_30d": 0.8091,
       "beta": 1.0,
-      "volume": 524337,
+      "volume": 533535,
       "dividend_yield": 0.0
     },
     "111770.KS": {
-      "price": 68500.0,
-      "volatility_30d": 0.4005,
+      "price": 71400.0,
+      "volatility_30d": 0.4191,
       "beta": 1.0,
-      "volume": 76503,
+      "volume": 76297,
       "dividend_yield": 0.0379
     },
     "112040.KQ": {
-      "price": 16660.0,
-      "volatility_30d": 0.6125,
+      "price": 16620.0,
+      "volatility_30d": 0.6104,
       "beta": 1.0,
-      "volume": 192222,
+      "volume": 189919,
       "dividend_yield": 0.0
     },
     "114090.KS": {
-      "price": 6770.0,
-      "volatility_30d": 0.5506,
+      "price": 6760.0,
+      "volatility_30d": 0.5515,
       "beta": 1.0,
-      "volume": 147635,
+      "volume": 144692,
       "dividend_yield": 0.0612
     },
     "114800.KS": {
-      "price": 1272.0,
-      "volatility_30d": 0.5598,
+      "price": 1270.0,
+      "volatility_30d": 0.555,
       "beta": 1.0,
-      "volume": 989616374,
+      "volume": 977691439,
       "dividend_yield": 0.0
     },
     "117730.KS": {
-      "price": 14650.0,
-      "volatility_30d": 0.705,
+      "price": 14280.0,
+      "volatility_30d": 0.6759,
       "beta": 1.0,
-      "volume": 192690,
+      "volume": 193078,
       "dividend_yield": 0.0
     },
     "120110.KS": {
-      "price": 36050.0,
-      "volatility_30d": 0.5677,
+      "price": 36550.0,
+      "volatility_30d": 0.5693,
       "beta": 1.0,
-      "volume": 164512,
+      "volume": 162344,
       "dividend_yield": 0.0451
     },
     "123890.KS": {
-      "price": 2100.0,
-      "volatility_30d": 0.2871,
+      "price": 2120.0,
+      "volatility_30d": 0.2883,
       "beta": 1.0,
-      "volume": 145458,
+      "volume": 145708,
       "dividend_yield": 0.0723
     },
     "128820.KS": {
-      "price": 4115.0,
-      "volatility_30d": 0.4197,
+      "price": 4100.0,
+      "volatility_30d": 0.4181,
       "beta": 1.0,
-      "volume": 240548,
+      "volume": 239138,
       "dividend_yield": 0.0288
     },
     "132030.KS": {
-      "price": 20120.0,
-      "volatility_30d": 0.2736,
+      "price": 20055.0,
+      "volatility_30d": 0.2734,
       "beta": 1.0,
-      "volume": 103037,
+      "volume": 104192,
       "dividend_yield": 0.0
     },
     "138040.KS": {
-      "price": 130100.0,
-      "volatility_30d": 0.5302,
+      "price": 132500.0,
+      "volatility_30d": 0.5334,
       "beta": 1.0,
-      "volume": 226418,
+      "volume": 223554,
       "dividend_yield": 0.0
     },
     "138930.KS": {
-      "price": 13420.0,
-      "volatility_30d": 0.4065,
+      "price": 13590.0,
+      "volatility_30d": 0.408,
       "beta": 1.0,
-      "volume": 975643,
+      "volume": 959548,
       "dividend_yield": 0.0646
     },
     "139130.KS": {
-      "price": 15440.0,
-      "volatility_30d": 0.3331,
+      "price": 15900.0,
+      "volatility_30d": 0.3414,
       "beta": 1.0,
-      "volume": 429396,
+      "volume": 417580,
       "dividend_yield": 0.0477
     },
     "139480.KS": {
-      "price": 70100.0,
-      "volatility_30d": 0.4983,
+      "price": 70900.0,
+      "volatility_30d": 0.4374,
       "beta": 1.0,
-      "volume": 150658,
+      "volume": 133855,
       "dividend_yield": 0.0364
     },
     "139660.KS": {
-      "price": 8680.0,
-      "volatility_30d": 0.0815,
+      "price": 8690.0,
+      "volatility_30d": 0.0821,
       "beta": 1.0,
       "volume": 583,
       "dividend_yield": 0.0
     },
     "140860.KQ": {
-      "price": 167900.0,
-      "volatility_30d": 1.0375,
+      "price": 164400.0,
+      "volatility_30d": 1.0303,
       "beta": 1.0,
-      "volume": 35334,
+      "volume": 35267,
       "dividend_yield": 0.31
     },
     "145020.KQ": {
       "price": 201000.0,
-      "volatility_30d": 0.4127,
+      "volatility_30d": 0.4085,
       "beta": 1.0,
-      "volume": 42359,
+      "volume": 41085,
       "dividend_yield": 0.0
     },
     "145020.KS": {
       "price": 200500.0,
-      "volatility_30d": 0.4532,
+      "volatility_30d": 0.4126,
       "beta": 1.0,
-      "volume": 44296,
+      "volume": 42665,
       "dividend_yield": 0.0
     },
     "148020.KS": {
-      "price": 80915.0,
-      "volatility_30d": 0.554,
+      "price": 81095.0,
+      "volatility_30d": 0.5494,
       "beta": 1.0,
-      "volume": 1296566,
+      "volume": 1248462,
       "dividend_yield": 0.0
     },
     "148070.KS": {
-      "price": 110955.0,
-      "volatility_30d": 0.0568,
+      "price": 111150.0,
+      "volatility_30d": 0.0518,
       "beta": 1.0,
-      "volume": 19318,
+      "volume": 19113,
       "dividend_yield": 0.0
     },
     "152100.KS": {
-      "price": 81465.0,
-      "volatility_30d": 0.5522,
+      "price": 81600.0,
+      "volatility_30d": 0.5477,
       "beta": 1.0,
-      "volume": 307386,
+      "volume": 302083,
       "dividend_yield": 0.0
     },
     "153130.KS": {
-      "price": 113325.0,
-      "volatility_30d": 0.0018,
+      "price": 113375.0,
+      "volatility_30d": 0.0019,
       "beta": 1.0,
-      "volume": 16197,
+      "volume": 15684,
       "dividend_yield": 0.0
     },
     "156080.KS": {
-      "price": 38100.0,
-      "volatility_30d": 0.5598,
+      "price": 38190.0,
+      "volatility_30d": 0.5551,
       "beta": 1.0,
-      "volume": 7423,
+      "volume": 7298,
       "dividend_yield": 0.0
     },
     "157450.KS": {
-      "price": 110885.0,
-      "volatility_30d": 0.0017,
+      "price": 110930.0,
+      "volatility_30d": 0.0019,
       "beta": 1.0,
-      "volume": 12347,
+      "volume": 12698,
       "dividend_yield": 0.0
     },
     "161390.KS": {
-      "price": 62800.0,
-      "volatility_30d": 0.4252,
+      "price": 64400.0,
+      "volatility_30d": 0.4169,
       "beta": 1.0,
-      "volume": 332011,
+      "volume": 332417,
       "dividend_yield": 0.0376
     },
     "161510.KS": {
-      "price": 21390.0,
-      "volatility_30d": 0.2674,
+      "price": 21685.0,
+      "volatility_30d": 0.2702,
       "beta": 1.0,
-      "volume": 530948,
+      "volume": 530210,
       "dividend_yield": 0.0
     },
     "161890.KS": {
-      "price": 130700.0,
-      "volatility_30d": 0.4908,
+      "price": 132700.0,
+      "volatility_30d": 0.4878,
       "beta": 1.0,
-      "volume": 171063,
+      "volume": 169238,
       "dividend_yield": 0.63
     },
     "163560.KS": {
-      "price": 5090.0,
-      "volatility_30d": 0.2524,
+      "price": 5120.0,
+      "volatility_30d": 0.2531,
       "beta": 1.0,
-      "volume": 26140,
+      "volume": 26169,
       "dividend_yield": 0.0295
     },
     "166090.KQ": {
-      "price": 42300.0,
-      "volatility_30d": 0.9425,
+      "price": 40750.0,
+      "volatility_30d": 0.9088,
       "beta": 1.0,
-      "volume": 114199,
+      "volume": 113493,
       "dividend_yield": 0.72
     },
     "174350.KS": {
-      "price": 19455.0,
-      "volatility_30d": 0.2291,
+      "price": 19735.0,
+      "volatility_30d": 0.231,
       "beta": 1.0,
-      "volume": 12632,
+      "volume": 12623,
       "dividend_yield": 0.0
     },
     "175330.KS": {
-      "price": 23600.0,
-      "volatility_30d": 0.3774,
+      "price": 23700.0,
+      "volatility_30d": 0.3761,
       "beta": 1.0,
-      "volume": 664487,
+      "volume": 664042,
       "dividend_yield": 0.0717
     },
     "178920.KS": {
-      "price": 14440.0,
-      "volatility_30d": 0.5958,
+      "price": 14500.0,
+      "volatility_30d": 0.5867,
       "beta": 1.0,
-      "volume": 73449,
+      "volume": 72822,
       "dividend_yield": 0.0246
     },
     "182360.KQ": {
-      "price": 6300.0,
-      "volatility_30d": 0.5176,
+      "price": 6110.0,
+      "volatility_30d": 0.5075,
       "beta": 1.0,
-      "volume": 54865,
+      "volume": 54859,
       "dividend_yield": 0.0854
     },
     "182490.KS": {
-      "price": 13435.0,
-      "volatility_30d": 0.0379,
+      "price": 13485.0,
+      "volatility_30d": 0.0397,
       "beta": 1.0,
-      "volume": 175,
+      "volume": 174,
       "dividend_yield": 0.0
     },
     "185750.KS": {
-      "price": 64300.0,
-      "volatility_30d": 0.4815,
+      "price": 64100.0,
+      "volatility_30d": 0.4798,
       "beta": 1.0,
-      "volume": 20573,
+      "volume": 20378,
       "dividend_yield": 0.79
     },
     "192080.KS": {
-      "price": 61800.0,
-      "volatility_30d": 0.4154,
+      "price": 62100.0,
+      "volatility_30d": 0.4164,
       "beta": 1.0,
-      "volume": 52350,
+      "volume": 52307,
       "dividend_yield": 0.0207
     },
     "192400.KS": {
-      "price": 26650.0,
-      "volatility_30d": 0.2608,
+      "price": 27050.0,
+      "volatility_30d": 0.269,
       "beta": 1.0,
-      "volume": 23158,
+      "volume": 23303,
       "dividend_yield": 0.0604
     },
     "192820.KS": {
-      "price": 349000.0,
-      "volatility_30d": 0.5622,
+      "price": 351500.0,
+      "volatility_30d": 0.5054,
       "beta": 1.0,
-      "volume": 105816,
+      "volume": 98459,
       "dividend_yield": 0.95
     },
     "196170.KQ": {
-      "price": 179600.0,
-      "volatility_30d": 0.5824,
+      "price": 180100.0,
+      "volatility_30d": 0.5693,
       "beta": 1.0,
-      "volume": 426194,
+      "volume": 416811,
       "dividend_yield": 0.16
     },
     "204320.KS": {
-      "price": 45250.0,
-      "volatility_30d": 0.6076,
+      "price": 45100.0,
+      "volatility_30d": 0.6093,
       "beta": 1.0,
-      "volume": 336538,
+      "volume": 347241,
       "dividend_yield": 0.0186
     },
     "207940.KS": {
-      "price": 1406000.0,
-      "volatility_30d": 0.4358,
+      "price": 1431000.0,
+      "volatility_30d": 0.4324,
       "beta": 1.0,
-      "volume": 61186,
+      "volume": 60177,
       "dividend_yield": 0.0
     },
     "210780.KS": {
-      "price": 20955.0,
-      "volatility_30d": 0.2312,
+      "price": 21320.0,
+      "volatility_30d": 0.2346,
       "beta": 1.0,
-      "volume": 15692,
+      "volume": 15806,
       "dividend_yield": 0.0
     },
     "210980.KS": {
-      "price": 1946.0,
-      "volatility_30d": 0.3862,
+      "price": 1957.0,
+      "volatility_30d": 0.3876,
       "beta": 1.0,
-      "volume": 70433,
+      "volume": 67830,
       "dividend_yield": 0.0
     },
     "214150.KQ": {
-      "price": 25650.0,
-      "volatility_30d": 0.8045,
+      "price": 26050.0,
+      "volatility_30d": 0.8027,
       "beta": 1.0,
-      "volume": 353764,
+      "volume": 349645,
       "dividend_yield": 0.0388
     },
     "214320.KS": {
-      "price": 16730.0,
-      "volatility_30d": 0.207,
+      "price": 17110.0,
+      "volatility_30d": 0.2135,
       "beta": 1.0,
-      "volume": 93280,
+      "volume": 92432,
       "dividend_yield": 0.0708
     },
     "214390.KS": {
       "price": 5000.0,
-      "volatility_30d": 0.1705,
+      "volatility_30d": 0.1716,
       "beta": 1.0,
-      "volume": 15551,
+      "volume": 15251,
       "dividend_yield": 1.0
     },
     "215600.KS": {
-      "price": 2010.0,
-      "volatility_30d": 0.4271,
+      "price": 1965.0,
+      "volatility_30d": 0.4286,
       "beta": 1.0,
-      "volume": 340427,
+      "volume": 337387,
       "dividend_yield": 0.0
     },
     "216050.KS": {
-      "price": 5790.0,
-      "volatility_30d": 0.3476,
+      "price": 5860.0,
+      "volatility_30d": 0.3479,
       "beta": 1.0,
-      "volume": 33730,
+      "volume": 34039,
       "dividend_yield": 0.0
     },
     "217270.KQ": {
-      "price": 1992.0,
-      "volatility_30d": 0.3642,
+      "price": 2000.0,
+      "volatility_30d": 0.365,
       "beta": 1.0,
-      "volume": 35765,
+      "volume": 35427,
       "dividend_yield": 0.0
     },
     "217780.KS": {
-      "price": 6445.0,
+      "price": 6500.0,
       "volatility_30d": 0.1775,
       "beta": 1.0,
-      "volume": 1555,
+      "volume": 1566,
       "dividend_yield": 0.0
     },
     "226980.KS": {
-      "price": 19340.0,
-      "volatility_30d": 0.3895,
+      "price": 19540.0,
+      "volatility_30d": 0.384,
       "beta": 1.0,
-      "volume": 5413,
+      "volume": 5508,
       "dividend_yield": 0.0
     },
     "229200.KS": {
-      "price": 11955.0,
-      "volatility_30d": 0.6386,
+      "price": 11715.0,
+      "volatility_30d": 0.609,
       "beta": 1.0,
-      "volume": 49927571,
+      "volume": 49459866,
       "dividend_yield": 0.0
     },
     "229640.KS": {
-      "price": 39700.0,
-      "volatility_30d": 0.7496,
+      "price": 49150.0,
+      "volatility_30d": 1.0143,
       "beta": 1.0,
-      "volume": 139869,
+      "volume": 169448,
       "dividend_yield": 0.61
     },
     "229720.KS": {
-      "price": 28245.0,
-      "volatility_30d": 0.4911,
+      "price": 28260.0,
+      "volatility_30d": 0.4833,
       "beta": 1.0,
-      "volume": 3785,
+      "volume": 3802,
       "dividend_yield": 0.0
     },
     "238720.KS": {
-      "price": 44925.0,
-      "volatility_30d": 0.3433,
+      "price": 44005.0,
+      "volatility_30d": 0.3437,
       "beta": 1.0,
-      "volume": 1486,
+      "volume": 1476,
       "dividend_yield": 0.0
     },
     "240810.KQ": {
-      "price": 72800.0,
-      "volatility_30d": 1.034,
+      "price": 70300.0,
+      "volatility_30d": 0.923,
       "beta": 1.0,
-      "volume": 712786,
+      "volume": 685941,
       "dividend_yield": 0.28
     },
     "240810.KS": {
-      "price": 77200.0,
-      "volatility_30d": 1.0181,
+      "price": 71900.0,
+      "volatility_30d": 1.0406,
       "beta": 1.0,
-      "volume": 739839,
+      "volume": 720955,
       "dividend_yield": 0.0
     },
     "241560.KS": {
-      "price": 47300.0,
-      "volatility_30d": 0.3781,
+      "price": 47850.0,
+      "volatility_30d": 0.3787,
       "beta": 1.0,
-      "volume": 189519,
+      "volume": 184898,
       "dividend_yield": 0.036
     },
     "247540.KQ": {
-      "price": 97000.0,
-      "volatility_30d": 0.8578,
+      "price": 95000.0,
+      "volatility_30d": 0.7995,
       "beta": 1.0,
-      "volume": 389535,
+      "volume": 371807,
       "dividend_yield": 0.1
     },
     "247540.KS": {
-      "price": 100000.0,
-      "volatility_30d": 0.8809,
+      "price": 96300.0,
+      "volatility_30d": 0.8607,
       "beta": 1.0,
-      "volume": 403068,
+      "volume": 392972,
       "dividend_yield": 0.0
     },
     "248070.KS": {
-      "price": 11040.0,
-      "volatility_30d": 0.5357,
+      "price": 11020.0,
+      "volatility_30d": 0.5201,
       "beta": 1.0,
-      "volume": 140805,
+      "volume": 137118,
       "dividend_yield": 0.73
     },
     "250930.KS": {
-      "price": 1076.0,
-      "volatility_30d": 1.9239,
+      "price": 1035.0,
+      "volatility_30d": 1.7236,
       "beta": 1.0,
-      "volume": 1147715,
+      "volume": 1115700,
       "dividend_yield": 0.0
     },
     "251270.KS": {
-      "price": 30800.0,
-      "volatility_30d": 0.4832,
+      "price": 31150.0,
+      "volatility_30d": 0.4665,
       "beta": 1.0,
-      "volume": 134611,
+      "volume": 130841,
       "dividend_yield": 0.0287
     },
     "251340.KS": {
-      "price": 2600.0,
-      "volatility_30d": 0.6432,
+      "price": 2655.0,
+      "volatility_30d": 0.6132,
       "beta": 1.0,
-      "volume": 66013719,
+      "volume": 64449985,
       "dividend_yield": 0.0
     },
     "251590.KS": {
-      "price": 16345.0,
-      "volatility_30d": 0.2141,
+      "price": 16610.0,
+      "volatility_30d": 0.218,
       "beta": 1.0,
-      "volume": 3594,
+      "volume": 3920,
       "dividend_yield": 0.0
     },
     "252670.KS": {
       "price": 108.0,
-      "volatility_30d": 1.1118,
+      "volatility_30d": 1.1011,
       "beta": 1.0,
-      "volume": 7988247953,
+      "volume": 7892208374,
       "dividend_yield": 0.0
     },
     "256940.KS": {
-      "price": 4645.0,
-      "volatility_30d": 0.4731,
+      "price": 4510.0,
+      "volatility_30d": 0.4803,
       "beta": 1.0,
-      "volume": 27998,
+      "volume": 26945,
       "dividend_yield": 0.0
     },
     "259960.KS": {
-      "price": 195900.0,
-      "volatility_30d": 0.4753,
+      "price": 199400.0,
+      "volatility_30d": 0.3888,
       "beta": 1.0,
-      "volume": 110682,
+      "volume": 104983,
       "dividend_yield": 0.0111
     },
     "263750.KQ": {
-      "price": 28450.0,
-      "volatility_30d": 0.7554,
+      "price": 28750.0,
+      "volatility_30d": 0.753,
       "beta": 1.0,
-      "volume": 344883,
+      "volume": 343197,
       "dividend_yield": 0.0
     },
     "263750.KS": {
-      "price": 28750.0,
-      "volatility_30d": 0.755,
+      "price": 28300.0,
+      "volatility_30d": 0.756,
       "beta": 1.0,
-      "volume": 348862,
+      "volume": 347778,
       "dividend_yield": 0.0
     },
     "266360.KS": {
-      "price": 8755.0,
-      "volatility_30d": 0.3497,
+      "price": 8835.0,
+      "volatility_30d": 0.3493,
       "beta": 1.0,
-      "volume": 18465,
+      "volume": 17290,
       "dividend_yield": 0.0
     },
     "266390.KS": {
-      "price": 13845.0,
-      "volatility_30d": 0.3953,
+      "price": 13960.0,
+      "volatility_30d": 0.3814,
       "beta": 1.0,
-      "volume": 24004,
+      "volume": 21049,
       "dividend_yield": 0.0
     },
     "267250.KS": {
-      "price": 145200.0,
-      "volatility_30d": 0.6324,
+      "price": 151300.0,
+      "volatility_30d": 0.6263,
       "beta": 1.0,
-      "volume": 240949,
+      "volume": 242298,
       "dividend_yield": 0.0348
     },
     "267260.KS": {
-      "price": 552000.0,
-      "volatility_30d": 0.9686,
+      "price": 545000.0,
+      "volatility_30d": 0.9698,
       "beta": 1.0,
-      "volume": 197647,
+      "volume": 195665,
       "dividend_yield": 0.0172
     },
     "267290.KS": {
-      "price": 22200.0,
-      "volatility_30d": 0.1384,
+      "price": 22500.0,
+      "volatility_30d": 0.1325,
       "beta": 1.0,
-      "volume": 6329,
+      "volume": 6279,
       "dividend_yield": 0.0393
     },
     "271560.KS": {
-      "price": 115400.0,
-      "volatility_30d": 0.2812,
+      "price": 116100.0,
+      "volatility_30d": 0.2786,
       "beta": 1.0,
-      "volume": 82307,
+      "volume": 80971,
       "dividend_yield": 0.0455
     },
     "271940.KS": {
-      "price": 9850.0,
-      "volatility_30d": 0.4567,
+      "price": 9820.0,
+      "volatility_30d": 0.4543,
       "beta": 1.0,
-      "volume": 26207,
+      "volume": 26046,
       "dividend_yield": 0.0
     },
     "272210.KS": {
-      "price": 72000.0,
-      "volatility_30d": 0.791,
+      "price": 70700.0,
+      "volatility_30d": 0.7887,
       "beta": 1.0,
-      "volume": 564182,
+      "volume": 561620,
       "dividend_yield": 0.73
     },
     "272450.KS": {
-      "price": 7280.0,
-      "volatility_30d": 0.7315,
+      "price": 7500.0,
+      "volatility_30d": 0.7245,
       "beta": 1.0,
-      "volume": 1010355,
+      "volume": 756704,
       "dividend_yield": 0.0
     },
     "272560.KS": {
-      "price": 112750.0,
-      "volatility_30d": 0.0031,
+      "price": 112825.0,
+      "volatility_30d": 0.0033,
       "beta": 1.0,
-      "volume": 6644,
+      "volume": 6299,
       "dividend_yield": 0.0
     },
     "275980.KS": {
-      "price": 22710.0,
-      "volatility_30d": 0.2522,
+      "price": 22670.0,
+      "volatility_30d": 0.2521,
       "beta": 1.0,
-      "volume": 5466,
+      "volume": 5437,
       "dividend_yield": 0.0
     },
     "281820.KS": {
-      "price": 109400.0,
-      "volatility_30d": 1.0689,
+      "price": 113400.0,
+      "volatility_30d": 0.9629,
       "beta": 1.0,
-      "volume": 274715,
+      "volume": 266157,
       "dividend_yield": 0.41
     },
     "282330.KS": {
-      "price": 134700.0,
-      "volatility_30d": 0.3735,
+      "price": 139800.0,
+      "volatility_30d": 0.3861,
       "beta": 1.0,
-      "volume": 46710,
+      "volume": 45640,
       "dividend_yield": 0.0293
     },
     "285130.KS": {
-      "price": 45900.0,
-      "volatility_30d": 0.5056,
+      "price": 45750.0,
+      "volatility_30d": 0.4505,
       "beta": 1.0,
-      "volume": 58043,
+      "volume": 55518,
       "dividend_yield": 0.0248
     },
     "285690.KS": {
-      "price": 18275.0,
-      "volatility_30d": 0.3382,
+      "price": 18220.0,
+      "volatility_30d": 0.3384,
       "beta": 1.0,
       "volume": 5,
       "dividend_yield": 0.0
     },
     "293180.KS": {
-      "price": 81165.0,
-      "volatility_30d": 0.5561,
+      "price": 81205.0,
+      "volatility_30d": 0.5511,
       "beta": 1.0,
-      "volume": 68590,
+      "volume": 71981,
       "dividend_yield": 0.0
     },
     "294140.KQ": {
-      "price": 2030.0,
-      "volatility_30d": 0.5212,
+      "price": 1944.0,
+      "volatility_30d": 0.5251,
       "beta": 1.0,
-      "volume": 11127,
+      "volume": 11778,
       "dividend_yield": 0.0
     },
     "295040.KS": {
-      "price": 30320.0,
-      "volatility_30d": 0.556,
+      "price": 30360.0,
+      "volatility_30d": 0.5523,
       "beta": 1.0,
-      "volume": 126153,
+      "volume": 126899,
       "dividend_yield": 0.0
     },
     "298040.KS": {
-      "price": 2196000.0,
-      "volatility_30d": 0.8582,
+      "price": 2197000.0,
+      "volatility_30d": 0.8565,
       "beta": 1.0,
-      "volume": 48452,
+      "volume": 47799,
       "dividend_yield": 0.35
     },
     "298050.KS": {
-      "price": 190350.0,
-      "volatility_30d": 0.4946,
+      "price": 190000.0,
+      "volatility_30d": 0.4731,
       "beta": 1.0,
-      "volume": 11888,
+      "volume": 11483,
       "dividend_yield": 0.0134
     },
     "298380.KQ": {
-      "price": 53400.0,
-      "volatility_30d": 1.2952,
+      "price": 51300.0,
+      "volatility_30d": 1.2503,
       "beta": 1.0,
-      "volume": 670527,
+      "volume": 659301,
       "dividend_yield": 0.0
     },
     "298540.KS": {
-      "price": 4935.0,
-      "volatility_30d": 0.3814,
+      "price": 5030.0,
+      "volatility_30d": 0.3787,
       "beta": 1.0,
-      "volume": 25025,
+      "volume": 25358,
       "dividend_yield": 0.0
     },
     "300720.KS": {
-      "price": 15570.0,
-      "volatility_30d": 0.3261,
+      "price": 15780.0,
+      "volatility_30d": 0.3281,
       "beta": 1.0,
-      "volume": 59436,
+      "volume": 60771,
       "dividend_yield": 0.065
     },
     "302440.KS": {
-      "price": 37550.0,
-      "volatility_30d": 0.4432,
+      "price": 37400.0,
+      "volatility_30d": 0.442,
       "beta": 1.0,
-      "volume": 79744,
+      "volume": 77838,
       "dividend_yield": 0.0
     },
     "305080.KS": {
       "price": 11620.0,
-      "volatility_30d": 0.1097,
+      "volatility_30d": 0.1034,
       "beta": 1.0,
-      "volume": 108927,
+      "volume": 125203,
       "dividend_yield": 0.0
     },
     "305540.KS": {
-      "price": 15990.0,
-      "volatility_30d": 0.5395,
+      "price": 15850.0,
+      "volatility_30d": 0.5308,
       "beta": 1.0,
-      "volume": 389475,
+      "volume": 382456,
       "dividend_yield": 0.0
     },
     "305720.KS": {
-      "price": 12925.0,
-      "volatility_30d": 0.5818,
+      "price": 12790.0,
+      "volatility_30d": 0.5672,
       "beta": 1.0,
-      "volume": 3585794,
+      "volume": 3545938,
       "dividend_yield": 0.0
     },
     "307950.KS": {
-      "price": 465500.0,
-      "volatility_30d": 1.1286,
+      "price": 453500.0,
+      "volatility_30d": 1.1356,
       "beta": 1.0,
-      "volume": 113995,
+      "volume": 116191,
       "dividend_yield": 0.46
     },
     "310210.KS": {
-      "price": 212500.0,
-      "volatility_30d": 0.9907,
+      "price": 219000.0,
+      "volatility_30d": 0.9785,
       "beta": 1.0,
-      "volume": 128090,
+      "volume": 129501,
       "dividend_yield": 0.0
     },
     "311690.KS": {
-      "price": 3005.0,
-      "volatility_30d": 0.3049,
+      "price": 2990.0,
+      "volatility_30d": 0.2957,
       "beta": 1.0,
-      "volume": 8563,
+      "volume": 8436,
       "dividend_yield": 0.0
     },
     "314250.KS": {
-      "price": 59270.0,
-      "volatility_30d": 0.3612,
+      "price": 58415.0,
+      "volatility_30d": 0.3621,
       "beta": 1.0,
-      "volume": 84558,
+      "volume": 86452,
       "dividend_yield": 0.0
     },
     "316140.KS": {
-      "price": 29450.0,
-      "volatility_30d": 0.3671,
+      "price": 29950.0,
+      "volatility_30d": 0.3681,
       "beta": 1.0,
-      "volume": 1864182,
+      "volume": 1852022,
       "dividend_yield": 0.0491
     },
     "319400.KS": {
-      "price": 19430.0,
-      "volatility_30d": 0.8174,
+      "price": 18930.0,
+      "volatility_30d": 0.824,
       "beta": 1.0,
-      "volume": 1409711,
+      "volume": 1408966,
       "dividend_yield": 0.0
     },
     "322000.KS": {
-      "price": 81900.0,
-      "volatility_30d": 0.7871,
+      "price": 82200.0,
+      "volatility_30d": 0.7798,
       "beta": 1.0,
-      "volume": 139114,
+      "volume": 134754,
       "dividend_yield": 0.0
     },
     "325010.KS": {
-      "price": 32225.0,
-      "volatility_30d": 0.5526,
+      "price": 31940.0,
+      "volatility_30d": 0.5498,
       "beta": 1.0,
-      "volume": 12583,
+      "volume": 11129,
       "dividend_yield": 0.0
     },
     "326030.KS": {
-      "price": 87100.0,
-      "volatility_30d": 0.4483,
+      "price": 87000.0,
+      "volatility_30d": 0.4504,
       "beta": 1.0,
-      "volume": 178277,
+      "volume": 174156,
       "dividend_yield": 0.0
     },
     "329180.KS": {
-      "price": 281500.0,
-      "volatility_30d": 0.5034,
+      "price": 279000.0,
+      "volatility_30d": 0.4985,
       "beta": 1.0,
-      "volume": 215941,
+      "volume": 209472,
       "dividend_yield": 0.0382
     },
     "332620.KS": {
-      "price": 83770.0,
-      "volatility_30d": 0.1195,
+      "price": 83600.0,
+      "volatility_30d": 0.1127,
       "beta": 1.0,
-      "volume": 479,
+      "volume": 475,
       "dividend_yield": 0.0
     },
     "336370.KS": {
-      "price": 5580.0,
-      "volatility_30d": 0.7463,
+      "price": 5590.0,
+      "volatility_30d": 0.7334,
       "beta": 1.0,
-      "volume": 128045,
+      "volume": 129481,
       "dividend_yield": 0.15
     },
     "337140.KS": {
-      "price": 27310.0,
-      "volatility_30d": 0.5219,
+      "price": 27345.0,
+      "volatility_30d": 0.5177,
       "beta": 1.0,
-      "volume": 13046,
+      "volume": 13115,
       "dividend_yield": 0.0
     },
     "337150.KS": {
-      "price": 20850.0,
-      "volatility_30d": 0.4167,
+      "price": 20880.0,
+      "volatility_30d": 0.4166,
       "beta": 1.0,
-      "volume": 2442,
+      "volume": 2314,
       "dividend_yield": 0.0
     },
     "348210.KQ": {
-      "price": 22650.0,
-      "volatility_30d": 0.9238,
+      "price": 22400.0,
+      "volatility_30d": 0.9185,
       "beta": 1.0,
-      "volume": 97994,
+      "volume": 98266,
       "dividend_yield": 0.0228
     },
     "348370.KQ": {
       "price": 6710.0,
-      "volatility_30d": 1.3456,
+      "volatility_30d": 1.335,
       "beta": 1.0,
-      "volume": 437448,
+      "volume": 432597,
       "dividend_yield": 0.0
     },
     "348950.KS": {
@@ -2018,4687 +2651,256 @@
       "dividend_yield": 0.1946
     },
     "352820.KS": {
-      "price": 175300.0,
-      "volatility_30d": 0.676,
+      "price": 177500.0,
+      "volatility_30d": 0.6747,
       "beta": 1.0,
-      "volume": 276836,
+      "volume": 273894,
       "dividend_yield": 0.28
     },
     "357250.KS": {
-      "price": 1452.0,
-      "volatility_30d": 0.1797,
+      "price": 1465.0,
+      "volatility_30d": 0.1822,
       "beta": 1.0,
-      "volume": 44875,
+      "volume": 41801,
       "dividend_yield": 0.1655
     },
     "357780.KQ": {
-      "price": 231500.0,
-      "volatility_30d": 0.7693,
+      "price": 227000.0,
+      "volatility_30d": 0.7233,
       "beta": 1.0,
-      "volume": 33972,
+      "volume": 33781,
       "dividend_yield": 0.99
     },
     "357870.KS": {
-      "price": 58372.0,
-      "volatility_30d": 0.0019,
+      "price": 58390.0,
+      "volatility_30d": 0.002,
       "beta": 1.0,
-      "volume": 201393,
+      "volume": 204304,
       "dividend_yield": 0.0
     },
     "360750.KS": {
-      "price": 24420.0,
-      "volatility_30d": 0.1878,
+      "price": 24210.0,
+      "volatility_30d": 0.1885,
       "beta": 1.0,
-      "volume": 26550070,
+      "volume": 26507516,
       "dividend_yield": 0.0
     },
     "361610.KS": {
       "price": 10790.0,
-      "volatility_30d": 0.4211,
+      "volatility_30d": 0.421,
       "beta": 1.0,
-      "volume": 252965,
+      "volume": 249136,
       "dividend_yield": 0.0
     },
     "364980.KS": {
-      "price": 8925.0,
-      "volatility_30d": 0.5555,
+      "price": 8835.0,
+      "volatility_30d": 0.5501,
       "beta": 1.0,
-      "volume": 3584936,
+      "volume": 3553953,
       "dividend_yield": 0.0
     },
     "365340.KS": {
-      "price": 21550.0,
-      "volatility_30d": 0.6379,
+      "price": 18740.0,
+      "volatility_30d": 0.7158,
       "beta": 1.0,
-      "volume": 23524,
+      "volume": 28865,
       "dividend_yield": 0.0
     },
     "367380.KS": {
-      "price": 28355.0,
-      "volatility_30d": 0.2899,
+      "price": 27835.0,
+      "volatility_30d": 0.2928,
       "beta": 1.0,
-      "volume": 750602,
+      "volume": 763432,
       "dividend_yield": 0.0
     },
     "371160.KS": {
-      "price": 5260.0,
-      "volatility_30d": 0.2973,
+      "price": 5340.0,
+      "volatility_30d": 0.3118,
       "beta": 1.0,
-      "volume": 528768,
+      "volume": 506226,
       "dividend_yield": 0.0
     },
     "371460.KS": {
-      "price": 8010.0,
-      "volatility_30d": 0.3317,
+      "price": 8005.0,
+      "volatility_30d": 0.3307,
       "beta": 1.0,
-      "volume": 155830,
+      "volume": 153765,
       "dividend_yield": 0.0
     },
     "371870.KS": {
-      "price": 5170.0,
-      "volatility_30d": 0.2841,
+      "price": 5220.0,
+      "volatility_30d": 0.2895,
       "beta": 1.0,
-      "volume": 3672,
+      "volume": 3697,
       "dividend_yield": 0.0
     },
     "375500.KS": {
-      "price": 50500.0,
-      "volatility_30d": 0.4967,
+      "price": 51100.0,
+      "volatility_30d": 0.4937,
       "beta": 1.0,
-      "volume": 228373,
+      "volume": 226601,
       "dividend_yield": 0.0192
     },
     "377190.KS": {
-      "price": 1713.0,
-      "volatility_30d": 0.4044,
+      "price": 1733.0,
+      "volatility_30d": 0.4067,
       "beta": 1.0,
-      "volume": 390147,
+      "volume": 389743,
       "dividend_yield": 0.2533
     },
     "377300.KQ": {
-      "price": 33500.0,
-      "volatility_30d": 0.7082,
-      "beta": 1.0,
-      "volume": 483947,
-      "dividend_yield": 0.0
-    },
-    "377300.KS": {
       "price": 33350.0,
       "volatility_30d": 0.6975,
       "beta": 1.0,
-      "volume": 490039,
+      "volume": 495016,
+      "dividend_yield": 0.0
+    },
+    "377300.KS": {
+      "price": 32850.0,
+      "volatility_30d": 0.6977,
+      "beta": 1.0,
+      "volume": 496541,
       "dividend_yield": 0.0
     },
     "379800.KS": {
-      "price": 22135.0,
-      "volatility_30d": 0.1886,
+      "price": 21945.0,
+      "volatility_30d": 0.1893,
       "beta": 1.0,
-      "volume": 22898377,
+      "volume": 22710719,
       "dividend_yield": 0.0
     },
     "380340.KS": {
-      "price": 23190.0,
-      "volatility_30d": 0.5719,
+      "price": 22915.0,
+      "volatility_30d": 0.5694,
       "beta": 1.0,
-      "volume": 11818,
+      "volume": 11150,
       "dividend_yield": 0.0
     },
     "381170.KS": {
-      "price": 27725.0,
-      "volatility_30d": 0.3216,
+      "price": 27295.0,
+      "volatility_30d": 0.3225,
       "beta": 1.0,
-      "volume": 860229,
+      "volume": 851704,
       "dividend_yield": 0.0
     },
     "381180.KS": {
-      "price": 34755.0,
-      "volatility_30d": 0.6313,
+      "price": 33030.0,
+      "volatility_30d": 0.6354,
       "beta": 1.0,
-      "volume": 2511635,
+      "volume": 2528815,
       "dividend_yield": 0.0
     },
     "383220.KS": {
-      "price": 58600.0,
-      "volatility_30d": 0.4473,
+      "price": 59800.0,
+      "volatility_30d": 0.4332,
       "beta": 1.0,
-      "volume": 71073,
+      "volume": 68574,
       "dividend_yield": 0.0445
     },
     "385520.KS": {
-      "price": 14395.0,
-      "volatility_30d": 0.5895,
+      "price": 14250.0,
+      "volatility_30d": 0.5635,
       "beta": 1.0,
-      "volume": 5682,
+      "volume": 5589,
       "dividend_yield": 0.0
     },
     "387280.KS": {
-      "price": 10015.0,
-      "volatility_30d": 0.5436,
+      "price": 9890.0,
+      "volatility_30d": 0.5302,
       "beta": 1.0,
-      "volume": 1814,
+      "volume": 1773,
       "dividend_yield": 0.0
     },
     "394670.KS": {
-      "price": 8160.0,
-      "volatility_30d": 0.2931,
+      "price": 8085.0,
+      "volatility_30d": 0.2921,
       "beta": 1.0,
-      "volume": 13919,
+      "volume": 14021,
       "dividend_yield": 0.0
     },
     "395750.KS": {
-      "price": 15390.0,
-      "volatility_30d": 0.5151,
+      "price": 15360.0,
+      "volatility_30d": 0.5152,
       "beta": 1.0,
-      "volume": 1354,
+      "volume": 1404,
       "dividend_yield": 0.0
     },
     "396500.KS": {
-      "price": 25305.0,
-      "volatility_30d": 0.7626,
+      "price": 25015.0,
+      "volatility_30d": 0.7462,
       "beta": 1.0,
-      "volume": 10802187,
+      "volume": 10641067,
       "dividend_yield": 0.0
     },
     "402340.KS": {
-      "price": 706000.0,
-      "volatility_30d": 0.8403,
+      "price": 694000.0,
+      "volatility_30d": 0.8376,
       "beta": 1.0,
-      "volume": 586771,
+      "volume": 576741,
       "dividend_yield": 0.22
     },
     "402970.KS": {
-      "price": 14820.0,
-      "volatility_30d": 0.134,
+      "price": 14840.0,
+      "volatility_30d": 0.1351,
       "beta": 1.0,
-      "volume": 204623,
+      "volume": 199045,
       "dividend_yield": 0.0
     },
     "403870.KQ": {
-      "price": 42400.0,
-      "volatility_30d": 0.8971,
+      "price": 42200.0,
+      "volatility_30d": 0.8524,
       "beta": 1.0,
-      "volume": 1638439,
+      "volume": 1609029,
       "dividend_yield": 0.0119
     },
     "412770.KS": {
-      "price": 10620.0,
-      "volatility_30d": 0.3681,
+      "price": 10475.0,
+      "volatility_30d": 0.3653,
       "beta": 1.0,
-      "volume": 4775,
+      "volume": 4699,
       "dividend_yield": 0.0
     },
     "429760.KS": {
-      "price": 18170.0,
-      "volatility_30d": 0.1854,
+      "price": 18000.0,
+      "volatility_30d": 0.1857,
       "beta": 1.0,
-      "volume": 21189,
+      "volume": 15839,
       "dividend_yield": 0.0
     },
     "465580.KS": {
-      "price": 22380.0,
-      "volatility_30d": 0.305,
+      "price": 22145.0,
+      "volatility_30d": 0.3055,
       "beta": 1.0,
-      "volume": 459862,
+      "volume": 462040,
       "dividend_yield": 0.0
-    },
-    "AA": {
-      "price": 36.56,
-      "volatility_30d": 0.4953,
-      "beta": 1.508,
-      "volume": 4599636,
-      "dividend_yield": 0.0113
-    },
-    "AAPL": {
-      "price": 342.01,
-      "volatility_30d": 0.2178,
-      "beta": 0.442,
-      "volume": 45852980,
-      "dividend_yield": 0.33
-    },
-    "ABBV": {
-      "price": 287.33,
-      "volatility_30d": 0.2027,
-      "beta": -0.033,
-      "volume": 5822220,
-      "dividend_yield": 0.0243
-    },
-    "ABNB": {
-      "price": 185.18,
-      "volatility_30d": 0.3355,
-      "beta": 0.717,
-      "volume": 4947233,
-      "dividend_yield": 0.0
-    },
-    "ABT": {
-      "price": 105.55,
-      "volatility_30d": 0.2464,
-      "beta": -0.042,
-      "volume": 7629860,
-      "dividend_yield": 0.0258
-    },
-    "ACGL": {
-      "price": 100.78,
-      "volatility_30d": 0.1689,
-      "beta": -0.175,
-      "volume": 2097880,
-      "dividend_yield": 0.0
-    },
-    "ACN": {
-      "price": 218.71,
-      "volatility_30d": 0.4614,
-      "beta": -0.178,
-      "volume": 5604450,
-      "dividend_yield": 0.032
-    },
-    "ADBE": {
-      "price": 202.61,
-      "volatility_30d": 0.3602,
-      "beta": 0.233,
-      "volume": 5186286,
-      "dividend_yield": 0.0
-    },
-    "ADP": {
-      "price": 307.76,
-      "volatility_30d": 0.1994,
-      "beta": -0.138,
-      "volume": 2224440,
-      "dividend_yield": 0.0248
-    },
-    "AEE": {
-      "price": 107.18,
-      "volatility_30d": 0.1723,
-      "beta": 0.067,
-      "volume": 2231920,
-      "dividend_yield": 0.0281
-    },
-    "AEO": {
-      "price": 19.49,
-      "volatility_30d": 0.4809,
-      "beta": 1.016,
-      "volume": 5177606,
-      "dividend_yield": 0.0252
-    },
-    "AEP": {
-      "price": 124.05,
-      "volatility_30d": 0.1969,
-      "beta": 0.189,
-      "volume": 3727236,
-      "dividend_yield": 0.0314
-    },
-    "AFRM": {
-      "price": 67.78,
-      "volatility_30d": 0.5224,
-      "beta": 1.723,
-      "volume": 4766523,
-      "dividend_yield": 0.0
-    },
-    "AGG": {
-      "price": 95.33,
-      "volatility_30d": 0.0494,
-      "beta": -0.011,
-      "volume": 11717296,
-      "dividend_yield": 0.0414
-    },
-    "AIG": {
-      "price": 75.28,
-      "volatility_30d": 0.2365,
-      "beta": 0.155,
-      "volume": 3506263,
-      "dividend_yield": 0.0271
-    },
-    "AJG": {
-      "price": 280.4,
-      "volatility_30d": 0.2451,
-      "beta": -0.291,
-      "volume": 1499266,
-      "dividend_yield": 0.0102
-    },
-    "ALB": {
-      "price": 84.24,
-      "volatility_30d": 0.4331,
-      "beta": 0.886,
-      "volume": 2246273,
-      "dividend_yield": 0.02
-    },
-    "ALGN": {
-      "price": 145.55,
-      "volatility_30d": 0.3533,
-      "beta": 0.824,
-      "volume": 945306,
-      "dividend_yield": 0.0
-    },
-    "ALL": {
-      "price": 257.79,
-      "volatility_30d": 0.2349,
-      "beta": -0.18,
-      "volume": 1759810,
-      "dividend_yield": 0.0171
-    },
-    "ALLY": {
-      "price": 36.96,
-      "volatility_30d": 0.2671,
-      "beta": 0.709,
-      "volume": 3561626,
-      "dividend_yield": 0.039
-    },
-    "ALNY": {
-      "price": 173.27,
-      "volatility_30d": 0.5073,
-      "beta": 0.7,
-      "volume": 3051113,
-      "dividend_yield": 0.0
-    },
-    "AMAT": {
-      "price": 317.75,
-      "volatility_30d": 0.9133,
-      "beta": 3.051,
-      "volume": 8275650,
-      "dividend_yield": 0.65
-    },
-    "AMD": {
-      "price": 504.94,
-      "volatility_30d": 1.0656,
-      "beta": 3.37,
-      "volume": 36581250,
-      "dividend_yield": 0.0
-    },
-    "AME": {
-      "price": 241.49,
-      "volatility_30d": 0.3359,
-      "beta": 1.106,
-      "volume": 1477366,
-      "dividend_yield": 0.57
-    },
-    "AMGN": {
-      "price": 470.13,
-      "volatility_30d": 0.2757,
-      "beta": 0.431,
-      "volume": 2902680,
-      "dividend_yield": 0.0224
-    },
-    "AMH": {
-      "price": 33.02,
-      "volatility_30d": 0.1497,
-      "beta": -0.106,
-      "volume": 3203790,
-      "dividend_yield": 0.04
-    },
-    "AMT": {
-      "price": 199.07,
-      "volatility_30d": 0.2365,
-      "beta": -0.141,
-      "volume": 2653780,
-      "dividend_yield": 0.0365
-    },
-    "AMZN": {
-      "price": 269.62,
-      "volatility_30d": 0.3672,
-      "beta": 1.167,
-      "volume": 44140310,
-      "dividend_yield": 0.0
-    },
-    "ANET": {
-      "price": 230.67,
-      "volatility_30d": 0.758,
-      "beta": 2.525,
-      "volume": 8304276,
-      "dividend_yield": 0.0
-    },
-    "ANF": {
-      "price": 179.52,
-      "volatility_30d": 0.7199,
-      "beta": 0.777,
-      "volume": 1336320,
-      "dividend_yield": 0.0
-    },
-    "AON": {
-      "price": 319.74,
-      "volatility_30d": 0.208,
-      "beta": -0.045,
-      "volume": 1063263,
-      "dividend_yield": 0.0104
-    },
-    "APA": {
-      "price": 40.82,
-      "volatility_30d": 0.4253,
-      "beta": -0.098,
-      "volume": 5481740,
-      "dividend_yield": 0.0255
-    },
-    "APD": {
-      "price": 291.09,
-      "volatility_30d": 0.2523,
-      "beta": 0.478,
-      "volume": 1017700,
-      "dividend_yield": 0.0251
-    },
-    "APO": {
-      "price": 116.02,
-      "volatility_30d": 0.4263,
-      "beta": 1.345,
-      "volume": 3733420,
-      "dividend_yield": 0.0199
-    },
-    "ARCB": {
-      "price": 123.73,
-      "volatility_30d": 0.4484,
-      "beta": 1.069,
-      "volume": 230420,
-      "dividend_yield": 0.39
-    },
-    "ARGT": {
-      "price": 73.25,
-      "volatility_30d": 0.3271,
-      "beta": 0.855,
-      "volume": 194146,
-      "dividend_yield": 0.0145
-    },
-    "ARKF": {
-      "price": 40.98,
-      "volatility_30d": 0.4002,
-      "beta": 1.509,
-      "volume": 268596,
-      "dividend_yield": 0.11
-    },
-    "ARKG": {
-      "price": 47.76,
-      "volatility_30d": 0.5819,
-      "beta": 1.906,
-      "volume": 3313543,
-      "dividend_yield": 0.0
-    },
-    "ARKK": {
-      "price": 77.5,
-      "volatility_30d": 0.5152,
-      "beta": 2.004,
-      "volume": 5362836,
-      "dividend_yield": 0.0
-    },
-    "ARKQ": {
-      "price": 108.42,
-      "volatility_30d": 0.5213,
-      "beta": 1.878,
-      "volume": 160880,
-      "dividend_yield": 0.3
-    },
-    "ARKW": {
-      "price": 147.64,
-      "volatility_30d": 0.4512,
-      "beta": 1.798,
-      "volume": 78570,
-      "dividend_yield": 0.0172
-    },
-    "ARKX": {
-      "price": 29.75,
-      "volatility_30d": 0.4725,
-      "beta": 1.61,
-      "volume": 536163,
-      "dividend_yield": 0.0
-    },
-    "ARWR": {
-      "price": 45.03,
-      "volatility_30d": 0.7428,
-      "beta": 0.964,
-      "volume": 2670533,
-      "dividend_yield": 0.0
-    },
-    "ASHR": {
-      "price": 29.15,
-      "volatility_30d": 0.2095,
-      "beta": 0.591,
-      "volume": 4332300,
-      "dividend_yield": 0.0244
-    },
-    "ASML": {
-      "price": 1408.56,
-      "volatility_30d": 0.5892,
-      "beta": 1.959,
-      "volume": 1798736,
-      "dividend_yield": 0.67
-    },
-    "ATO": {
-      "price": 163.48,
-      "volatility_30d": 0.1594,
-      "beta": -0.005,
-      "volume": 1292623,
-      "dividend_yield": 0.0251
-    },
-    "ATR": {
-      "price": 132.52,
-      "volatility_30d": 0.1655,
-      "beta": 0.062,
-      "volume": 534000,
-      "dividend_yield": 0.015
-    },
-    "AVGO": {
-      "price": 399.79,
-      "volatility_30d": 0.7347,
-      "beta": 1.931,
-      "volume": 35607896,
-      "dividend_yield": 0.74
-    },
-    "AVY": {
-      "price": 172.46,
-      "volatility_30d": 0.2104,
-      "beta": 0.356,
-      "volume": 546533,
-      "dividend_yield": 0.0232
-    },
-    "AWK": {
-      "price": 151.5,
-      "volatility_30d": 0.1904,
-      "beta": -0.341,
-      "volume": 2062096,
-      "dividend_yield": 0.0233
-    },
-    "AXP": {
-      "price": 299.53,
-      "volatility_30d": 0.2418,
-      "beta": 0.671,
-      "volume": 2862043,
-      "dividend_yield": 0.0127
-    },
-    "AZN": {
-      "price": 173.85,
-      "volatility_30d": 0.2292,
-      "beta": 0.018,
-      "volume": 2046136,
-      "dividend_yield": 0.0182
-    },
-    "BA": {
-      "price": 161.18,
-      "volatility_30d": 0.3319,
-      "beta": 0.9,
-      "volume": 7818653,
-      "dividend_yield": 0.0
-    },
-    "BABA": {
-      "price": 84.72,
-      "volatility_30d": 0.4156,
-      "beta": 0.703,
-      "volume": 11384116,
-      "dividend_yield": 0.0126
-    },
-    "BAC": {
-      "price": 46.9,
-      "volatility_30d": 0.2273,
-      "beta": 0.747,
-      "volume": 41835753,
-      "dividend_yield": 0.0278
-    },
-    "BAH": {
-      "price": 107.32,
-      "volatility_30d": 0.4546,
-      "beta": 0.072,
-      "volume": 2410120,
-      "dividend_yield": 0.0231
-    },
-    "BAX": {
-      "price": 25.76,
-      "volatility_30d": 0.2867,
-      "beta": 0.554,
-      "volume": 5066416,
-      "dividend_yield": 0.16
-    },
-    "BBD": {
-      "price": 2.51,
-      "volatility_30d": 0.6467,
-      "beta": 1.021,
-      "volume": 45693360,
-      "dividend_yield": 0.0943
-    },
-    "BBVA": {
-      "price": 22.81,
-      "volatility_30d": 0.3341,
-      "beta": 1.013,
-      "volume": 1802910,
-      "dividend_yield": 0.0504
-    },
-    "BBY": {
-      "price": 91.88,
-      "volatility_30d": 0.3838,
-      "beta": 0.5,
-      "volume": 3431243,
-      "dividend_yield": 0.0411
-    },
-    "BDX": {
-      "price": 207.25,
-      "volatility_30d": 0.2108,
-      "beta": 0.096,
-      "volume": 1826773,
-      "dividend_yield": 0.0205
-    },
-    "BEAM": {
-      "price": 26.89,
-      "volatility_30d": 0.7461,
-      "beta": 1.811,
-      "volume": 2309800,
-      "dividend_yield": 0.0
-    },
-    "BEN": {
-      "price": 30.92,
-      "volatility_30d": 0.3794,
-      "beta": 1.199,
-      "volume": 3701833,
-      "dividend_yield": 0.0422
-    },
-    "BIDU": {
-      "price": 63.15,
-      "volatility_30d": 0.4822,
-      "beta": 1.227,
-      "volume": 2833836,
-      "dividend_yield": 0.0142
-    },
-    "BIIB": {
-      "price": 297.38,
-      "volatility_30d": 0.6048,
-      "beta": 0.363,
-      "volume": 1448786,
-      "dividend_yield": 0.0
-    },
-    "BILI": {
-      "price": 13.02,
-      "volatility_30d": 0.4931,
-      "beta": 0.575,
-      "volume": 4007473,
-      "dividend_yield": 0.0
-    },
-    "BIO": {
-      "price": 358.75,
-      "volatility_30d": 0.2942,
-      "beta": 0.649,
-      "volume": 241820,
-      "dividend_yield": 0.0
-    },
-    "BIV": {
-      "price": 73.49,
-      "volatility_30d": 0.0553,
-      "beta": -0.028,
-      "volume": 2331570,
-      "dividend_yield": 0.0447
-    },
-    "BKNG": {
-      "price": 151.25,
-      "volatility_30d": 0.3058,
-      "beta": 0.488,
-      "volume": 6681233,
-      "dividend_yield": 0.0113
-    },
-    "BKR": {
-      "price": 48.08,
-      "volatility_30d": 0.3546,
-      "beta": 0.909,
-      "volume": 8667046,
-      "dividend_yield": 0.0201
-    },
-    "BLK": {
-      "price": 1117.8,
-      "volatility_30d": 0.2745,
-      "beta": 1.05,
-      "volume": 729250,
-      "dividend_yield": 0.021
-    },
-    "BLNK": {
-      "price": 5.92,
-      "volatility_30d": 1.4135,
-      "beta": 2.477,
-      "volume": 131056,
-      "dividend_yield": 0.0
-    },
-    "BLV": {
-      "price": 64.01,
-      "volatility_30d": 0.0972,
-      "beta": 0.002,
-      "volume": 773160,
-      "dividend_yield": 0.0508
-    },
-    "BMO": {
-      "price": 146.15,
-      "volatility_30d": 0.253,
-      "beta": 0.721,
-      "volume": 674573,
-      "dividend_yield": 0.0335
-    },
-    "BMRN": {
-      "price": 64.76,
-      "volatility_30d": 0.3943,
-      "beta": 0.222,
-      "volume": 2779516,
-      "dividend_yield": 0.0
-    },
-    "BMY": {
-      "price": 55.75,
-      "volatility_30d": 0.3772,
-      "beta": 0.261,
-      "volume": 14059403,
-      "dividend_yield": 0.0471
-    },
-    "BND": {
-      "price": 70.72,
-      "volatility_30d": 0.0517,
-      "beta": -0.021,
-      "volume": 11512680,
-      "dividend_yield": 0.0414
-    },
-    "BNDX": {
-      "price": 47.02,
-      "volatility_30d": 0.0727,
-      "beta": -0.018,
-      "volume": 6297063,
-      "dividend_yield": 0.0463
-    },
-    "BNS": {
-      "price": 79.01,
-      "volatility_30d": 0.1955,
-      "beta": 0.771,
-      "volume": 1272760,
-      "dividend_yield": 0.0401
-    },
-    "BNTX": {
-      "price": 84.43,
-      "volatility_30d": 0.3759,
-      "beta": 0.783,
-      "volume": 1189900,
-      "dividend_yield": 0.0
-    },
-    "BRK-B": {
-      "price": 577.74,
-      "volatility_30d": 0.1477,
-      "beta": 0.155,
-      "volume": 5404793,
-      "dividend_yield": 0.0
-    },
-    "BRO": {
-      "price": 72.81,
-      "volatility_30d": 0.2921,
-      "beta": -0.386,
-      "volume": 2299436,
-      "dividend_yield": 0.92
-    },
-    "BRX": {
-      "price": 29.42,
-      "volatility_30d": 0.1489,
-      "beta": 0.073,
-      "volume": 3451203,
-      "dividend_yield": 0.0447
-    },
-    "BSV": {
-      "price": 76.32,
-      "volatility_30d": 0.0286,
-      "beta": -0.034,
-      "volume": 3171476,
-      "dividend_yield": 0.0411
-    },
-    "BSX": {
-      "price": 45.54,
-      "volatility_30d": 0.2784,
-      "beta": 0.246,
-      "volume": 15067343,
-      "dividend_yield": 0.0
-    },
-    "BTBT": {
-      "price": 0.54,
-      "volatility_30d": 1.3839,
-      "beta": 3.516,
-      "volume": 25386433,
-      "dividend_yield": 0.0
-    },
-    "BTI": {
-      "price": 56.87,
-      "volatility_30d": 0.2497,
-      "beta": -0.062,
-      "volume": 3854916,
-      "dividend_yield": 0.0587
-    },
-    "BUD": {
-      "price": 75.06,
-      "volatility_30d": 0.1914,
-      "beta": -0.05,
-      "volume": 2013093,
-      "dividend_yield": 0.0217
-    },
-    "BWXT": {
-      "price": 138.12,
-      "volatility_30d": 0.5157,
-      "beta": 1.447,
-      "volume": 1264873,
-      "dividend_yield": 0.81
-    },
-    "BX": {
-      "price": 115.61,
-      "volatility_30d": 0.3681,
-      "beta": 1.186,
-      "volume": 4526133,
-      "dividend_yield": 0.0453
-    },
-    "BXP": {
-      "price": 62.99,
-      "volatility_30d": 0.2622,
-      "beta": 0.346,
-      "volume": 1226346,
-      "dividend_yield": 0.0446
-    },
-    "C": {
-      "price": 110.65,
-      "volatility_30d": 0.2852,
-      "beta": 1.052,
-      "volume": 11463860,
-      "dividend_yield": 0.0248
-    },
-    "CACI": {
-      "price": 725.56,
-      "volatility_30d": 0.3687,
-      "beta": 0.398,
-      "volume": 213506,
-      "dividend_yield": 0.0
-    },
-    "CAG": {
-      "price": 12.82,
-      "volatility_30d": 0.3097,
-      "beta": -0.394,
-      "volume": 13687293,
-      "dividend_yield": 0.0539
-    },
-    "CAH": {
-      "price": 270.18,
-      "volatility_30d": 0.227,
-      "beta": -0.071,
-      "volume": 1882130,
-      "dividend_yield": 0.78
-    },
-    "CARR": {
-      "price": 49.47,
-      "volatility_30d": 0.3616,
-      "beta": 0.963,
-      "volume": 8131013,
-      "dividend_yield": 0.0204
-    },
-    "CAT": {
-      "price": 581.44,
-      "volatility_30d": 0.5371,
-      "beta": 1.724,
-      "volume": 3473340,
-      "dividend_yield": 0.0114
-    },
-    "CAVA": {
-      "price": 54.99,
-      "volatility_30d": 0.546,
-      "beta": 0.953,
-      "volume": 2431163,
-      "dividend_yield": 0.0
-    },
-    "CB": {
-      "price": 355.37,
-      "volatility_30d": 0.178,
-      "beta": -0.17,
-      "volume": 1826870,
-      "dividend_yield": 0.0116
-    },
-    "CBOE": {
-      "price": 368.13,
-      "volatility_30d": 0.2815,
-      "beta": -0.442,
-      "volume": 1014056,
-      "dividend_yield": 0.94
-    },
-    "CCI": {
-      "price": 89.96,
-      "volatility_30d": 0.2858,
-      "beta": 0.112,
-      "volume": 3263890,
-      "dividend_yield": 0.0482
-    },
-    "CE": {
-      "price": 44.18,
-      "volatility_30d": 0.545,
-      "beta": 0.811,
-      "volume": 1757663,
-      "dividend_yield": 0.27
-    },
-    "CF": {
-      "price": 110.9,
-      "volatility_30d": 0.339,
-      "beta": -0.416,
-      "volume": 2064346,
-      "dividend_yield": 0.0224
-    },
-    "CFG": {
-      "price": 54.95,
-      "volatility_30d": 0.2736,
-      "beta": 0.809,
-      "volume": 4487883,
-      "dividend_yield": 0.0382
-    },
-    "CG": {
-      "price": 37.77,
-      "volatility_30d": 0.4419,
-      "beta": 1.358,
-      "volume": 4110766,
-      "dividend_yield": 0.0379
-    },
-    "CHD": {
-      "price": 110.34,
-      "volatility_30d": 0.159,
-      "beta": -0.001,
-      "volume": 2192390,
-      "dividend_yield": 0.0112
-    },
-    "CHPT": {
-      "price": 12.88,
-      "volatility_30d": 1.3523,
-      "beta": 2.966,
-      "volume": 1409546,
-      "dividend_yield": 0.0
-    },
-    "CHRD": {
-      "price": 121.99,
-      "volatility_30d": 0.3939,
-      "beta": -0.28,
-      "volume": 937843,
-      "dividend_yield": 0.0445
-    },
-    "CHRW": {
-      "price": 144.15,
-      "volatility_30d": 0.3607,
-      "beta": 0.47,
-      "volume": 2027790,
-      "dividend_yield": 0.0176
-    },
-    "CHTR": {
-      "price": 174.92,
-      "volatility_30d": 0.681,
-      "beta": 0.129,
-      "volume": 3335836,
-      "dividend_yield": 0.0
-    },
-    "CHWY": {
-      "price": 28.1,
-      "volatility_30d": 0.9434,
-      "beta": 0.535,
-      "volume": 10307436,
-      "dividend_yield": 0.0
-    },
-    "CI": {
-      "price": 260.63,
-      "volatility_30d": 0.2635,
-      "beta": 0.137,
-      "volume": 2304996,
-      "dividend_yield": 0.0246
-    },
-    "CL": {
-      "price": 94.53,
-      "volatility_30d": 0.1728,
-      "beta": -0.141,
-      "volume": 5738263,
-      "dividend_yield": 0.0225
-    },
-    "CLF": {
-      "price": 12.5,
-      "volatility_30d": 0.6812,
-      "beta": 1.499,
-      "volume": 16690386,
-      "dividend_yield": 0.0
-    },
-    "CLSK": {
-      "price": 5.11,
-      "volatility_30d": 1.2135,
-      "beta": 3.258,
-      "volume": 20317886,
-      "dividend_yield": 0.0
-    },
-    "CLX": {
-      "price": 104.45,
-      "volatility_30d": 0.327,
-      "beta": 0.341,
-      "volume": 2809100,
-      "dividend_yield": 0.046
-    },
-    "CM": {
-      "price": 103.6,
-      "volatility_30d": 0.2667,
-      "beta": 0.75,
-      "volume": 879573,
-      "dividend_yield": 0.0344
-    },
-    "CMCSA": {
-      "price": 26.23,
-      "volatility_30d": 0.3576,
-      "beta": 0.102,
-      "volume": 29947473,
-      "dividend_yield": 0.0517
-    },
-    "CME": {
-      "price": 313.81,
-      "volatility_30d": 0.1866,
-      "beta": -0.153,
-      "volume": 2042530,
-      "dividend_yield": 0.017
-    },
-    "CMG": {
-      "price": 36.08,
-      "volatility_30d": 0.4305,
-      "beta": 0.183,
-      "volume": 16072436,
-      "dividend_yield": 0.0
-    },
-    "CMI": {
-      "price": 440.11,
-      "volatility_30d": 0.4044,
-      "beta": 1.16,
-      "volume": 1571490,
-      "dividend_yield": 0.0202
-    },
-    "CMS": {
-      "price": 69.1,
-      "volatility_30d": 0.1446,
-      "beta": -0.113,
-      "volume": 3552196,
-      "dividend_yield": 0.0332
-    },
-    "CNC": {
-      "price": 64.15,
-      "volatility_30d": 0.4452,
-      "beta": 0.566,
-      "volume": 5390593,
-      "dividend_yield": 0.0
-    },
-    "CNI": {
-      "price": 120.25,
-      "volatility_30d": 0.2021,
-      "beta": 0.285,
-      "volume": 1276656,
-      "dividend_yield": 0.0214
-    },
-    "CNP": {
-      "price": 39.88,
-      "volatility_30d": 0.2014,
-      "beta": 0.116,
-      "volume": 7149176,
-      "dividend_yield": 0.0254
-    },
-    "COF": {
-      "price": 170.37,
-      "volatility_30d": 0.2193,
-      "beta": 0.603,
-      "volume": 4992913,
-      "dividend_yield": 0.0189
-    },
-    "COIN": {
-      "price": 96.83,
-      "volatility_30d": 0.7773,
-      "beta": 2.148,
-      "volume": 9966226,
-      "dividend_yield": 0.0
-    },
-    "COP": {
-      "price": 132.37,
-      "volatility_30d": 0.295,
-      "beta": -0.287,
-      "volume": 7208883,
-      "dividend_yield": 0.0293
-    },
-    "COR": {
-      "price": 350.14,
-      "volatility_30d": 0.2345,
-      "beta": 0.085,
-      "volume": 1414953,
-      "dividend_yield": 0.76
-    },
-    "CORN": {
-      "price": 17.09,
-      "volatility_30d": 0.1582,
-      "beta": 0.208,
-      "volume": 171853,
-      "dividend_yield": 0.0
-    },
-    "COST": {
-      "price": 1030.56,
-      "volatility_30d": 0.1882,
-      "beta": -0.094,
-      "volume": 2516733,
-      "dividend_yield": 0.58
-    },
-    "CP": {
-      "price": 90.42,
-      "volatility_30d": 0.2278,
-      "beta": 0.301,
-      "volume": 1850810,
-      "dividend_yield": 0.84
-    },
-    "CPB": {
-      "price": 19.77,
-      "volatility_30d": 0.356,
-      "beta": -0.442,
-      "volume": 6727380,
-      "dividend_yield": 0.0503
-    },
-    "CPER": {
-      "price": 32.64,
-      "volatility_30d": 0.3105,
-      "beta": 0.842,
-      "volume": 397896,
-      "dividend_yield": 0.0
-    },
-    "CPRI": {
-      "price": 14.33,
-      "volatility_30d": 0.5696,
-      "beta": 0.68,
-      "volume": 3835306,
-      "dividend_yield": 0.0
-    },
-    "CPT": {
-      "price": 97.73,
-      "volatility_30d": 0.1426,
-      "beta": 0.034,
-      "volume": 1217436,
-      "dividend_yield": 0.0435
-    },
-    "CRI": {
-      "price": 33.49,
-      "volatility_30d": 0.4898,
-      "beta": 0.781,
-      "volume": 1217820,
-      "dividend_yield": 0.0309
-    },
-    "CRM": {
-      "price": 155.35,
-      "volatility_30d": 0.4272,
-      "beta": 0.492,
-      "volume": 9389480,
-      "dividend_yield": 0.0111
-    },
-    "CROX": {
-      "price": 144.07,
-      "volatility_30d": 0.3446,
-      "beta": 0.816,
-      "volume": 1074770,
-      "dividend_yield": 0.0
-    },
-    "CRSP": {
-      "price": 40.99,
-      "volatility_30d": 0.6632,
-      "beta": 1.606,
-      "volume": 2209250,
-      "dividend_yield": 0.0
-    },
-    "CRWD": {
-      "price": 256.12,
-      "volatility_30d": 0.7629,
-      "beta": 1.234,
-      "volume": 12298026,
-      "dividend_yield": 0.0
-    },
-    "CSCO": {
-      "price": 131.5,
-      "volatility_30d": 0.5108,
-      "beta": 1.371,
-      "volume": 27865836,
-      "dividend_yield": 0.0134
-    },
-    "CSX": {
-      "price": 48.1,
-      "volatility_30d": 0.2369,
-      "beta": 0.326,
-      "volume": 10674950,
-      "dividend_yield": 0.0119
-    },
-    "CTRE": {
-      "price": 38.76,
-      "volatility_30d": 0.2134,
-      "beta": 0.116,
-      "volume": 4003376,
-      "dividend_yield": 0.0405
-    },
-    "CVNA": {
-      "price": 81.05,
-      "volatility_30d": 0.4946,
-      "beta": 1.422,
-      "volume": 8199883,
-      "dividend_yield": 0.0
-    },
-    "CVS": {
-      "price": 79.11,
-      "volatility_30d": 0.3259,
-      "beta": -0.088,
-      "volume": 11830933,
-      "dividend_yield": 0.034
-    },
-    "CVX": {
-      "price": 204.29,
-      "volatility_30d": 0.2715,
-      "beta": -0.183,
-      "volume": 8588023,
-      "dividend_yield": 0.0362
-    },
-    "D": {
-      "price": 65.48,
-      "volatility_30d": 0.1725,
-      "beta": 0.088,
-      "volume": 5220223,
-      "dividend_yield": 0.0413
-    },
-    "DASH": {
-      "price": 175.56,
-      "volatility_30d": 0.4395,
-      "beta": 1.101,
-      "volume": 4752926,
-      "dividend_yield": 0.0
-    },
-    "DB": {
-      "price": 31.95,
-      "volatility_30d": 0.3984,
-      "beta": 1.154,
-      "volume": 2423093,
-      "dividend_yield": 0.0372
-    },
-    "DBA": {
-      "price": 25.78,
-      "volatility_30d": 0.1154,
-      "beta": 0.134,
-      "volume": 938056,
-      "dividend_yield": 0.0344
-    },
-    "DBC": {
-      "price": 28.46,
-      "volatility_30d": 0.1792,
-      "beta": -0.121,
-      "volume": 816333,
-      "dividend_yield": 0.0253
-    },
-    "DD": {
-      "price": 150.61,
-      "volatility_30d": 0.3495,
-      "beta": 0.824,
-      "volume": 1349590,
-      "dividend_yield": 0.0158
-    },
-    "DDOG": {
-      "price": 204.14,
-      "volatility_30d": 0.7191,
-      "beta": 1.605,
-      "volume": 5456726,
-      "dividend_yield": 0.0
-    },
-    "DE": {
-      "price": 627.04,
-      "volatility_30d": 0.3457,
-      "beta": 0.619,
-      "volume": 1288613,
-      "dividend_yield": 0.0111
-    },
-    "DECK": {
-      "price": 75.68,
-      "volatility_30d": 0.4662,
-      "beta": 0.865,
-      "volume": 4348933,
-      "dividend_yield": 0.0
-    },
-    "DEI": {
-      "price": 9.94,
-      "volatility_30d": 0.3405,
-      "beta": 0.307,
-      "volume": 2520030,
-      "dividend_yield": 0.0409
-    },
-    "DEO": {
-      "price": 96.66,
-      "volatility_30d": 0.2139,
-      "beta": -0.09,
-      "volume": 939636,
-      "dividend_yield": 0.0204
-    },
-    "DG": {
-      "price": 138.99,
-      "volatility_30d": 0.2656,
-      "beta": 0.225,
-      "volume": 2620443,
-      "dividend_yield": 0.0168
-    },
-    "DGRO": {
-      "price": 78.13,
-      "volatility_30d": 0.1625,
-      "beta": 0.443,
-      "volume": 1940036,
-      "dividend_yield": 0.0187
-    },
-    "DGX": {
-      "price": 268.34,
-      "volatility_30d": 0.1837,
-      "beta": 0.081,
-      "volume": 988786,
-      "dividend_yield": 0.0127
-    },
-    "DHR": {
-      "price": 238.5,
-      "volatility_30d": 0.2741,
-      "beta": 0.466,
-      "volume": 3302373,
-      "dividend_yield": 0.68
-    },
-    "DIA": {
-      "price": 497.38,
-      "volatility_30d": 0.2156,
-      "beta": 0.759,
-      "volume": 3232253,
-      "dividend_yield": 0.0141
-    },
-    "DIS": {
-      "price": 130.73,
-      "volatility_30d": 0.2494,
-      "beta": 0.285,
-      "volume": 12725646,
-      "dividend_yield": 0.0158
-    },
-    "DIVO": {
-      "price": 44.78,
-      "volatility_30d": 0.1806,
-      "beta": 0.571,
-      "volume": 1053770,
-      "dividend_yield": 0.0209
-    },
-    "DLR": {
-      "price": 172.42,
-      "volatility_30d": 0.3688,
-      "beta": 1.023,
-      "volume": 2660380,
-      "dividend_yield": 0.0283
-    },
-    "DLTR": {
-      "price": 145.5,
-      "volatility_30d": 0.4775,
-      "beta": 0.377,
-      "volume": 2438276,
-      "dividend_yield": 0.0
-    },
-    "DOC": {
-      "price": 20.34,
-      "volatility_30d": 0.2289,
-      "beta": 0.234,
-      "volume": 6398023,
-      "dividend_yield": 0.0612
-    },
-    "DOCU": {
-      "price": 79.6,
-      "volatility_30d": 0.6051,
-      "beta": 0.126,
-      "volume": 3076910,
-      "dividend_yield": 0.0
-    },
-    "DOV": {
-      "price": 197.36,
-      "volatility_30d": 0.3232,
-      "beta": 0.958,
-      "volume": 1054860,
-      "dividend_yield": 0.0107
-    },
-    "DOW": {
-      "price": 26.11,
-      "volatility_30d": 0.3427,
-      "beta": -0.048,
-      "volume": 8439913,
-      "dividend_yield": 0.0544
-    },
-    "DPZ": {
-      "price": 365.79,
-      "volatility_30d": 0.1871,
-      "beta": 0.067,
-      "volume": 653483,
-      "dividend_yield": 0.022
-    },
-    "DRI": {
-      "price": 241.8,
-      "volatility_30d": 0.3051,
-      "beta": 0.362,
-      "volume": 1132750,
-      "dividend_yield": 0.028
-    },
-    "DTE": {
-      "price": 133.11,
-      "volatility_30d": 0.1594,
-      "beta": 0.15,
-      "volume": 1250390,
-      "dividend_yield": 0.0348
-    },
-    "DUK": {
-      "price": 125.64,
-      "volatility_30d": 0.1221,
-      "beta": -0.166,
-      "volume": 4894126,
-      "dividend_yield": 0.0346
-    },
-    "DUOL": {
-      "price": 177.41,
-      "volatility_30d": 0.5612,
-      "beta": 0.752,
-      "volume": 1119753,
-      "dividend_yield": 0.0
-    },
-    "DVN": {
-      "price": 42.06,
-      "volatility_30d": 0.353,
-      "beta": -0.089,
-      "volume": 13338746,
-      "dividend_yield": 0.0321
-    },
-    "DVY": {
-      "price": 150.29,
-      "volatility_30d": 0.1689,
-      "beta": 0.274,
-      "volume": 386486,
-      "dividend_yield": 0.0332
-    },
-    "DXCM": {
-      "price": 80.29,
-      "volatility_30d": 0.5705,
-      "beta": 0.518,
-      "volume": 6019810,
-      "dividend_yield": 0.0
-    },
-    "EBAY": {
-      "price": 99.05,
-      "volatility_30d": 0.3304,
-      "beta": 0.259,
-      "volume": 5102233,
-      "dividend_yield": 0.0124
-    },
-    "ECL": {
-      "price": 303.39,
-      "volatility_30d": 0.2144,
-      "beta": 0.45,
-      "volume": 1382740,
-      "dividend_yield": 0.0111
-    },
-    "ED": {
-      "price": 114.75,
-      "volatility_30d": 0.1447,
-      "beta": -0.222,
-      "volume": 2894813,
-      "dividend_yield": 0.0312
-    },
-    "EDIT": {
-      "price": 1.73,
-      "volatility_30d": 0.8962,
-      "beta": 1.88,
-      "volume": 2973333,
-      "dividend_yield": 0.0
-    },
-    "EEM": {
-      "price": 57.54,
-      "volatility_30d": 0.3953,
-      "beta": 1.418,
-      "volume": 31350863,
-      "dividend_yield": 0.0186
-    },
-    "EFA": {
-      "price": 98.63,
-      "volatility_30d": 0.2115,
-      "beta": 0.744,
-      "volume": 17256360,
-      "dividend_yield": 0.0335
-    },
-    "EFX": {
-      "price": 168.62,
-      "volatility_30d": 0.2913,
-      "beta": 0.073,
-      "volume": 1209660,
-      "dividend_yield": 0.0135
-    },
-    "EIDO": {
-      "price": 10.09,
-      "volatility_30d": 0.2711,
-      "beta": 0.632,
-      "volume": 1838283,
-      "dividend_yield": 0.0378
-    },
-    "EIX": {
-      "price": 63.65,
-      "volatility_30d": 0.2154,
-      "beta": 0.02,
-      "volume": 3289170,
-      "dividend_yield": 0.0587
-    },
-    "EL": {
-      "price": 104.33,
-      "volatility_30d": 0.3717,
-      "beta": 0.909,
-      "volume": 3493230,
-      "dividend_yield": 0.0133
-    },
-    "ELS": {
-      "price": 61.98,
-      "volatility_30d": 0.1533,
-      "beta": -0.121,
-      "volume": 1644103,
-      "dividend_yield": 0.0354
-    },
-    "ELV": {
-      "price": 378.87,
-      "volatility_30d": 0.3879,
-      "beta": 0.051,
-      "volume": 1633516,
-      "dividend_yield": 0.0187
-    },
-    "EMB": {
-      "price": 89.69,
-      "volatility_30d": 0.0603,
-      "beta": 0.174,
-      "volume": 7051710,
-      "dividend_yield": 0.0541
-    },
-    "EMR": {
-      "price": 162.6,
-      "volatility_30d": 0.4081,
-      "beta": 1.261,
-      "volume": 3021840,
-      "dividend_yield": 0.0149
-    },
-    "ENB": {
-      "price": 48.26,
-      "volatility_30d": 0.19,
-      "beta": 0.033,
-      "volume": 4750810,
-      "dividend_yield": 0.0598
-    },
-    "ENZL": {
-      "price": 44.56,
-      "volatility_30d": 0.1873,
-      "beta": 0.329,
-      "volume": 34153,
-      "dividend_yield": 0.0229
-    },
-    "EOG": {
-      "price": 143.57,
-      "volatility_30d": 0.2922,
-      "beta": -0.21,
-      "volume": 3958196,
-      "dividend_yield": 0.0317
-    },
-    "EPD": {
-      "price": 37.1,
-      "volatility_30d": 0.221,
-      "beta": 0.021,
-      "volume": 3243430,
-      "dividend_yield": 0.0618
-    },
-    "EPHE": {
-      "price": 21.22,
-      "volatility_30d": 0.2028,
-      "beta": 0.396,
-      "volume": 159683,
-      "dividend_yield": 0.031
-    },
-    "EQIX": {
-      "price": 1055.02,
-      "volatility_30d": 0.3201,
-      "beta": 0.965,
-      "volume": 693090,
-      "dividend_yield": 0.0197
-    },
-    "ES": {
-      "price": 68.85,
-      "volatility_30d": 0.1554,
-      "beta": -0.087,
-      "volume": 3095753,
-      "dividend_yield": 0.0456
-    },
-    "ESS": {
-      "price": 271.48,
-      "volatility_30d": 0.1482,
-      "beta": 0.022,
-      "volume": 539476,
-      "dividend_yield": 0.0383
-    },
-    "ET": {
-      "price": 19.22,
-      "volatility_30d": 0.2133,
-      "beta": 0.063,
-      "volume": 8709533,
-      "dividend_yield": 0.0733
-    },
-    "ETN": {
-      "price": 337.04,
-      "volatility_30d": 0.5484,
-      "beta": 1.902,
-      "volume": 2956466,
-      "dividend_yield": 0.0133
-    },
-    "ETR": {
-      "price": 103.65,
-      "volatility_30d": 0.2308,
-      "beta": 0.442,
-      "volume": 3828336,
-      "dividend_yield": 0.0263
-    },
-    "ETSY": {
-      "price": 74.3,
-      "volatility_30d": 0.4785,
-      "beta": 0.867,
-      "volume": 2938403,
-      "dividend_yield": 0.0
-    },
-    "EVGO": {
-      "price": 1.27,
-      "volatility_30d": 0.6765,
-      "beta": 1.574,
-      "volume": 3747693,
-      "dividend_yield": 0.0
-    },
-    "EVR": {
-      "price": 279.52,
-      "volatility_30d": 0.3884,
-      "beta": 1.379,
-      "volume": 414220,
-      "dividend_yield": 0.013
-    },
-    "EVRG": {
-      "price": 82.46,
-      "volatility_30d": 0.1519,
-      "beta": 0.062,
-      "volume": 2271156,
-      "dividend_yield": 0.0353
-    },
-    "EW": {
-      "price": 105.85,
-      "volatility_30d": 0.202,
-      "beta": 0.275,
-      "volume": 4095640,
-      "dividend_yield": 0.0
-    },
-    "EWA": {
-      "price": 26.48,
-      "volatility_30d": 0.2122,
-      "beta": 0.666,
-      "volume": 2897350,
-      "dividend_yield": 0.0304
-    },
-    "EWC": {
-      "price": 56.96,
-      "volatility_30d": 0.2046,
-      "beta": 0.625,
-      "volume": 2811980,
-      "dividend_yield": 0.013
-    },
-    "EWG": {
-      "price": 39.96,
-      "volatility_30d": 0.2188,
-      "beta": 0.691,
-      "volume": 1458543,
-      "dividend_yield": 0.0207
-    },
-    "EWH": {
-      "price": 21.48,
-      "volatility_30d": 0.1584,
-      "beta": 0.415,
-      "volume": 3998396,
-      "dividend_yield": 0.0463
-    },
-    "EWJ": {
-      "price": 89.44,
-      "volatility_30d": 0.2932,
-      "beta": 1.14,
-      "volume": 4555580,
-      "dividend_yield": 0.0395
-    },
-    "EWP": {
-      "price": 54.8,
-      "volatility_30d": 0.2233,
-      "beta": 0.623,
-      "volume": 553316,
-      "dividend_yield": 0.0292
-    },
-    "EWQ": {
-      "price": 41.69,
-      "volatility_30d": 0.1951,
-      "beta": 0.536,
-      "volume": 316566,
-      "dividend_yield": 0.0312
-    },
-    "EWS": {
-      "price": 26.8,
-      "volatility_30d": 0.1837,
-      "beta": 0.55,
-      "volume": 1867506,
-      "dividend_yield": 0.0416
-    },
-    "EWT": {
-      "price": 79.14,
-      "volatility_30d": 0.8791,
-      "beta": 2.672,
-      "volume": 10921953,
-      "dividend_yield": 0.0108
-    },
-    "EWU": {
-      "price": 45.32,
-      "volatility_30d": 0.1887,
-      "beta": 0.452,
-      "volume": 1446663,
-      "dividend_yield": 0.0322
-    },
-    "EWW": {
-      "price": 69.59,
-      "volatility_30d": 0.2199,
-      "beta": 0.465,
-      "volume": 1252326,
-      "dividend_yield": 0.0335
-    },
-    "EWY": {
-      "price": 127.41,
-      "volatility_30d": 0.6555,
-      "beta": 2.496,
-      "volume": 15900753,
-      "dividend_yield": 0.014
-    },
-    "EWZ": {
-      "price": 30.13,
-      "volatility_30d": 0.4212,
-      "beta": 0.734,
-      "volume": 33810670,
-      "dividend_yield": 0.0439
-    },
-    "EXC": {
-      "price": 43.38,
-      "volatility_30d": 0.1359,
-      "beta": -0.04,
-      "volume": 8019826,
-      "dividend_yield": 0.0388
-    },
-    "EXR": {
-      "price": 155.2,
-      "volatility_30d": 0.143,
-      "beta": 0.12,
-      "volume": 1268726,
-      "dividend_yield": 0.0417
-    },
-    "EZA": {
-      "price": 60.06,
-      "volatility_30d": 0.3668,
-      "beta": 0.921,
-      "volume": 158663,
-      "dividend_yield": 0.0831
-    },
-    "F": {
-      "price": 12.5,
-      "volatility_30d": 0.4119,
-      "beta": 0.454,
-      "volume": 52970646,
-      "dividend_yield": 0.0517
-    },
-    "FANG": {
-      "price": 171.13,
-      "volatility_30d": 0.3121,
-      "beta": -0.152,
-      "volume": 2217666,
-      "dividend_yield": 0.0284
-    },
-    "FAST": {
-      "price": 51.45,
-      "volatility_30d": 0.2557,
-      "beta": 0.524,
-      "volume": 6865896,
-      "dividend_yield": 0.0201
-    },
-    "FCX": {
-      "price": 51.53,
-      "volatility_30d": 0.5984,
-      "beta": 1.906,
-      "volume": 15590976,
-      "dividend_yield": 0.0119
-    },
-    "FDS": {
-      "price": 302.8,
-      "volatility_30d": 0.3582,
-      "beta": 0.11,
-      "volume": 535846,
-      "dividend_yield": 0.0157
-    },
-    "FDX": {
-      "price": 303.07,
-      "volatility_30d": 0.2773,
-      "beta": 0.698,
-      "volume": 1265020,
-      "dividend_yield": 0.0163
-    },
-    "FEZ": {
-      "price": 62.61,
-      "volatility_30d": 0.233,
-      "beta": 0.771,
-      "volume": 1237936,
-      "dividend_yield": 0.029
-    },
-    "FIS": {
-      "price": 24.55,
-      "volatility_30d": 0.4775,
-      "beta": 0.122,
-      "volume": 10574306,
-      "dividend_yield": 0.0734
-    },
-    "FISV": {
-      "price": 48.72,
-      "volatility_30d": 0.4263,
-      "beta": 0.476,
-      "volume": 7217673,
-      "dividend_yield": 0.0
-    },
-    "FITB": {
-      "price": 46.69,
-      "volatility_30d": 0.2524,
-      "beta": 0.678,
-      "volume": 6658393,
-      "dividend_yield": 0.0365
-    },
-    "FMC": {
-      "price": 3.81,
-      "volatility_30d": 0.8263,
-      "beta": 0.762,
-      "volume": 6888280,
-      "dividend_yield": 0.0804
-    },
-    "FOX": {
-      "price": 64.13,
-      "volatility_30d": 0.3015,
-      "beta": 0.358,
-      "volume": 1180900,
-      "dividend_yield": 0.95
-    },
-    "FOXA": {
-      "price": 71.76,
-      "volatility_30d": 0.2975,
-      "beta": 0.374,
-      "volume": 7510123,
-      "dividend_yield": 0.85
-    },
-    "FTNT": {
-      "price": 195.13,
-      "volatility_30d": 0.6472,
-      "beta": 1.147,
-      "volume": 6184553,
-      "dividend_yield": 0.0
-    },
-    "FTV": {
-      "price": 64.38,
-      "volatility_30d": 0.2446,
-      "beta": 0.726,
-      "volume": 2560080,
-      "dividend_yield": 0.44
-    },
-    "FXI": {
-      "price": 30.89,
-      "volatility_30d": 0.1673,
-      "beta": 0.283,
-      "volume": 22234093,
-      "dividend_yield": 0.0213
-    },
-    "GD": {
-      "price": 374.88,
-      "volatility_30d": 0.2168,
-      "beta": 0.261,
-      "volume": 1085853,
-      "dividend_yield": 0.0177
-    },
-    "GE": {
-      "price": 349.22,
-      "volatility_30d": 0.3711,
-      "beta": 0.986,
-      "volume": 4472876,
-      "dividend_yield": 0.57
-    },
-    "GILD": {
-      "price": 155.66,
-      "volatility_30d": 0.2557,
-      "beta": 0.253,
-      "volume": 7180726,
-      "dividend_yield": 0.0212
-    },
-    "GIS": {
-      "price": 30.07,
-      "volatility_30d": 0.2805,
-      "beta": -0.475,
-      "volume": 10090363,
-      "dividend_yield": 0.0792
-    },
-    "GLD": {
-      "price": 331.29,
-      "volatility_30d": 0.3026,
-      "beta": 0.635,
-      "volume": 10204483,
-      "dividend_yield": 0.0
-    },
-    "GM": {
-      "price": 91.43,
-      "volatility_30d": 0.4109,
-      "beta": 0.763,
-      "volume": 8948826,
-      "dividend_yield": 0.86
-    },
-    "GOLD": {
-      "price": 37.67,
-      "volatility_30d": 0.4633,
-      "beta": 1.004,
-      "volume": 689803,
-      "dividend_yield": 0.0213
-    },
-    "GOOG": {
-      "price": 285.87,
-      "volatility_30d": 0.419,
-      "beta": 1.174,
-      "volume": 24399993,
-      "dividend_yield": 0.32
-    },
-    "GOOGL": {
-      "price": 290.16,
-      "volatility_30d": 0.4386,
-      "beta": 1.236,
-      "volume": 36935290,
-      "dividend_yield": 0.31
-    },
-    "GS": {
-      "price": 820.7,
-      "volatility_30d": 0.3816,
-      "beta": 1.478,
-      "volume": 2421713,
-      "dividend_yield": 0.0246
-    },
-    "GSK": {
-      "price": 47.78,
-      "volatility_30d": 0.2372,
-      "beta": 0.177,
-      "volume": 3361086,
-      "dividend_yield": 0.038
-    },
-    "HAL": {
-      "price": 30.06,
-      "volatility_30d": 0.4215,
-      "beta": 0.428,
-      "volume": 10588866,
-      "dividend_yield": 0.0237
-    },
-    "HBAN": {
-      "price": 13.34,
-      "volatility_30d": 0.3262,
-      "beta": 0.746,
-      "volume": 27023106,
-      "dividend_yield": 0.0474
-    },
-    "HCA": {
-      "price": 492.43,
-      "volatility_30d": 0.3334,
-      "beta": 0.164,
-      "volume": 1282713,
-      "dividend_yield": 0.65
-    },
-    "HD": {
-      "price": 327.56,
-      "volatility_30d": 0.2151,
-      "beta": 0.404,
-      "volume": 4895283,
-      "dividend_yield": 0.0282
-    },
-    "HDV": {
-      "price": 29.71,
-      "volatility_30d": 0.1405,
-      "beta": 0.046,
-      "volume": 5310343,
-      "dividend_yield": 0.0336
-    },
-    "HEI": {
-      "price": 351.81,
-      "volatility_30d": 0.3517,
-      "beta": 0.696,
-      "volume": 485870,
-      "dividend_yield": 0.08
-    },
-    "HIG": {
-      "price": 125.59,
-      "volatility_30d": 0.1828,
-      "beta": -0.092,
-      "volume": 1758656,
-      "dividend_yield": 0.0216
-    },
-    "HII": {
-      "price": 317.98,
-      "volatility_30d": 0.3325,
-      "beta": 0.595,
-      "volume": 389153,
-      "dividend_yield": 0.019
-    },
-    "HIVE": {
-      "price": 1.49,
-      "volatility_30d": 1.1283,
-      "beta": 2.908,
-      "volume": 11853256,
-      "dividend_yield": 0.0
-    },
-    "HIW": {
-      "price": 28.34,
-      "volatility_30d": 0.2009,
-      "beta": 0.209,
-      "volume": 1331326,
-      "dividend_yield": 0.0704
-    },
-    "HLI": {
-      "price": 127.59,
-      "volatility_30d": 0.2863,
-      "beta": 0.684,
-      "volume": 585250,
-      "dividend_yield": 0.022
-    },
-    "HMC": {
-      "price": 34.96,
-      "volatility_30d": 0.2874,
-      "beta": 0.219,
-      "volume": 665126,
-      "dividend_yield": 0.0395
-    },
-    "HON": {
-      "price": 229.6,
-      "volatility_30d": 0.3187,
-      "beta": 0.794,
-      "volume": 2766620,
-      "dividend_yield": 0.0127
-    },
-    "HOOD": {
-      "price": 75.05,
-      "volatility_30d": 0.7731,
-      "beta": 2.603,
-      "volume": 19393500,
-      "dividend_yield": 0.0
-    },
-    "HPP": {
-      "price": 8.05,
-      "volatility_30d": 0.8925,
-      "beta": 1.668,
-      "volume": 831090,
-      "dividend_yield": 0.0
-    },
-    "HRTX": {
-      "price": 0.24,
-      "volatility_30d": 1.201,
-      "beta": 1.876,
-      "volume": 8245680,
-      "dividend_yield": 0.0
-    },
-    "HSIC": {
-      "price": 86.1,
-      "volatility_30d": 0.2741,
-      "beta": 0.456,
-      "volume": 1551836,
-      "dividend_yield": 0.0
-    },
-    "HSY": {
-      "price": 167.93,
-      "volatility_30d": 0.2682,
-      "beta": -0.361,
-      "volume": 2167220,
-      "dividend_yield": 0.0344
-    },
-    "HUBG": {
-      "price": 20.18,
-      "volatility_30d": 0.5238,
-      "beta": 0.84,
-      "volume": 1286900,
-      "dividend_yield": 0.0242
-    },
-    "HUM": {
-      "price": 439.91,
-      "volatility_30d": 0.5166,
-      "beta": 0.201,
-      "volume": 1701413,
-      "dividend_yield": 0.83
-    },
-    "HUT": {
-      "price": 60.82,
-      "volatility_30d": 1.139,
-      "beta": 2.816,
-      "volume": 5393600,
-      "dividend_yield": 0.0
-    },
-    "HYG": {
-      "price": 76.16,
-      "volatility_30d": 0.0355,
-      "beta": 0.126,
-      "volume": 39615623,
-      "dividend_yield": 0.0612
-    },
-    "IAU": {
-      "price": 67.95,
-      "volatility_30d": 0.3,
-      "beta": 0.629,
-      "volume": 7319070,
-      "dividend_yield": 0.0
-    },
-    "IBM": {
-      "price": 281.44,
-      "volatility_30d": 0.4298,
-      "beta": 0.566,
-      "volume": 6247726,
-      "dividend_yield": 0.025
-    },
-    "ICE": {
-      "price": 177.5,
-      "volatility_30d": 0.2069,
-      "beta": 0.079,
-      "volume": 3483480,
-      "dividend_yield": 0.012
-    },
-    "IDA": {
-      "price": 134.96,
-      "volatility_30d": 0.1586,
-      "beta": 0.062,
-      "volume": 501990,
-      "dividend_yield": 0.0265
-    },
-    "IDXX": {
-      "price": 719.28,
-      "volatility_30d": 0.2505,
-      "beta": 0.405,
-      "volume": 529883,
-      "dividend_yield": 0.0
-    },
-    "IEF": {
-      "price": 90.72,
-      "volatility_30d": 0.0666,
-      "beta": -0.047,
-      "volume": 10936776,
-      "dividend_yield": 0.0406
-    },
-    "IEMG": {
-      "price": 70.11,
-      "volatility_30d": 0.3857,
-      "beta": 1.392,
-      "volume": 16551533,
-      "dividend_yield": 0.0246
-    },
-    "IJH": {
-      "price": 71.32,
-      "volatility_30d": 0.2365,
-      "beta": 0.803,
-      "volume": 8545436,
-      "dividend_yield": 0.0124
-    },
-    "IJR": {
-      "price": 133.59,
-      "volatility_30d": 0.2341,
-      "beta": 0.765,
-      "volume": 3717236,
-      "dividend_yield": 0.0124
-    },
-    "ILMN": {
-      "price": 237.82,
-      "volatility_30d": 0.5104,
-      "beta": 1.411,
-      "volume": 1561700,
-      "dividend_yield": 0.0
-    },
-    "INCY": {
-      "price": 116.26,
-      "volatility_30d": 0.3553,
-      "beta": 0.26,
-      "volume": 1653216,
-      "dividend_yield": 0.0
-    },
-    "INDA": {
-      "price": 52.64,
-      "volatility_30d": 0.1319,
-      "beta": 0.108,
-      "volume": 6667900,
-      "dividend_yield": 0.0
-    },
-    "ING": {
-      "price": 28.73,
-      "volatility_30d": 0.2964,
-      "beta": 0.93,
-      "volume": 3039526,
-      "dividend_yield": 0.0472
-    },
-    "INTC": {
-      "price": 59.2,
-      "volatility_30d": 0.9019,
-      "beta": 3.261,
-      "volume": 109327150,
-      "dividend_yield": 0.0
-    },
-    "INTU": {
-      "price": 276.47,
-      "volatility_30d": 0.4713,
-      "beta": 0.378,
-      "volume": 3844460,
-      "dividend_yield": 0.0201
-    },
-    "INVH": {
-      "price": 27.12,
-      "volatility_30d": 0.1621,
-      "beta": 0.015,
-      "volume": 6422420,
-      "dividend_yield": 0.0457
-    },
-    "IP": {
-      "price": 28.82,
-      "volatility_30d": 0.4982,
-      "beta": 0.535,
-      "volume": 7560983,
-      "dividend_yield": 0.063
-    },
-    "IQV": {
-      "price": 272.0,
-      "volatility_30d": 0.2835,
-      "beta": 0.304,
-      "volume": 1398900,
-      "dividend_yield": 0.0
-    },
-    "IR": {
-      "price": 85.04,
-      "volatility_30d": 0.3629,
-      "beta": 0.974,
-      "volume": 3910123,
-      "dividend_yield": 0.1
-    },
-    "ISRG": {
-      "price": 429.9,
-      "volatility_30d": 0.3456,
-      "beta": 0.819,
-      "volume": 2241696,
-      "dividend_yield": 0.0
-    },
-    "ITOT": {
-      "price": 159.74,
-      "volatility_30d": 0.2673,
-      "beta": 0.991,
-      "volume": 2470970,
-      "dividend_yield": 0.0105
-    },
-    "ITUB": {
-      "price": 6.89,
-      "volatility_30d": 0.4996,
-      "beta": 0.838,
-      "volume": 25302603,
-      "dividend_yield": 0.0255
-    },
-    "ITW": {
-      "price": 274.73,
-      "volatility_30d": 0.2005,
-      "beta": 0.499,
-      "volume": 1173293,
-      "dividend_yield": 0.0254
-    },
-    "IVV": {
-      "price": 734.26,
-      "volatility_30d": 0.2684,
-      "beta": 0.996,
-      "volume": 8584390,
-      "dividend_yield": 0.0114
-    },
-    "IVZ": {
-      "price": 27.9,
-      "volatility_30d": 0.4187,
-      "beta": 1.653,
-      "volume": 5855060,
-      "dividend_yield": 0.0312
-    },
-    "IWB": {
-      "price": 400.8,
-      "volatility_30d": 0.2634,
-      "beta": 0.982,
-      "volume": 1016036,
-      "dividend_yield": 0.95
-    },
-    "IWM": {
-      "price": 267.59,
-      "volatility_30d": 0.2506,
-      "beta": 0.886,
-      "volume": 26284196,
-      "dividend_yield": 1.0
-    },
-    "IWV": {
-      "price": 415.83,
-      "volatility_30d": 0.2624,
-      "beta": 0.973,
-      "volume": 376086,
-      "dividend_yield": 0.91
-    },
-    "JBHT": {
-      "price": 220.78,
-      "volatility_30d": 0.3205,
-      "beta": 0.77,
-      "volume": 914066,
-      "dividend_yield": 0.82
-    },
-    "JCI": {
-      "price": 141.57,
-      "volatility_30d": 0.404,
-      "beta": 1.333,
-      "volume": 4711106,
-      "dividend_yield": 0.0114
-    },
-    "JD": {
-      "price": 26.25,
-      "volatility_30d": 0.3752,
-      "beta": 0.102,
-      "volume": 9089986,
-      "dividend_yield": 0.0379
-    },
-    "JEPI": {
-      "price": 56.41,
-      "volatility_30d": 0.1953,
-      "beta": 0.603,
-      "volume": 5049100,
-      "dividend_yield": 0.0803
-    },
-    "JEPQ": {
-      "price": 55.3,
-      "volatility_30d": 0.3476,
-      "beta": 1.259,
-      "volume": 7132150,
-      "dividend_yield": 0.1273
-    },
-    "JNJ": {
-      "price": 254.43,
-      "volatility_30d": 0.2174,
-      "beta": 0.032,
-      "volume": 8354570,
-      "dividend_yield": 0.0212
-    },
-    "JNK": {
-      "price": 91.77,
-      "volatility_30d": 0.0377,
-      "beta": 0.132,
-      "volume": 4464923,
-      "dividend_yield": 0.069
-    },
-    "JPM": {
-      "price": 305.93,
-      "volatility_30d": 0.2505,
-      "beta": 0.771,
-      "volume": 7985213,
-      "dividend_yield": 0.0219
-    },
-    "KDP": {
-      "price": 32.62,
-      "volatility_30d": 0.3352,
-      "beta": 0.207,
-      "volume": 19227680,
-      "dividend_yield": 0.0281
-    },
-    "KEX": {
-      "price": 125.84,
-      "volatility_30d": 0.2973,
-      "beta": 0.778,
-      "volume": 485360,
-      "dividend_yield": 0.0
-    },
-    "KEY": {
-      "price": 17.98,
-      "volatility_30d": 0.2523,
-      "beta": 0.705,
-      "volume": 16104230,
-      "dividend_yield": 0.0461
-    },
-    "KEYS": {
-      "price": 329.13,
-      "volatility_30d": 0.6056,
-      "beta": 2.005,
-      "volume": 1637163,
-      "dividend_yield": 0.0
-    },
-    "KHC": {
-      "price": 23.54,
-      "volatility_30d": 0.2949,
-      "beta": -0.253,
-      "volume": 16557056,
-      "dividend_yield": 0.0681
-    },
-    "KKR": {
-      "price": 93.78,
-      "volatility_30d": 0.3749,
-      "beta": 1.223,
-      "volume": 5272796,
-      "dividend_yield": 0.87
-    },
-    "KLAC": {
-      "price": 147.04,
-      "volatility_30d": 0.8803,
-      "beta": 2.871,
-      "volume": 12749823,
-      "dividend_yield": 0.61
-    },
-    "KMI": {
-      "price": 33.1,
-      "volatility_30d": 0.2569,
-      "beta": 0.269,
-      "volume": 13012683,
-      "dividend_yield": 0.0374
-    },
-    "KNX": {
-      "price": 59.18,
-      "volatility_30d": 0.3359,
-      "beta": 0.812,
-      "volume": 2594813,
-      "dividend_yield": 0.0137
-    },
-    "KO": {
-      "price": 92.78,
-      "volatility_30d": 0.1527,
-      "beta": -0.146,
-      "volume": 19924163,
-      "dividend_yield": 0.0228
-    },
-    "KRC": {
-      "price": 33.73,
-      "volatility_30d": 0.2814,
-      "beta": 0.465,
-      "volume": 1422686,
-      "dividend_yield": 0.0648
-    },
-    "KSS": {
-      "price": 22.0,
-      "volatility_30d": 0.8564,
-      "beta": 0.944,
-      "volume": 4538963,
-      "dividend_yield": 0.0223
-    },
-    "KTOS": {
-      "price": 34.78,
-      "volatility_30d": 0.6317,
-      "beta": 1.59,
-      "volume": 4204626,
-      "dividend_yield": 0.0
-    },
-    "KWEB": {
-      "price": 22.19,
-      "volatility_30d": 0.2978,
-      "beta": 0.471,
-      "volume": 23712570,
-      "dividend_yield": 0.0948
-    },
-    "LAZ": {
-      "price": 34.35,
-      "volatility_30d": 0.4919,
-      "beta": 1.456,
-      "volume": 1589150,
-      "dividend_yield": 0.0584
-    },
-    "LCID": {
-      "price": 3.12,
-      "volatility_30d": 1.0664,
-      "beta": 1.911,
-      "volume": 13472330,
-      "dividend_yield": 0.0
-    },
-    "LDOS": {
-      "price": 139.31,
-      "volatility_30d": 0.3462,
-      "beta": 0.308,
-      "volume": 1201110,
-      "dividend_yield": 0.0134
-    },
-    "LH": {
-      "price": 380.49,
-      "volatility_30d": 0.1618,
-      "beta": 0.33,
-      "volume": 658936,
-      "dividend_yield": 0.75
-    },
-    "LI": {
-      "price": 12.24,
-      "volatility_30d": 0.6119,
-      "beta": 0.17,
-      "volume": 3983976,
-      "dividend_yield": 0.0
-    },
-    "LII": {
-      "price": 348.0,
-      "volatility_30d": 0.339,
-      "beta": 0.732,
-      "volume": 765380,
-      "dividend_yield": 0.0158
-    },
-    "LIN": {
-      "price": 500.5,
-      "volatility_30d": 0.1915,
-      "beta": 0.264,
-      "volume": 2195350,
-      "dividend_yield": 0.013
-    },
-    "LLY": {
-      "price": 1314.47,
-      "volatility_30d": 0.2571,
-      "beta": 0.125,
-      "volume": 3065633,
-      "dividend_yield": 0.6
-    },
-    "LMT": {
-      "price": 609.81,
-      "volatility_30d": 0.2788,
-      "beta": 0.099,
-      "volume": 1132010,
-      "dividend_yield": 0.0247
-    },
-    "LNT": {
-      "price": 69.59,
-      "volatility_30d": 0.1511,
-      "beta": 0.066,
-      "volume": 2635256,
-      "dividend_yield": 0.0308
-    },
-    "LOW": {
-      "price": 215.68,
-      "volatility_30d": 0.2627,
-      "beta": 0.408,
-      "volume": 3226546,
-      "dividend_yield": 0.0232
-    },
-    "LQD": {
-      "price": 102.97,
-      "volatility_30d": 0.0538,
-      "beta": 0.037,
-      "volume": 25927806,
-      "dividend_yield": 0.0485
-    },
-    "LRCX": {
-      "price": 191.13,
-      "volatility_30d": 0.9188,
-      "beta": 3.198,
-      "volume": 13236573,
-      "dividend_yield": 0.66
-    },
-    "LSTR": {
-      "price": 147.28,
-      "volatility_30d": 0.2973,
-      "beta": 0.606,
-      "volume": 382260,
-      "dividend_yield": 0.012
-    },
-    "LTC": {
-      "price": 44.02,
-      "volatility_30d": 0.2363,
-      "beta": -0.163,
-      "volume": 730466,
-      "dividend_yield": 0.0531
-    },
-    "LULU": {
-      "price": 89.94,
-      "volatility_30d": 0.4576,
-      "beta": 0.673,
-      "volume": 3688030,
-      "dividend_yield": 0.0
-    },
-    "LYB": {
-      "price": 47.3,
-      "volatility_30d": 0.3945,
-      "beta": -0.061,
-      "volume": 5687153,
-      "dividend_yield": 0.0594
-    },
-    "LYFT": {
-      "price": 15.11,
-      "volatility_30d": 0.4723,
-      "beta": 0.846,
-      "volume": 11270556,
-      "dividend_yield": 0.0
-    },
-    "M": {
-      "price": 17.95,
-      "volatility_30d": 0.6868,
-      "beta": 0.964,
-      "volume": 8432056,
-      "dividend_yield": 0.0418
-    },
-    "MA": {
-      "price": 658.99,
-      "volatility_30d": 0.2002,
-      "beta": 0.314,
-      "volume": 2955840,
-      "dividend_yield": 0.62
-    },
-    "MAA": {
-      "price": 118.34,
-      "volatility_30d": 0.164,
-      "beta": 0.016,
-      "volume": 1394226,
-      "dividend_yield": 0.0521
-    },
-    "MARA": {
-      "price": 4.57,
-      "volatility_30d": 1.2149,
-      "beta": 3.044,
-      "volume": 39451480,
-      "dividend_yield": 0.0
-    },
-    "MATX": {
-      "price": 195.77,
-      "volatility_30d": 0.3825,
-      "beta": 0.402,
-      "volume": 374933,
-      "dividend_yield": 0.78
-    },
-    "MCD": {
-      "price": 281.54,
-      "volatility_30d": 0.1839,
-      "beta": 0.022,
-      "volume": 4647460,
-      "dividend_yield": 0.0276
-    },
-    "MCHI": {
-      "price": 46.76,
-      "volatility_30d": 0.1938,
-      "beta": 0.435,
-      "volume": 2772250,
-      "dividend_yield": 0.0229
-    },
-    "MCK": {
-      "price": 1059.04,
-      "volatility_30d": 0.2215,
-      "beta": -0.194,
-      "volume": 700526,
-      "dividend_yield": 0.36
-    },
-    "MCO": {
-      "price": 479.14,
-      "volatility_30d": 0.2743,
-      "beta": 0.535,
-      "volume": 806316,
-      "dividend_yield": 0.88
-    },
-    "MDB": {
-      "price": 277.38,
-      "volatility_30d": 0.776,
-      "beta": 1.865,
-      "volume": 1856800,
-      "dividend_yield": 0.0
-    },
-    "MDLZ": {
-      "price": 62.71,
-      "volatility_30d": 0.1508,
-      "beta": -0.211,
-      "volume": 9357056,
-      "dividend_yield": 0.0332
-    },
-    "MDT": {
-      "price": 92.7,
-      "volatility_30d": 0.2301,
-      "beta": 0.005,
-      "volume": 9044420,
-      "dividend_yield": 0.0308
-    },
-    "MDY": {
-      "price": 651.66,
-      "volatility_30d": 0.2363,
-      "beta": 0.8,
-      "volume": 704980,
-      "dividend_yield": 0.0106
-    },
-    "MET": {
-      "price": 90.48,
-      "volatility_30d": 0.3385,
-      "beta": 0.696,
-      "volume": 3928703,
-      "dividend_yield": 0.0267
-    },
-    "META": {
-      "price": 722.49,
-      "volatility_30d": 0.4752,
-      "beta": 1.222,
-      "volume": 15186610,
-      "dividend_yield": 0.3
-    },
-    "MKC": {
-      "price": 45.56,
-      "volatility_30d": 0.3127,
-      "beta": -0.144,
-      "volume": 4991100,
-      "dividend_yield": 0.0434
-    },
-    "MMM": {
-      "price": 185.23,
-      "volatility_30d": 0.2423,
-      "beta": 0.717,
-      "volume": 3333496,
-      "dividend_yield": 0.0172
-    },
-    "MO": {
-      "price": 75.8,
-      "volatility_30d": 0.2293,
-      "beta": -0.263,
-      "volume": 7890643,
-      "dividend_yield": 0.0586
-    },
-    "MOAT": {
-      "price": 111.52,
-      "volatility_30d": 0.1907,
-      "beta": 0.581,
-      "volume": 355683,
-      "dividend_yield": 0.0122
-    },
-    "MOH": {
-      "price": 220.09,
-      "volatility_30d": 0.5477,
-      "beta": 0.19,
-      "volume": 755150,
-      "dividend_yield": 0.0
-    },
-    "MOS": {
-      "price": 21.98,
-      "volatility_30d": 0.4696,
-      "beta": 0.707,
-      "volume": 11350950,
-      "dividend_yield": 0.0427
-    },
-    "MPC": {
-      "price": 362.5,
-      "volatility_30d": 0.3903,
-      "beta": 0.242,
-      "volume": 2746656,
-      "dividend_yield": 0.0125
-    },
-    "MPLX": {
-      "price": 57.79,
-      "volatility_30d": 0.1967,
-      "beta": 0.084,
-      "volume": 1850013,
-      "dividend_yield": 0.0857
-    },
-    "MRK": {
-      "price": 136.08,
-      "volatility_30d": 0.2672,
-      "beta": 0.275,
-      "volume": 11065760,
-      "dividend_yield": 0.0255
-    },
-    "MRNA": {
-      "price": 245.66,
-      "volatility_30d": 0.7259,
-      "beta": 2.351,
-      "volume": 10111860,
-      "dividend_yield": 0.0
-    },
-    "MS": {
-      "price": 168.4,
-      "volatility_30d": 0.3436,
-      "beta": 1.344,
-      "volume": 6729176,
-      "dividend_yield": 0.0274
-    },
-    "MSCI": {
-      "price": 637.0,
-      "volatility_30d": 0.2511,
-      "beta": 0.415,
-      "volume": 528606,
-      "dividend_yield": 0.013
-    },
-    "MSFT": {
-      "price": 458.76,
-      "volatility_30d": 0.352,
-      "beta": 1.059,
-      "volume": 28909510,
-      "dividend_yield": 0.89
-    },
-    "MSTR": {
-      "price": 57.98,
-      "volatility_30d": 0.9415,
-      "beta": 2.644,
-      "volume": 31982943,
-      "dividend_yield": 0.0
-    },
-    "MTB": {
-      "price": 188.05,
-      "volatility_30d": 0.1996,
-      "beta": 0.488,
-      "volume": 997573,
-      "dividend_yield": 0.0383
-    },
-    "MTDR": {
-      "price": 43.87,
-      "volatility_30d": 0.4064,
-      "beta": -0.171,
-      "volume": 1727456,
-      "dividend_yield": 0.041
-    },
-    "MU": {
-      "price": 800.0,
-      "volatility_30d": 1.1497,
-      "beta": 3.249,
-      "volume": 38796546,
-      "dividend_yield": 0.07
-    },
-    "MUB": {
-      "price": 101.86,
-      "volatility_30d": 0.0473,
-      "beta": 0.023,
-      "volume": 12247293,
-      "dividend_yield": 0.0329
-    },
-    "MUFG": {
-      "price": 18.9,
-      "volatility_30d": 0.3352,
-      "beta": 1.039,
-      "volume": 3957080,
-      "dividend_yield": 0.032
-    },
-    "NBIX": {
-      "price": 162.92,
-      "volatility_30d": 0.3926,
-      "beta": 0.668,
-      "volume": 1635576,
-      "dividend_yield": 0.0
-    },
-    "NDAQ": {
-      "price": 112.27,
-      "volatility_30d": 0.2378,
-      "beta": 0.457,
-      "volume": 3593596,
-      "dividend_yield": 0.0109
-    },
-    "NEE": {
-      "price": 82.23,
-      "volatility_30d": 0.182,
-      "beta": 0.156,
-      "volume": 10954930,
-      "dividend_yield": 0.0307
-    },
-    "NEM": {
-      "price": 106.69,
-      "volatility_30d": 0.5226,
-      "beta": 1.279,
-      "volume": 7363620,
-      "dividend_yield": 0.99
-    },
-    "NET": {
-      "price": 398.0,
-      "volatility_30d": 0.9031,
-      "beta": 1.761,
-      "volume": 5552093,
-      "dividend_yield": 0.0
-    },
-    "NFLX": {
-      "price": 63.07,
-      "volatility_30d": 0.3124,
-      "beta": 0.532,
-      "volume": 40483876,
-      "dividend_yield": 0.0
-    },
-    "NHI": {
-      "price": 63.57,
-      "volatility_30d": 0.3242,
-      "beta": 0.024,
-      "volume": 454230,
-      "dividend_yield": 0.0604
-    },
-    "NI": {
-      "price": 42.91,
-      "volatility_30d": 0.198,
-      "beta": 0.268,
-      "volume": 5356103,
-      "dividend_yield": 0.0282
-    },
-    "NIO": {
-      "price": 2.75,
-      "volatility_30d": 0.7146,
-      "beta": 0.918,
-      "volume": 56985236,
-      "dividend_yield": 0.0
-    },
-    "NKE": {
-      "price": 32.39,
-      "volatility_30d": 0.4733,
-      "beta": 0.567,
-      "volume": 26685433,
-      "dividend_yield": 0.0482
-    },
-    "NMR": {
-      "price": 8.78,
-      "volatility_30d": 0.3427,
-      "beta": 1.034,
-      "volume": 1660073,
-      "dividend_yield": 0.0511
-    },
-    "NOBL": {
-      "price": 58.19,
-      "volatility_30d": 0.1465,
-      "beta": 0.24,
-      "volume": 1725556,
-      "dividend_yield": 0.0194
-    },
-    "NOC": {
-      "price": 566.83,
-      "volatility_30d": 0.2434,
-      "beta": 0.056,
-      "volume": 784960,
-      "dividend_yield": 0.0181
-    },
-    "NOG": {
-      "price": 20.1,
-      "volatility_30d": 0.4544,
-      "beta": -0.235,
-      "volume": 1791170,
-      "dividend_yield": 0.0918
-    },
-    "NOW": {
-      "price": 78.59,
-      "volatility_30d": 0.4397,
-      "beta": 0.906,
-      "volume": 18508933,
-      "dividend_yield": 0.0
-    },
-    "NRG": {
-      "price": 109.08,
-      "volatility_30d": 0.6242,
-      "beta": 1.191,
-      "volume": 3627803,
-      "dividend_yield": 0.0179
     },
     "NSANY": {
-      "price": 2.99,
-      "volatility_30d": 0.4773,
-      "beta": 0.283,
-      "volume": 500257,
+      "price": 2.96,
+      "volatility_30d": 0.4655,
+      "beta": 0.239,
+      "volume": 512130,
       "dividend_yield": 0.0
-    },
-    "NSC": {
-      "price": 321.37,
-      "volatility_30d": 0.2311,
-      "beta": 0.366,
-      "volume": 1103940,
-      "dividend_yield": 0.0172
-    },
-    "NTES": {
-      "price": 107.09,
-      "volatility_30d": 0.4467,
-      "beta": 0.33,
-      "volume": 1020370,
-      "dividend_yield": 0.0278
-    },
-    "NTLA": {
-      "price": 9.69,
-      "volatility_30d": 0.7455,
-      "beta": 1.548,
-      "volume": 5261173,
-      "dividend_yield": 0.0
-    },
-    "NTRA": {
-      "price": 325.06,
-      "volatility_30d": 0.6342,
-      "beta": 1.322,
-      "volume": 1797180,
-      "dividend_yield": 0.0
-    },
-    "NTRS": {
-      "price": 153.96,
-      "volatility_30d": 0.2999,
-      "beta": 0.79,
-      "volume": 1074760,
-      "dividend_yield": 0.0228
-    },
-    "NUE": {
-      "price": 265.7,
-      "volatility_30d": 0.4168,
-      "beta": 0.955,
-      "volume": 1509180,
-      "dividend_yield": 0.91
-    },
-    "NVAX": {
-      "price": 7.56,
-      "volatility_30d": 0.6073,
-      "beta": 1.705,
-      "volume": 4465596,
-      "dividend_yield": 0.0
-    },
-    "NVDA": {
-      "price": 141.44,
-      "volatility_30d": 1.2042,
-      "beta": 2.884,
-      "volume": 355434266,
-      "dividend_yield": 0.73
-    },
-    "NVS": {
-      "price": 146.82,
-      "volatility_30d": 0.2111,
-      "beta": 0.182,
-      "volume": 1877326,
-      "dividend_yield": 0.0317
-    },
-    "O": {
-      "price": 58.23,
-      "volatility_30d": 0.1376,
-      "beta": -0.003,
-      "volume": 6328343,
-      "dividend_yield": 0.0562
-    },
-    "ODFL": {
-      "price": 169.46,
-      "volatility_30d": 0.3309,
-      "beta": 0.715,
-      "volume": 2564513,
-      "dividend_yield": 0.69
-    },
-    "OHI": {
-      "price": 48.0,
-      "volatility_30d": 0.2031,
-      "beta": -0.013,
-      "volume": 2040643,
-      "dividend_yield": 0.0567
-    },
-    "ORCL": {
-      "price": 120.98,
-      "volatility_30d": 0.7802,
-      "beta": 2.351,
-      "volume": 35595400,
-      "dividend_yield": 0.0167
-    },
-    "OTIS": {
-      "price": 69.71,
-      "volatility_30d": 0.2327,
-      "beta": 0.081,
-      "volume": 3574230,
-      "dividend_yield": 0.0258
-    },
-    "OXY": {
-      "price": 50.98,
-      "volatility_30d": 0.3063,
-      "beta": -0.154,
-      "volume": 10174296,
-      "dividend_yield": 0.0227
-    },
-    "PALL": {
-      "price": 16.59,
-      "volatility_30d": 0.427,
-      "beta": 0.909,
-      "volume": 1102330,
-      "dividend_yield": 0.0
-    },
-    "PANW": {
-      "price": 493.26,
-      "volatility_30d": 0.7022,
-      "beta": 1.33,
-      "volume": 8759853,
-      "dividend_yield": 0.0
-    },
-    "PARA": {
-      "price": 2.45,
-      "volatility_30d": 2.6723,
-      "beta": 3.06,
-      "volume": 1432928,
-      "dividend_yield": 0.0
-    },
-    "PAYX": {
-      "price": 107.46,
-      "volatility_30d": 0.2512,
-      "beta": -0.147,
-      "volume": 2617223,
-      "dividend_yield": 0.0441
-    },
-    "PBR": {
-      "price": 16.41,
-      "volatility_30d": 0.3816,
-      "beta": 0.091,
-      "volume": 21189640,
-      "dividend_yield": 0.1158
-    },
-    "PCAR": {
-      "price": 103.51,
-      "volatility_30d": 0.3038,
-      "beta": 0.603,
-      "volume": 3743340,
-      "dividend_yield": 0.0136
-    },
-    "PCG": {
-      "price": 14.69,
-      "volatility_30d": 0.2964,
-      "beta": 0.199,
-      "volume": 27286386,
-      "dividend_yield": 0.0204
-    },
-    "PDD": {
-      "price": 87.74,
-      "volatility_30d": 0.4771,
-      "beta": 0.088,
-      "volume": 8533493,
-      "dividend_yield": 0.0
-    },
-    "PDM": {
-      "price": 9.34,
-      "volatility_30d": 0.1918,
-      "beta": 0.195,
-      "volume": 1549960,
-      "dividend_yield": 0.0
-    },
-    "PEG": {
-      "price": 73.77,
-      "volatility_30d": 0.185,
-      "beta": 0.139,
-      "volume": 3045460,
-      "dividend_yield": 0.0368
-    },
-    "PEP": {
-      "price": 136.83,
-      "volatility_30d": 0.2247,
-      "beta": -0.155,
-      "volume": 9845366,
-      "dividend_yield": 0.0434
-    },
-    "PFE": {
-      "price": 26.11,
-      "volatility_30d": 0.2671,
-      "beta": 0.163,
-      "volume": 37352090,
-      "dividend_yield": 0.0661
-    },
-    "PG": {
-      "price": 173.06,
-      "volatility_30d": 0.1432,
-      "beta": -0.03,
-      "volume": 9449223,
-      "dividend_yield": 0.0253
-    },
-    "PGR": {
-      "price": 224.52,
-      "volatility_30d": 0.2086,
-      "beta": -0.191,
-      "volume": 2603033,
-      "dividend_yield": 0.0616
-    },
-    "PH": {
-      "price": 946.02,
-      "volatility_30d": 0.3339,
-      "beta": 0.943,
-      "volume": 636843,
-      "dividend_yield": 0.86
-    },
-    "PINS": {
-      "price": 20.46,
-      "volatility_30d": 0.5286,
-      "beta": 1.081,
-      "volume": 13098456,
-      "dividend_yield": 0.0
-    },
-    "PKG": {
-      "price": 227.71,
-      "volatility_30d": 0.2158,
-      "beta": 0.43,
-      "volume": 728333,
-      "dividend_yield": 0.026
-    },
-    "PLD": {
-      "price": 128.76,
-      "volatility_30d": 0.1865,
-      "beta": 0.334,
-      "volume": 4017173,
-      "dividend_yield": 0.0332
-    },
-    "PM": {
-      "price": 180.68,
-      "volatility_30d": 0.2486,
-      "beta": 0.016,
-      "volume": 6399396,
-      "dividend_yield": 0.0358
-    },
-    "PNC": {
-      "price": 200.17,
-      "volatility_30d": 0.2375,
-      "beta": 0.607,
-      "volume": 2050600,
-      "dividend_yield": 0.0408
-    },
-    "PNW": {
-      "price": 98.85,
-      "volatility_30d": 0.199,
-      "beta": 0.168,
-      "volume": 1870253,
-      "dividend_yield": 0.0375
-    },
-    "PODD": {
-      "price": 142.37,
-      "volatility_30d": 0.3819,
-      "beta": 0.355,
-      "volume": 1489866,
-      "dividend_yield": 0.0
-    },
-    "POR": {
-      "price": 44.21,
-      "volatility_30d": 0.1518,
-      "beta": 0.086,
-      "volume": 1500530,
-      "dividend_yield": 0.0497
-    },
-    "PPG": {
-      "price": 115.28,
-      "volatility_30d": 0.272,
-      "beta": 0.766,
-      "volume": 1577500,
-      "dividend_yield": 0.026
-    },
-    "PPLT": {
-      "price": 11.97,
-      "volatility_30d": 0.4064,
-      "beta": 0.935,
-      "volume": 2689020,
-      "dividend_yield": 0.0
-    },
-    "PRU": {
-      "price": 108.96,
-      "volatility_30d": 0.2937,
-      "beta": 0.654,
-      "volume": 1864710,
-      "dividend_yield": 0.0526
-    },
-    "PSA": {
-      "price": 320.59,
-      "volatility_30d": 0.1575,
-      "beta": 0.103,
-      "volume": 858233,
-      "dividend_yield": 0.0371
-    },
-    "PSN": {
-      "price": 56.99,
-      "volatility_30d": 0.3448,
-      "beta": 1.049,
-      "volume": 972340,
-      "dividend_yield": 0.0
-    },
-    "PSX": {
-      "price": 248.6,
-      "volatility_30d": 0.3067,
-      "beta": 0.211,
-      "volume": 3639483,
-      "dividend_yield": 0.022
-    },
-    "PYPL": {
-      "price": 55.42,
-      "volatility_30d": 0.3295,
-      "beta": 0.771,
-      "volume": 9734116,
-      "dividend_yield": 0.0103
-    },
-    "QCOM": {
-      "price": 165.15,
-      "volatility_30d": 0.6597,
-      "beta": 2.103,
-      "volume": 12237770,
-      "dividend_yield": 0.0219
-    },
-    "QQQ": {
-      "price": 677.99,
-      "volatility_30d": 0.3972,
-      "beta": 1.499,
-      "volume": 53030566,
-      "dividend_yield": 0.47
-    },
-    "QQQM": {
-      "price": 279.21,
-      "volatility_30d": 0.388,
-      "beta": 1.475,
-      "volume": 5365760,
-      "dividend_yield": 0.49
-    },
-    "QSR": {
-      "price": 78.5,
-      "volatility_30d": 0.2216,
-      "beta": 0.055,
-      "volume": 2921496,
-      "dividend_yield": 0.0335
-    },
-    "QYLD": {
-      "price": 17.0,
-      "volatility_30d": 0.2675,
-      "beta": 0.958,
-      "volume": 6461756,
-      "dividend_yield": 0.0633
-    },
-    "R": {
-      "price": 270.63,
-      "volatility_30d": 0.3267,
-      "beta": 0.677,
-      "volume": 306400,
-      "dividend_yield": 0.0152
-    },
-    "RBLX": {
-      "price": 78.08,
-      "volatility_30d": 0.6581,
-      "beta": 1.383,
-      "volume": 10948113,
-      "dividend_yield": 0.0
-    },
-    "REG": {
-      "price": 72.56,
-      "volatility_30d": 0.1637,
-      "beta": 0.009,
-      "volume": 2424496,
-      "dividend_yield": 0.0438
-    },
-    "REGN": {
-      "price": 1029.86,
-      "volatility_30d": 0.2804,
-      "beta": 0.221,
-      "volume": 886013,
-      "dividend_yield": 0.37
-    },
-    "RF": {
-      "price": 24.09,
-      "volatility_30d": 0.2362,
-      "beta": 0.572,
-      "volume": 12097556,
-      "dividend_yield": 0.0502
-    },
-    "RGA": {
-      "price": 246.37,
-      "volatility_30d": 0.2804,
-      "beta": 0.315,
-      "volume": 517976,
-      "dividend_yield": 0.016
     },
     "RHHBY": {
-      "price": 58.27,
-      "volatility_30d": 0.2405,
-      "beta": 0.343,
-      "volume": 1519750,
+      "price": 58.26,
+      "volatility_30d": 0.2404,
+      "beta": 0.37,
+      "volume": 1617683,
       "dividend_yield": 0.0272
-    },
-    "RIOT": {
-      "price": 17.55,
-      "volatility_30d": 0.81,
-      "beta": 2.461,
-      "volume": 20040923,
-      "dividend_yield": 0.0
-    },
-    "RIVN": {
-      "price": 13.86,
-      "volatility_30d": 0.7203,
-      "beta": 1.514,
-      "volume": 31403703,
-      "dividend_yield": 0.0
-    },
-    "RKLB": {
-      "price": 61.12,
-      "volatility_30d": 0.8956,
-      "beta": 2.944,
-      "volume": 17995610,
-      "dividend_yield": 0.0
-    },
-    "RL": {
-      "price": 380.39,
-      "volatility_30d": 0.3781,
-      "beta": 0.902,
-      "volume": 687103,
-      "dividend_yield": 0.0106
-    },
-    "RMD": {
-      "price": 241.25,
-      "volatility_30d": 0.2105,
-      "beta": 0.332,
-      "volume": 1125096,
-      "dividend_yield": 0.0111
-    },
-    "RNR": {
-      "price": 320.48,
-      "volatility_30d": 0.1669,
-      "beta": -0.17,
-      "volume": 414246,
-      "dividend_yield": 0.52
-    },
-    "ROK": {
-      "price": 398.02,
-      "volatility_30d": 0.4071,
-      "beta": 1.412,
-      "volume": 1057616,
-      "dividend_yield": 0.0149
-    },
-    "ROP": {
-      "price": 450.68,
-      "volatility_30d": 0.2231,
-      "beta": -0.142,
-      "volume": 805256,
-      "dividend_yield": 0.9
-    },
-    "ROST": {
-      "price": 196.3,
-      "volatility_30d": 0.3424,
-      "beta": 0.617,
-      "volume": 3010420,
-      "dividend_yield": 0.9
-    },
-    "RPRX": {
-      "price": 66.81,
-      "volatility_30d": 0.2209,
-      "beta": 0.078,
-      "volume": 4026296,
-      "dividend_yield": 0.0141
-    },
-    "RRC": {
-      "price": 45.5,
-      "volatility_30d": 0.3452,
-      "beta": 0.176,
-      "volume": 4066143,
-      "dividend_yield": 0.89
-    },
-    "RTX": {
-      "price": 205.41,
-      "volatility_30d": 0.2363,
-      "beta": 0.263,
-      "volume": 4255350,
-      "dividend_yield": 0.0149
-    },
-    "RY": {
-      "price": 179.96,
-      "volatility_30d": 0.217,
-      "beta": 0.639,
-      "volume": 1066783,
-      "dividend_yield": 0.0292
-    },
-    "RYLD": {
-      "price": 15.24,
-      "volatility_30d": 0.1632,
-      "beta": 0.527,
-      "volume": 758263,
-      "dividend_yield": 0.0734
-    },
-    "SAIA": {
-      "price": 313.88,
-      "volatility_30d": 0.4463,
-      "beta": 0.952,
-      "volume": 387593,
-      "dividend_yield": 0.0
-    },
-    "SAIC": {
-      "price": 150.29,
-      "volatility_30d": 0.4963,
-      "beta": 0.305,
-      "volume": 558270,
-      "dividend_yield": 0.0101
-    },
-    "SAM": {
-      "price": 212.26,
-      "volatility_30d": 0.2648,
-      "beta": 0.006,
-      "volume": 176610,
-      "dividend_yield": 0.0
-    },
-    "SAN": {
-      "price": 11.15,
-      "volatility_30d": 0.3572,
-      "beta": 1.063,
-      "volume": 6661146,
-      "dividend_yield": 0.0264
-    },
-    "SANA": {
-      "price": 2.98,
-      "volatility_30d": 1.4113,
-      "beta": 2.171,
-      "volume": 4110336,
-      "dividend_yield": 0.0
     },
     "SBNY": {
       "price": 0.09,
       "volatility_30d": 5.0813,
-      "beta": -3.383,
+      "beta": -3.512,
       "volume": 28370,
       "dividend_yield": 0.0251
     },
-    "SBRA": {
-      "price": 21.91,
-      "volatility_30d": 0.2074,
-      "beta": 0.088,
-      "volume": 2690006,
-      "dividend_yield": 0.0547
-    },
-    "SBUX": {
-      "price": 103.44,
-      "volatility_30d": 0.2911,
-      "beta": 0.489,
-      "volume": 7950486,
-      "dividend_yield": 0.0245
-    },
-    "SCHA": {
-      "price": 31.79,
-      "volatility_30d": 0.2456,
-      "beta": 0.922,
-      "volume": 3261983,
-      "dividend_yield": 0.0114
-    },
-    "SCHB": {
-      "price": 28.19,
-      "volatility_30d": 0.2652,
-      "beta": 0.985,
-      "volume": 13453813,
-      "dividend_yield": 0.0109
-    },
-    "SCHD": {
-      "price": 34.19,
-      "volatility_30d": 0.1744,
-      "beta": 0.303,
-      "volume": 28214820,
-      "dividend_yield": 0.0298
-    },
-    "SCHG": {
-      "price": 33.53,
-      "volatility_30d": 0.3624,
-      "beta": 1.298,
-      "volume": 11945566,
-      "dividend_yield": 0.42
-    },
-    "SCHO": {
-      "price": 23.82,
-      "volatility_30d": 0.0184,
-      "beta": -0.021,
-      "volume": 4496780,
-      "dividend_yield": 0.0382
-    },
-    "SCHV": {
-      "price": 33.47,
-      "volatility_30d": 0.1821,
-      "beta": 0.618,
-      "volume": 3789843,
-      "dividend_yield": 0.0184
-    },
-    "SCHW": {
-      "price": 94.04,
-      "volatility_30d": 0.2342,
-      "beta": 0.426,
-      "volume": 10638253,
-      "dividend_yield": 0.0139
-    },
-    "SCHX": {
-      "price": 28.84,
-      "volatility_30d": 0.2773,
-      "beta": 1.009,
-      "volume": 18172886,
-      "dividend_yield": 0.0108
-    },
-    "SCHZ": {
-      "price": 22.27,
-      "volatility_30d": 0.0474,
-      "beta": -0.014,
-      "volume": 3324793,
-      "dividend_yield": 0.0429
-    },
-    "SDY": {
-      "price": 156.38,
-      "volatility_30d": 0.1469,
-      "beta": 0.258,
-      "volume": 223996,
-      "dividend_yield": 0.0232
-    },
-    "SHAK": {
-      "price": 65.96,
-      "volatility_30d": 0.4784,
-      "beta": 0.958,
-      "volume": 1239523,
-      "dividend_yield": 0.0
-    },
-    "SHOP": {
-      "price": 173.65,
-      "volatility_30d": 0.6125,
-      "beta": 1.393,
-      "volume": 13246490,
-      "dividend_yield": 0.0
-    },
-    "SHW": {
-      "price": 339.68,
-      "volatility_30d": 0.2681,
-      "beta": 0.649,
-      "volume": 1857563,
-      "dividend_yield": 0.95
-    },
-    "SHY": {
-      "price": 81.05,
-      "volatility_30d": 0.0188,
-      "beta": -0.018,
-      "volume": 5701646,
-      "dividend_yield": 0.036
-    },
-    "SJM": {
-      "price": 124.48,
-      "volatility_30d": 0.2465,
-      "beta": -0.235,
-      "volume": 1482890,
-      "dividend_yield": 0.0362
-    },
-    "SLB": {
-      "price": 45.76,
-      "volatility_30d": 0.3772,
-      "beta": 0.731,
-      "volume": 10436783,
-      "dividend_yield": 0.0272
-    },
-    "SLG": {
-      "price": 51.2,
-      "volatility_30d": 0.3823,
-      "beta": 0.74,
-      "volume": 958223,
-      "dividend_yield": 0.0493
-    },
-    "SLV": {
-      "price": 37.9,
-      "volatility_30d": 0.5481,
-      "beta": 1.398,
-      "volume": 23108700,
-      "dividend_yield": 0.0
-    },
-    "SMFG": {
-      "price": 21.96,
-      "volatility_30d": 0.3392,
-      "beta": 1.089,
-      "volume": 1796433,
-      "dividend_yield": 0.0308
-    },
-    "SMH": {
-      "price": 465.93,
-      "volatility_30d": 0.805,
-      "beta": 2.631,
-      "volume": 11312253,
-      "dividend_yield": 0.25
-    },
-    "SNAP": {
-      "price": 5.81,
-      "volatility_30d": 0.7191,
-      "beta": 2.141,
-      "volume": 36996900,
-      "dividend_yield": 0.0
-    },
-    "SNOW": {
-      "price": 296.92,
-      "volatility_30d": 0.5692,
-      "beta": 1.514,
-      "volume": 6124950,
-      "dividend_yield": 0.0
-    },
-    "SNY": {
-      "price": 52.29,
-      "volatility_30d": 0.3964,
-      "beta": 0.056,
-      "volume": 4048216,
-      "dividend_yield": 0.0468
-    },
-    "SO": {
-      "price": 92.14,
-      "volatility_30d": 0.1493,
-      "beta": -0.102,
-      "volume": 7479580,
-      "dividend_yield": 0.0332
-    },
-    "SOFI": {
-      "price": 13.06,
-      "volatility_30d": 0.5073,
-      "beta": 2.074,
-      "volume": 52784736,
-      "dividend_yield": 0.0
-    },
-    "SON": {
-      "price": 43.75,
-      "volatility_30d": 0.2591,
-      "beta": 0.334,
-      "volume": 986533,
-      "dividend_yield": 0.0496
-    },
-    "SONY": {
-      "price": 26.23,
-      "volatility_30d": 0.2491,
-      "beta": -0.091,
-      "volume": 5378890,
-      "dividend_yield": 0.75
-    },
-    "SOXL": {
-      "price": 44.24,
-      "volatility_30d": 2.518,
-      "beta": 8.385,
-      "volume": 288255080,
-      "dividend_yield": 0.23
-    },
-    "SOXX": {
-      "price": 147.52,
-      "volatility_30d": 0.8495,
-      "beta": 2.807,
-      "volume": 43559370,
-      "dividend_yield": 0.3
-    },
-    "SOYB": {
-      "price": 27.15,
-      "volatility_30d": 0.1593,
-      "beta": 0.132,
-      "volume": 44003,
-      "dividend_yield": 0.0
-    },
-    "SPG": {
-      "price": 219.53,
-      "volatility_30d": 0.1775,
-      "beta": 0.18,
-      "volume": 1437440,
-      "dividend_yield": 0.0415
-    },
-    "SPGI": {
-      "price": 465.43,
-      "volatility_30d": 0.2539,
-      "beta": 0.408,
-      "volume": 1531273,
-      "dividend_yield": 0.85
-    },
-    "SPOT": {
-      "price": 611.14,
-      "volatility_30d": 0.2908,
-      "beta": -0.035,
-      "volume": 1295940,
-      "dividend_yield": 0.0
-    },
-    "SPXL": {
-      "price": 224.63,
-      "volatility_30d": 0.8055,
-      "beta": 2.981,
-      "volume": 3063186,
-      "dividend_yield": 0.61
-    },
-    "SPY": {
-      "price": 731.48,
-      "volatility_30d": 0.2723,
-      "beta": 1.004,
-      "volume": 59752596,
-      "dividend_yield": 0.0103
-    },
-    "SPYD": {
-      "price": 46.69,
-      "volatility_30d": 0.1512,
-      "beta": 0.222,
-      "volume": 1289180,
-      "dividend_yield": 0.0416
-    },
-    "SQQQ": {
-      "price": 39.23,
-      "volatility_30d": 1.1696,
-      "beta": -4.442,
-      "volume": 63459030,
-      "dividend_yield": 0.0738
-    },
-    "SRE": {
-      "price": 78.05,
-      "volatility_30d": 0.207,
-      "beta": 0.206,
-      "volume": 5080990,
-      "dividend_yield": 0.0334
-    },
-    "STE": {
-      "price": 248.71,
-      "volatility_30d": 0.2192,
-      "beta": 0.03,
-      "volume": 763463,
-      "dividend_yield": 0.0112
-    },
-    "STLA": {
-      "price": 3.09,
-      "volatility_30d": 0.6591,
-      "beta": 1.06,
-      "volume": 49080913,
-      "dividend_yield": 0.0
-    },
-    "STLD": {
-      "price": 215.5,
-      "volatility_30d": 0.4313,
-      "beta": 0.948,
-      "volume": 1047790,
-      "dividend_yield": 0.0104
-    },
-    "STT": {
-      "price": 155.83,
-      "volatility_30d": 0.2843,
-      "beta": 0.993,
-      "volume": 1744093,
-      "dividend_yield": 0.0238
-    },
-    "STZ": {
-      "price": 132.95,
-      "volatility_30d": 0.2353,
-      "beta": -0.176,
-      "volume": 2025780,
-      "dividend_yield": 0.0304
-    },
-    "SUI": {
-      "price": 119.74,
-      "volatility_30d": 0.1611,
-      "beta": -0.116,
-      "volume": 1491036,
-      "dividend_yield": 0.0379
-    },
-    "SYF": {
-      "price": 62.67,
-      "volatility_30d": 0.2353,
-      "beta": 0.607,
-      "volume": 4256643,
-      "dividend_yield": 0.022
-    },
-    "SYK": {
-      "price": 291.46,
-      "volatility_30d": 0.2626,
-      "beta": 0.214,
-      "volume": 2756360,
-      "dividend_yield": 0.0127
-    },
-    "T": {
-      "price": 23.57,
-      "volatility_30d": 0.1988,
-      "beta": -0.147,
-      "volume": 46744713,
-      "dividend_yield": 0.0488
-    },
-    "TAP": {
-      "price": 36.48,
-      "volatility_30d": 0.2414,
-      "beta": -0.006,
-      "volume": 3235356,
-      "dividend_yield": 0.0517
-    },
     "TCEHY": {
-      "price": 44.49,
-      "volatility_30d": 0.3372,
-      "beta": 0.583,
-      "volume": 3552438,
+      "price": 44.58,
+      "volatility_30d": 0.3389,
+      "beta": 0.564,
+      "volume": 3629576,
       "dividend_yield": 0.0155
-    },
-    "TD": {
-      "price": 107.88,
-      "volatility_30d": 0.2329,
-      "beta": 0.665,
-      "volume": 1333603,
-      "dividend_yield": 0.0299
-    },
-    "TDG": {
-      "price": 1279.04,
-      "volatility_30d": 0.3007,
-      "beta": 0.611,
-      "volume": 400323,
-      "dividend_yield": 0.0
-    },
-    "TDOC": {
-      "price": 9.04,
-      "volatility_30d": 0.5006,
-      "beta": 0.627,
-      "volume": 4074890,
-      "dividend_yield": 0.0
-    },
-    "TEAM": {
-      "price": 129.55,
-      "volatility_30d": 0.4529,
-      "beta": 0.918,
-      "volume": 3167983,
-      "dividend_yield": 0.0
-    },
-    "TEVA": {
-      "price": 39.7,
-      "volatility_30d": 0.38,
-      "beta": 0.267,
-      "volume": 9758510,
-      "dividend_yield": 0.0
-    },
-    "TFC": {
-      "price": 41.87,
-      "volatility_30d": 0.248,
-      "beta": 0.575,
-      "volume": 8365926,
-      "dividend_yield": 0.0497
-    },
-    "TGT": {
-      "price": 159.19,
-      "volatility_30d": 0.3597,
-      "beta": 0.306,
-      "volume": 4556526,
-      "dividend_yield": 0.0284
-    },
-    "THD": {
-      "price": 64.58,
-      "volatility_30d": 0.1895,
-      "beta": 0.624,
-      "volume": 174436,
-      "dividend_yield": 0.0379
-    },
-    "TIP": {
-      "price": 104.08,
-      "volatility_30d": 0.0466,
-      "beta": -0.047,
-      "volume": 2399506,
-      "dividend_yield": 0.0427
-    },
-    "TJX": {
-      "price": 136.33,
-      "volatility_30d": 0.3605,
-      "beta": 0.207,
-      "volume": 8310830,
-      "dividend_yield": 0.0138
-    },
-    "TLT": {
-      "price": 79.98,
-      "volatility_30d": 0.1207,
-      "beta": -0.049,
-      "volume": 38045286,
-      "dividend_yield": 0.048
-    },
-    "TM": {
-      "price": 217.56,
-      "volatility_30d": 0.2804,
-      "beta": -0.052,
-      "volume": 314863,
-      "dividend_yield": 0.0309
-    },
-    "TMF": {
-      "price": 28.29,
-      "volatility_30d": 0.3557,
-      "beta": -0.149,
-      "volume": 4895713,
-      "dividend_yield": 0.0474
-    },
-    "TMO": {
-      "price": 721.57,
-      "volatility_30d": 0.3206,
-      "beta": 0.526,
-      "volume": 1903703,
-      "dividend_yield": 0.26
-    },
-    "TMUS": {
-      "price": 168.55,
-      "volatility_30d": 0.2965,
-      "beta": -0.001,
-      "volume": 5295396,
-      "dividend_yield": 0.0299
-    },
-    "TPL": {
-      "price": 276.13,
-      "volatility_30d": 0.4172,
-      "beta": 0.46,
-      "volume": 646736,
-      "dividend_yield": 0.87
-    },
-    "TPR": {
-      "price": 123.14,
-      "volatility_30d": 0.3723,
-      "beta": 0.385,
-      "volume": 2660850,
-      "dividend_yield": 0.0156
-    },
-    "TQQQ": {
-      "price": 54.19,
-      "volatility_30d": 1.1452,
-      "beta": 4.376,
-      "volume": 106468883,
-      "dividend_yield": 0.96
-    },
-    "TROW": {
-      "price": 94.02,
-      "volatility_30d": 0.2959,
-      "beta": 0.854,
-      "volume": 2011456,
-      "dividend_yield": 0.0554
-    },
-    "TRP": {
-      "price": 67.44,
-      "volatility_30d": 0.2145,
-      "beta": 0.018,
-      "volume": 2159983,
-      "dividend_yield": 0.0376
-    },
-    "TRU": {
-      "price": 71.0,
-      "volatility_30d": 0.3167,
-      "beta": 0.308,
-      "volume": 2081800,
-      "dividend_yield": 0.77
-    },
-    "TRV": {
-      "price": 379.08,
-      "volatility_30d": 0.202,
-      "beta": 0.027,
-      "volume": 1616356,
-      "dividend_yield": 0.0132
-    },
-    "TSLA": {
-      "price": 391.54,
-      "volatility_30d": 0.6455,
-      "beta": 2.108,
-      "volume": 34499786,
-      "dividend_yield": 0.0
-    },
-    "TSM": {
-      "price": 358.04,
-      "volatility_30d": 0.7297,
-      "beta": 2.397,
-      "volume": 16141343,
-      "dividend_yield": 0.0113
-    },
-    "TT": {
-      "price": 395.77,
-      "volatility_30d": 0.3596,
-      "beta": 1.114,
-      "volume": 1460373,
-      "dividend_yield": 0.0108
-    },
-    "TTD": {
-      "price": 15.29,
-      "volatility_30d": 0.7511,
-      "beta": 1.465,
-      "volume": 21377873,
-      "dividend_yield": 0.0
-    },
-    "TTWO": {
-      "price": 209.97,
-      "volatility_30d": 0.618,
-      "beta": 0.417,
-      "volume": 5025336,
-      "dividend_yield": 0.0
-    },
-    "TUR": {
-      "price": 27.97,
-      "volatility_30d": 0.2431,
-      "beta": 0.729,
-      "volume": 198823,
-      "dividend_yield": 0.0285
-    },
-    "TXN": {
-      "price": 299.03,
-      "volatility_30d": 0.7366,
-      "beta": 2.076,
-      "volume": 8358630,
-      "dividend_yield": 0.0209
-    },
-    "TXRH": {
-      "price": 179.69,
-      "volatility_30d": 0.3027,
-      "beta": 0.361,
-      "volume": 911366,
-      "dividend_yield": 0.0168
-    },
-    "TXT": {
-      "price": 80.27,
-      "volatility_30d": 0.2509,
-      "beta": 0.523,
-      "volume": 2353523,
-      "dividend_yield": 0.1
-    },
-    "U": {
-      "price": 54.13,
-      "volatility_30d": 0.5862,
-      "beta": 0.9,
-      "volume": 10297023,
-      "dividend_yield": 0.0
-    },
-    "UBER": {
-      "price": 60.42,
-      "volatility_30d": 0.2972,
-      "beta": 0.544,
-      "volume": 21169430,
-      "dividend_yield": 0.0
-    },
-    "UBS": {
-      "price": 43.38,
-      "volatility_30d": 0.2705,
-      "beta": 0.982,
-      "volume": 1797493,
-      "dividend_yield": 0.0256
-    },
-    "UDR": {
-      "price": 37.19,
-      "volatility_30d": 0.1393,
-      "beta": 0.009,
-      "volume": 3731426,
-      "dividend_yield": 0.0468
-    },
-    "UHS": {
-      "price": 190.11,
-      "volatility_30d": 0.3714,
-      "beta": -0.036,
-      "volume": 669983,
-      "dividend_yield": 0.44
-    },
-    "UL": {
-      "price": 64.23,
-      "volatility_30d": 0.1986,
-      "beta": -0.122,
-      "volume": 3400286,
-      "dividend_yield": 0.0326
-    },
-    "ULTA": {
-      "price": 611.43,
-      "volatility_30d": 0.3745,
-      "beta": 0.501,
-      "volume": 612656,
-      "dividend_yield": 0.0
-    },
-    "UNG": {
-      "price": 10.17,
-      "volatility_30d": 0.6187,
-      "beta": -0.377,
-      "volume": 20976100,
-      "dividend_yield": 0.0
-    },
-    "UNH": {
-      "price": 348.73,
-      "volatility_30d": 0.4381,
-      "beta": 0.264,
-      "volume": 7321230,
-      "dividend_yield": 0.0266
-    },
-    "UNP": {
-      "price": 282.65,
-      "volatility_30d": 0.225,
-      "beta": 0.271,
-      "volume": 3050286,
-      "dividend_yield": 0.0204
-    },
-    "UPRO": {
-      "price": 123.24,
-      "volatility_30d": 0.8055,
-      "beta": 2.982,
-      "volume": 3173886,
-      "dividend_yield": 0.91
-    },
-    "UPS": {
-      "price": 112.34,
-      "volatility_30d": 0.2654,
-      "beta": 0.587,
-      "volume": 5383526,
-      "dividend_yield": 0.0601
-    },
-    "UPST": {
-      "price": 18.49,
-      "volatility_30d": 0.6395,
-      "beta": 2.098,
-      "volume": 4123573,
-      "dividend_yield": 0.0
-    },
-    "URBN": {
-      "price": 68.06,
-      "volatility_30d": 0.506,
-      "beta": 0.579,
-      "volume": 1658263,
-      "dividend_yield": 0.0
-    },
-    "USB": {
-      "price": 52.62,
-      "volatility_30d": 0.2429,
-      "beta": 0.61,
-      "volume": 7699383,
-      "dividend_yield": 0.0417
-    },
-    "USO": {
-      "price": 137.94,
-      "volatility_30d": 0.4034,
-      "beta": -0.756,
-      "volume": 2999116,
-      "dividend_yield": 0.0
-    },
-    "V": {
-      "price": 432.7,
-      "volatility_30d": 0.2127,
-      "beta": 0.353,
-      "volume": 6697350,
-      "dividend_yield": 0.74
-    },
-    "VALE": {
-      "price": 9.81,
-      "volatility_30d": 0.4388,
-      "beta": 0.782,
-      "volume": 31329923,
-      "dividend_yield": 0.0869
-    },
-    "VAW": {
-      "price": 215.2,
-      "volatility_30d": 0.2744,
-      "beta": 0.751,
-      "volume": 83216,
-      "dividend_yield": 0.0141
-    },
-    "VBK": {
-      "price": 331.42,
-      "volatility_30d": 0.3045,
-      "beta": 1.145,
-      "volume": 193846,
-      "dividend_yield": 0.43
-    },
-    "VBR": {
-      "price": 234.26,
-      "volatility_30d": 0.2005,
-      "beta": 0.6,
-      "volume": 364403,
-      "dividend_yield": 0.0182
-    },
-    "VCR": {
-      "price": 388.73,
-      "volatility_30d": 0.2633,
-      "beta": 0.934,
-      "volume": 70993,
-      "dividend_yield": 0.75
-    },
-    "VDC": {
-      "price": 238.77,
-      "volatility_30d": 0.1386,
-      "beta": -0.011,
-      "volume": 196690,
-      "dividend_yield": 0.0196
-    },
-    "VDE": {
-      "price": 167.53,
-      "volatility_30d": 0.2648,
-      "beta": 0.07,
-      "volume": 471480,
-      "dividend_yield": 0.0236
-    },
-    "VEA": {
-      "price": 65.33,
-      "volatility_30d": 0.2373,
-      "beta": 0.859,
-      "volume": 15451960,
-      "dividend_yield": 0.0254
-    },
-    "VFH": {
-      "price": 131.81,
-      "volatility_30d": 0.1928,
-      "beta": 0.572,
-      "volume": 834240,
-      "dividend_yield": 0.0171
-    },
-    "VGK": {
-      "price": 83.54,
-      "volatility_30d": 0.2004,
-      "beta": 0.622,
-      "volume": 2605726,
-      "dividend_yield": 0.0303
-    },
-    "VGT": {
-      "price": 109.47,
-      "volatility_30d": 0.4821,
-      "beta": 1.75,
-      "volume": 6463826,
-      "dividend_yield": 0.44
-    },
-    "VHT": {
-      "price": 331.77,
-      "volatility_30d": 0.1921,
-      "beta": 0.296,
-      "volume": 249516,
-      "dividend_yield": 0.0136
-    },
-    "VIS": {
-      "price": 320.76,
-      "volatility_30d": 0.2899,
-      "beta": 0.943,
-      "volume": 136866,
-      "dividend_yield": 0.96
-    },
-    "VLO": {
-      "price": 360.98,
-      "volatility_30d": 0.3744,
-      "beta": 0.281,
-      "volume": 2741260,
-      "dividend_yield": 0.0138
-    },
-    "VNO": {
-      "price": 37.48,
-      "volatility_30d": 0.3071,
-      "beta": 0.521,
-      "volume": 1936106,
-      "dividend_yield": 0.0199
-    },
-    "VNQ": {
-      "price": 95.44,
-      "volatility_30d": 0.1375,
-      "beta": 0.263,
-      "volume": 3641400,
-      "dividend_yield": 0.0358
-    },
-    "VOO": {
-      "price": 672.5,
-      "volatility_30d": 0.2657,
-      "beta": 0.987,
-      "volume": 11838236,
-      "dividend_yield": 0.011
-    },
-    "VOX": {
-      "price": 195.49,
-      "volatility_30d": 0.2699,
-      "beta": 0.826,
-      "volume": 325166,
-      "dividend_yield": 0.0101
-    },
-    "VPU": {
-      "price": 184.84,
-      "volatility_30d": 0.1576,
-      "beta": 0.207,
-      "volume": 291670,
-      "dividend_yield": 0.0277
-    },
-    "VRTX": {
-      "price": 524.14,
-      "volatility_30d": 0.3478,
-      "beta": 0.307,
-      "volume": 1379273,
-      "dividend_yield": 0.0
-    },
-    "VTEB": {
-      "price": 47.7,
-      "volatility_30d": 0.0493,
-      "beta": 0.017,
-      "volume": 20220410,
-      "dividend_yield": 0.0348
-    },
-    "VTI": {
-      "price": 361.91,
-      "volatility_30d": 0.2665,
-      "beta": 0.987,
-      "volume": 4394273,
-      "dividend_yield": 0.0109
-    },
-    "VTR": {
-      "price": 90.31,
-      "volatility_30d": 0.1541,
-      "beta": -0.057,
-      "volume": 3534640,
-      "dividend_yield": 0.0232
-    },
-    "VTV": {
-      "price": 220.71,
-      "volatility_30d": 0.1802,
-      "beta": 0.534,
-      "volume": 3095493,
-      "dividend_yield": 0.0187
-    },
-    "VUG": {
-      "price": 83.06,
-      "volatility_30d": 0.3708,
-      "beta": 1.375,
-      "volume": 9604423,
-      "dividend_yield": 0.42
-    },
-    "VWO": {
-      "price": 52.92,
-      "volatility_30d": 0.3122,
-      "beta": 1.033,
-      "volume": 14239643,
-      "dividend_yield": 0.0221
-    },
-    "VXUS": {
-      "price": 77.59,
-      "volatility_30d": 0.245,
-      "beta": 0.917,
-      "volume": 7585030,
-      "dividend_yield": 0.0248
-    },
-    "VZ": {
-      "price": 50.18,
-      "volatility_30d": 0.1794,
-      "beta": -0.17,
-      "volume": 21784186,
-      "dividend_yield": 0.0584
-    },
-    "WAB": {
-      "price": 284.15,
-      "volatility_30d": 0.36,
-      "beta": 1.029,
-      "volume": 993336,
-      "dividend_yield": 0.44
-    },
-    "WAL": {
-      "price": 62.88,
-      "volatility_30d": 0.262,
-      "beta": 0.751,
-      "volume": 1155670,
-      "dividend_yield": 0.0295
-    },
-    "WAT": {
-      "price": 487.0,
-      "volatility_30d": 0.322,
-      "beta": 0.852,
-      "volume": 877406,
-      "dividend_yield": 0.0
-    },
-    "WBX": {
-      "price": 1.02,
-      "volatility_30d": 0.8126,
-      "beta": 1.164,
-      "volume": 19560,
-      "dividend_yield": 0.0
-    },
-    "WDAY": {
-      "price": 165.43,
-      "volatility_30d": 0.3286,
-      "beta": 0.314,
-      "volume": 2388630,
-      "dividend_yield": 0.0
-    },
-    "WEAT": {
-      "price": 20.35,
-      "volatility_30d": 0.2114,
-      "beta": 0.108,
-      "volume": 289560,
-      "dividend_yield": 0.0
-    },
-    "WEC": {
-      "price": 114.95,
-      "volatility_30d": 0.1268,
-      "beta": -0.032,
-      "volume": 2762713,
-      "dividend_yield": 0.0357
-    },
-    "WELL": {
-      "price": 255.56,
-      "volatility_30d": 0.1602,
-      "beta": 0.002,
-      "volume": 3163026,
-      "dividend_yield": 0.0134
-    },
-    "WEN": {
-      "price": 9.7,
-      "volatility_30d": 0.3537,
-      "beta": -0.047,
-      "volume": 6181900,
-      "dividend_yield": 0.0291
-    },
-    "WERN": {
-      "price": 26.2,
-      "volatility_30d": 0.3636,
-      "beta": 0.801,
-      "volume": 865040,
-      "dividend_yield": 0.0212
-    },
-    "WFC": {
-      "price": 78.25,
-      "volatility_30d": 0.248,
-      "beta": 0.667,
-      "volume": 12803650,
-      "dividend_yield": 0.026
-    },
-    "WMB": {
-      "price": 73.68,
-      "volatility_30d": 0.3039,
-      "beta": 0.547,
-      "volume": 8268426,
-      "dividend_yield": 0.0298
-    },
-    "WMT": {
-      "price": 121.66,
-      "volatility_30d": 0.1718,
-      "beta": 0.026,
-      "volume": 24170430,
-      "dividend_yield": 0.82
-    },
-    "WOOD": {
-      "price": 58.39,
-      "volatility_30d": 0.18,
-      "beta": 0.367,
-      "volume": 40443,
-      "dividend_yield": 0.0262
-    },
-    "WTFC": {
-      "price": 130.65,
-      "volatility_30d": 0.2384,
-      "beta": 0.535,
-      "volume": 486020,
-      "dividend_yield": 0.0168
-    },
-    "WTRG": {
-      "price": 45.92,
-      "volatility_30d": 0.1869,
-      "beta": -0.341,
-      "volume": 2398486,
-      "dividend_yield": 0.031
-    },
-    "WTW": {
-      "price": 348.54,
-      "volatility_30d": 0.2418,
-      "beta": 0.146,
-      "volume": 593223,
-      "dividend_yield": 0.0112
-    },
-    "XEL": {
-      "price": 78.22,
-      "volatility_30d": 0.1676,
-      "beta": 0.126,
-      "volume": 9231216,
-      "dividend_yield": 0.0306
-    },
-    "XLB": {
-      "price": 48.85,
-      "volatility_30d": 0.2463,
-      "beta": 0.608,
-      "volume": 11910946,
-      "dividend_yield": 0.0166
-    },
-    "XLC": {
-      "price": 115.23,
-      "volatility_30d": 0.2632,
-      "beta": 0.704,
-      "volume": 6717080,
-      "dividend_yield": 0.0126
-    },
-    "XLE": {
-      "price": 60.55,
-      "volatility_30d": 0.2622,
-      "beta": 0.042,
-      "volume": 31679473,
-      "dividend_yield": 0.0245
-    },
-    "XLF": {
-      "price": 54.95,
-      "volatility_30d": 0.1895,
-      "beta": 0.563,
-      "volume": 41870533,
-      "dividend_yield": 0.0145
-    },
-    "XLI": {
-      "price": 166.75,
-      "volatility_30d": 0.2804,
-      "beta": 0.894,
-      "volume": 8876053,
-      "dividend_yield": 0.0113
-    },
-    "XLK": {
-      "price": 168.59,
-      "volatility_30d": 0.5075,
-      "beta": 1.849,
-      "volume": 14609856,
-      "dividend_yield": 0.52
-    },
-    "XLP": {
-      "price": 87.26,
-      "volatility_30d": 0.1467,
-      "beta": -0.024,
-      "volume": 18535856,
-      "dividend_yield": 0.0241
-    },
-    "XLRE": {
-      "price": 43.94,
-      "volatility_30d": 0.134,
-      "beta": 0.25,
-      "volume": 7374540,
-      "dividend_yield": 0.033
-    },
-    "XLU": {
-      "price": 42.84,
-      "volatility_30d": 0.1592,
-      "beta": 0.2,
-      "volume": 22422876,
-      "dividend_yield": 0.0278
-    },
-    "XLV": {
-      "price": 178.06,
-      "volatility_30d": 0.1929,
-      "beta": 0.228,
-      "volume": 11828470,
-      "dividend_yield": 0.0139
-    },
-    "XLY": {
-      "price": 117.54,
-      "volatility_30d": 0.2525,
-      "beta": 0.909,
-      "volume": 8120446,
-      "dividend_yield": 0.78
-    },
-    "XOM": {
-      "price": 155.9,
-      "volatility_30d": 0.2753,
-      "beta": -0.172,
-      "volume": 14762440,
-      "dividend_yield": 0.0285
-    },
-    "XPEV": {
-      "price": 10.08,
-      "volatility_30d": 0.7229,
-      "beta": 0.911,
-      "volume": 9790553,
-      "dividend_yield": 0.0
-    },
-    "XPO": {
-      "price": 188.44,
-      "volatility_30d": 0.4208,
-      "beta": 0.828,
-      "volume": 1116496,
-      "dividend_yield": 0.0
-    },
-    "XYL": {
-      "price": 96.11,
-      "volatility_30d": 0.2626,
-      "beta": 0.33,
-      "volume": 2621256,
-      "dividend_yield": 0.0182
-    },
-    "XYLD": {
-      "price": 39.68,
-      "volatility_30d": 0.1929,
-      "beta": 0.635,
-      "volume": 756216,
-      "dividend_yield": 0.0656
-    },
-    "YUM": {
-      "price": 162.05,
-      "volatility_30d": 0.1676,
-      "beta": 0.071,
-      "volume": 2038100,
-      "dividend_yield": 0.0183
-    },
-    "ZBH": {
-      "price": 102.88,
-      "volatility_30d": 0.2857,
-      "beta": 0.414,
-      "volume": 2186936,
-      "dividend_yield": 0.92
-    },
-    "ZION": {
-      "price": 55.78,
-      "volatility_30d": 0.2369,
-      "beta": 0.596,
-      "volume": 1849853,
-      "dividend_yield": 0.0348
-    },
-    "ZM": {
-      "price": 87.75,
-      "volatility_30d": 0.5713,
-      "beta": 1.102,
-      "volume": 4017976,
-      "dividend_yield": 0.0113
-    },
-    "ZS": {
-      "price": 286.19,
-      "volatility_30d": 0.8566,
-      "beta": 1.695,
-      "volume": 3366670,
-      "dividend_yield": 0.0
-    },
-    "ZTS": {
-      "price": 81.68,
-      "volatility_30d": 0.3395,
-      "beta": 0.413,
-      "volume": 4863656,
-      "dividend_yield": 0.028
     }
   }
 }
